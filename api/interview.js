@@ -7,7 +7,29 @@
 // stays 100% hidden on the server and is NEVER sent to the browser.
 // ─────────────────────────────────────────────────────────────────
 
+const ALLOWED_MODELS = new Set(['llama-3.1-8b-instant', 'llama-3.3-70b-versatile']);
+const MAX_MESSAGES = 30;
+const MAX_TOTAL_CHARS = 12000;
+
+function isAllowedOrigin(origin) {
+  if (!origin) return process.env.NODE_ENV !== 'production';
+  try {
+    const url = new URL(origin);
+    if (url.hostname === 'localhost' || url.hostname === '127.0.0.1') return true;
+    if (url.hostname === 'aptianimate.vercel.app') return true;
+    if (url.hostname.startsWith('aptianimate-') && url.hostname.endsWith('.vercel.app')) return true;
+  } catch {
+    return false;
+  }
+  return false;
+}
+
 export default async function handler(req, res) {
+  const origin = req.headers.origin;
+  if (!isAllowedOrigin(origin)) {
+    return res.status(403).json({ error: 'Forbidden origin' });
+  }
+
   // Only allow POST requests
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method Not Allowed' });
@@ -15,12 +37,20 @@ export default async function handler(req, res) {
 
   const { model, messages, temperature, max_tokens } = req.body || {};
 
-  if (!messages || !Array.isArray(messages)) {
-    return res.status(400).json({ error: 'Missing or invalid "messages" array in request body.' });
+  if (!messages || !Array.isArray(messages) || messages.length === 0 || messages.length > MAX_MESSAGES) {
+    return res.status(400).json({ error: `Invalid "messages" array (must contain 1-${MAX_MESSAGES} items).` });
   }
 
+  const totalChars = messages.reduce((sum, m) => sum + (typeof m?.content === 'string' ? m.content.length : 0), 0);
+  if (totalChars > MAX_TOTAL_CHARS) {
+    return res.status(400).json({ error: `Conversation payload too large (max ${MAX_TOTAL_CHARS} chars).` });
+  }
+
+  const safeModel = ALLOWED_MODELS.has(model) ? model : 'llama-3.1-8b-instant';
+  const safeMaxTokens = typeof max_tokens === 'number' ? Math.min(Math.max(1, Math.floor(max_tokens)), 1024) : 150;
+
   // Determine which server secret to use
-  const isScorecard = model === 'llama-3.3-70b-versatile';
+  const isScorecard = safeModel === 'llama-3.3-70b-versatile';
   const apiKey = isScorecard
     ? (process.env.GROQ_SCORECARD_KEY || process.env.GROQ_API_KEY || process.env.GROQ_INTERVIEW_KEY)
     : (process.env.GROQ_INTERVIEW_KEY || process.env.GROQ_API_KEY || process.env.GROQ_SCORECARD_KEY);
@@ -31,6 +61,9 @@ export default async function handler(req, res) {
     });
   }
 
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 20000);
+
   try {
     const groqResponse = await fetch('https://api.groq.com/openai/v1/chat/completions', {
       method: 'POST',
@@ -38,13 +71,15 @@ export default async function handler(req, res) {
         'Content-Type': 'application/json',
         'Authorization': `Bearer ${apiKey}`
       },
+      signal: controller.signal,
       body: JSON.stringify({
-        model: model || 'llama-3.1-8b-instant',
+        model: safeModel,
         messages,
-        temperature: typeof temperature === 'number' ? temperature : 0.7,
-        max_tokens: typeof max_tokens === 'number' ? max_tokens : 150
+        temperature: typeof temperature === 'number' ? Math.min(Math.max(0, temperature), 1.5) : 0.7,
+        max_tokens: safeMaxTokens
       })
     });
+    clearTimeout(timer);
 
     const data = await groqResponse.json();
 

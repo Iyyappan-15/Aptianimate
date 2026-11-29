@@ -536,7 +536,7 @@ export default function GovtDailyPracticePage({ navigate }) {
                         onClick={() => {
                           const opts = q.options || [];
                           const queryText = `${q.question}\n\nOptions:\n${opts.map(o => o.label + ') ' + o.text).join('\n')}\n\nExplain step-by-step with visual details.`;
-                          window.open(`#/ask?q=${encodeURIComponent(queryText)}`, "_blank");
+                          window.open(`/ask?q=${encodeURIComponent(queryText)}`, "_blank");
                         }}
                         style={{
                           width: '100%', padding: '16px', borderRadius: '16px', border: 'none',

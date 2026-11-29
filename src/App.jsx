@@ -231,10 +231,16 @@ function App() {
   } else if (route.startsWith('battle/friend')) {
     pageComponent = <FriendBattlePage navigate={navigate} />;
   } else if (route.startsWith('ask')) {
-    // Support optional ?q= pre-fill: #/ask?q=your+question
-    const rawHash = window.location.hash.replace('#/', '');
-    const qIndex = rawHash.indexOf('?q=');
-    const initialQuery = qIndex !== -1 ? decodeURIComponent(rawHash.slice(qIndex + 3).replace(/\+/g, ' ')) : '';
+    // Support optional ?q= pre-fill from both clean URL search and legacy hash
+    const searchQ = new URLSearchParams(window.location.search).get('q');
+    let initialQuery = searchQ || '';
+    if (!initialQuery) {
+      const rawHash = window.location.hash.replace('#/', '');
+      const qIndex = rawHash.indexOf('?q=');
+      if (qIndex !== -1) {
+        initialQuery = decodeURIComponent(rawHash.slice(qIndex + 3).replace(/\+/g, ' '));
+      }
+    }
     pageComponent = <AskPage navigate={navigate} initialQuery={initialQuery} />;
   } else if (route === 'govt-pyq') {
     pageComponent = <GovtPYQPage navigate={navigate} />;

@@ -19,6 +19,16 @@ function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 
+async function fetchWithTimeout(url, options, timeoutMs = 45000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(url, { ...options, signal: controller.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 // ── Render Wake-Ping ──────────────────────────────────────────────
 // Call this once when the AI page mounts.
 // Fires a silent GET /health so Render warms up before the user submits.
@@ -58,20 +68,25 @@ export async function parseUserQuestion(questionText, imageBase64 = null, onRetr
     body: JSON.stringify(payload),
   };
 
-  // Use fetchWithRetry — up to 3 attempts total
-  const MAX = 3;
-  const RETRYABLE_STATUS = new Set([429, 502, 503, 504]);
+  // Up to 2 attempts total for transient gateway/cold-start errors
+  const MAX = 2;
+  const RETRYABLE_STATUS = new Set([502, 503, 504]);
   let lastError;
 
   for (let attempt = 1; attempt <= MAX; attempt++) {
     let response;
     try {
-      response = await fetch(`${API_BASE_URL}/api/generate`, options);
-    } catch {
-      lastError = new Error('Could not connect to the server. Please check your internet connection.');
+      response = await fetchWithTimeout(`${API_BASE_URL}/api/generate`, options, 45000);
+    } catch (err) {
+      const isTimeout = err?.name === 'AbortError';
+      lastError = new Error(
+        isTimeout
+          ? 'The AI took too long to respond. Please try again.'
+          : 'Could not connect to the server. Please check your internet connection.'
+      );
       if (attempt < MAX) {
-        const waitMs = attempt * 2000;
-        if (onRetry) onRetry(`Connection failed. Retrying in ${waitMs / 1000}s… (${attempt}/${MAX})`);
+        const waitMs = 2000;
+        if (onRetry) onRetry(`${isTimeout ? 'Request timed out' : 'Connection failed'}. Retrying in 2s… (${attempt}/${MAX})`);
         await sleep(waitMs);
         continue;
       }
@@ -119,13 +134,18 @@ export async function analyzeUserResume(resumeText) {
 
   let response;
   try {
-    response = await fetch(`${API_BASE_URL}/api/analyze-resume`, {
+    response = await fetchWithTimeout(`${API_BASE_URL}/api/analyze-resume`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload),
-    });
-  } catch {
-    throw new Error('Could not connect to the server. Please check your internet connection.');
+    }, 50000);
+  } catch (err) {
+    throw new Error(
+      err?.name === 'AbortError'
+        ? 'Resume analysis timed out. Please try again.'
+        : 'Could not connect to the server. Please check your internet connection.',
+      { cause: err }
+    );
   }
 
   let data;
