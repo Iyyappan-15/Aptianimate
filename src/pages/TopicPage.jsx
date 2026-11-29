@@ -641,7 +641,7 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
                   onClick={() => {
                     const opts = activeQuestion.options || [];
                     const queryText = `${activeQuestion.question}\n\nOptions:\nA) ${getOptionString(opts[0])}\nB) ${getOptionString(opts[1])}\nC) ${getOptionString(opts[2])}\nD) ${getOptionString(opts[3])}\n\nExplain step-by-step with visual details.`;
-                    window.open(`#/ask?q=${encodeURIComponent(queryText)}`, "_blank");
+                    window.open(`/ask?q=${encodeURIComponent(queryText)}`, "_blank");
                   }}
                   style={{
                     flex:1,minWidth:"200px",padding:"14px 28px",borderRadius:"12px",border:"none",
