@@ -19,7 +19,7 @@ function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 
-async function fetchWithTimeout(url, options, timeoutMs = 45000) {
+async function fetchWithTimeout(url, options, timeoutMs = 90000) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
@@ -31,13 +31,25 @@ async function fetchWithTimeout(url, options, timeoutMs = 45000) {
 
 // ── Render Wake-Ping ──────────────────────────────────────────────
 // Call this once when the AI page mounts.
-// Fires a silent GET /health so Render warms up before the user submits.
+// Returns { cold: boolean } — cold=true means Render just woke from sleep (uptime < 60s).
+// The UI uses this to show a "server warming up..." notice so the user waits instead of
+// submitting into a cold-start race that will time out.
 export async function pingBackend() {
   try {
-    await fetch(`${API_BASE_URL}/health`, { method: 'GET' });
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 25000); // 25s max warm-up wait
+    const res = await fetch(`${API_BASE_URL}/health`, { method: 'GET', signal: controller.signal });
+    clearTimeout(timer);
+    if (res.ok) {
+      const json = await res.json().catch(() => ({}));
+      // uptime < 60s means the server just cold-started — warn the UI
+      const uptimeSec = parseFloat(json.uptime) || 999;
+      return { cold: uptimeSec < 60 };
+    }
   } catch {
-    // Silently ignore — this is best-effort only
+    // ignore — server unreachable or timed out
   }
+  return { cold: false };
 }
 
 /**
@@ -76,13 +88,14 @@ export async function parseUserQuestion(questionText, imageBase64 = null, onRetr
   for (let attempt = 1; attempt <= MAX; attempt++) {
     let response;
     try {
-      response = await fetchWithTimeout(`${API_BASE_URL}/api/generate`, options, 45000);
+      response = await fetchWithTimeout(`${API_BASE_URL}/api/generate`, options, 90000);
     } catch (err) {
       const isTimeout = err?.name === 'AbortError';
       lastError = new Error(
         isTimeout
-          ? 'The AI took too long to respond. Please try again.'
-          : 'Could not connect to the server. Please check your internet connection.'
+          ? 'The AI is taking longer than usual (server may be waking up). Please tap "Solve Visually" again.'
+          : 'Could not connect to the server. Please check your internet connection.',
+        { cause: err }
       );
       if (attempt < MAX) {
         const waitMs = 2000;
@@ -145,8 +158,7 @@ export async function analyzeUserResume(resumeText) {
         ? 'Resume analysis timed out. Please try again.'
         : 'Could not connect to the server. Please check your internet connection.',
       { cause: err }
-    );
-  }
+    );  }
 
   let data;
   try {

@@ -28,6 +28,7 @@ export default function AskPage({ navigate: _navigate, initialQuery = "" }) {
   const [showExplanation, setShowExplanation] = useState(false);
   const [showFollowUp, setShowFollowUp] = useState(false);
   const [selectedImage, setSelectedImage] = useState(null); // base64 string
+  const [warmingUp, setWarmingUp] = useState(false);   // true while Render cold-starts
   const textareaRef = useRef(null);
   const fileInputRef = useRef(null);
 
@@ -56,11 +57,19 @@ export default function AskPage({ navigate: _navigate, initialQuery = "" }) {
     }
   };
 
-  // Wake up Render backend on mount + auto-submit if initialQuery is set
+  // Wake up Render backend on mount + auto-submit if initialQuery is set.
+  // We await pingBackend so we know when the server is warm before auto-submitting.
   useEffect(() => {
-    pingBackend(); // silent warm-up — no await needed
-    if (initialQuery && initialQuery.trim()) handleSubmit(null, initialQuery.trim());
-    else setTimeout(() => textareaRef.current?.focus(), 300);
+    (async () => {
+      const { cold } = await pingBackend();
+      if (cold) {
+        // Server just woke from sleep — show a brief notice, then clear it
+        setWarmingUp(true);
+        setTimeout(() => setWarmingUp(false), 3000);
+      }
+      if (initialQuery && initialQuery.trim()) handleSubmit(null, initialQuery.trim());
+      else setTimeout(() => textareaRef.current?.focus(), 100);
+    })();
   }, []); // eslint-disable-line
 
 
@@ -161,6 +170,25 @@ export default function AskPage({ navigate: _navigate, initialQuery = "" }) {
             <div className="ai-solver-error">
               <span>⚠️</span>
               <span>{errorMsg}</span>
+            </div>
+          )}
+
+          {warmingUp && state !== STATES.LOADING && (
+            <div style={{
+              marginBottom: "10px",
+              padding: "10px 16px",
+              background: "rgba(16,185,129,0.08)",
+              border: "1px solid rgba(16,185,129,0.35)",
+              borderRadius: "10px",
+              fontSize: "0.84rem",
+              fontWeight: "600",
+              color: "#065f46",
+              display: "flex",
+              alignItems: "center",
+              gap: "8px",
+            }}>
+              <span>🌐</span>
+              <span>Server is warming up — your first question may take a few extra seconds.</span>
             </div>
           )}
 
