@@ -1,5 +1,12 @@
 .ar-diagram {width:100%;height:auto;max-height:210px;display:block}
 .ar-diagram text {font:600 12px var(--font-body, system-ui);font-variant-numeric:tabular-nums}
+.ar-diagram .ar-ruler-label {font-size:10px}
+@media(prefers-reduced-motion:no-preference){
+  .ar-hop {animation:ar-hop-appear .18s var(--hop-delay) both}
+  .ar-hop-curve {stroke-dasharray:1;animation:ar-hop-draw .28s var(--hop-delay) both}
+}
+@keyframes ar-hop-appear {from{opacity:0}to{opacity:1}}
+@keyframes ar-hop-draw {from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 .ar-ratio {display:grid;gap:14px}
 .ar-ratio>div {display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px}
 .ar-ratio>div>div {display:flex;flex-wrap:wrap;gap:3px}
