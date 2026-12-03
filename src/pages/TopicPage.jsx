@@ -390,7 +390,9 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
         </div>
         <LessonSlide key={lessonIdx} lesson={lesson} color={color} topicName={topic.title} isLast={isLast} onNext={() => isLast ? finishLearn() : setLessonIdx(i => i+1)} />
         <div style={{ display:"flex",justifyContent:"center",gap:6,marginTop:24,flexWrap:"wrap" }}>
-          {lessons.map((_,i)=><div key={i} onClick={() => setLessonIdx(i)} style={{ width:i===lessonIdx?24:8,height:8,borderRadius:4,background:i<=lessonIdx?color:"var(--border)",transition:"all .3s ease",cursor:"pointer" }}/>)}
+          {lessons.map((item,i)=><button key={i} type="button" aria-label={item.heading} title={item.heading}
+            aria-current={i === lessonIdx ? 'step' : undefined} onClick={() => setLessonIdx(i)}
+            style={{ padding:0,border:0,width:i===lessonIdx?24:8,height:8,borderRadius:4,background:i<=lessonIdx?color:"var(--border)",transition:"all .3s ease",cursor:"pointer" }}/>)}
         </div>
       </div>
     );

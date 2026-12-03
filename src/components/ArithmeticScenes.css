@@ -1,0 +1,18 @@
+.ar-diagram {width:100%;height:auto;max-height:210px;display:block}
+.ar-diagram text {font:600 12px var(--font-body, system-ui);font-variant-numeric:tabular-nums}
+.ar-ratio {display:grid;gap:14px}
+.ar-ratio>div {display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px}
+.ar-ratio>div>div {display:flex;flex-wrap:wrap;gap:3px}
+.ar-ratio i {width:14px;height:18px;border-radius:3px}
+@media(prefers-reduced-motion:no-preference){.ar-diagram rect,.ar-diagram circle{transition:x .4s,y .4s,height .4s,width .4s,cx .4s,cy .4s}}
+.ar-beam {transform-origin:160px 43px}
+.ar-pan {transform-origin:0 0}
+.ar-weight-controls {display:flex;flex-wrap:wrap;gap:8px}
+.ar-weight-controls button {background:var(--surface2);border:1px solid var(--border);color:var(--text-main);padding:8px 12px;border-radius:8px;cursor:pointer}
+.ar-weight-controls button:disabled {opacity:.55}
+@media(prefers-reduced-motion:no-preference){
+  .ar-beam,.ar-pan {transition:transform .64s cubic-bezier(.22,.8,.32,1)}
+  .ar-builder {transition:opacity .4s}
+  .ar-building-arm {transform-origin:4px 4px;animation:ar-build 1.2s ease-in-out 2 alternate}
+}
+@keyframes ar-build {from{transform:rotate(-12deg)}to{transform:rotate(10deg)}}

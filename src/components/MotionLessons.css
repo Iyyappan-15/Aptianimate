@@ -1,0 +1,6 @@
+.ml-calendar {width:min(100%,24rem);margin:auto;text-align:center}
+.ml-calendar>div {display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin-top:.6rem}
+.ml-calendar span,.ml-calendar small {padding:.23rem;border-radius:4px}
+.ml-calendar span[aria-current=date] {background:var(--violet);color:white;font-weight:700}
+.ml-method>div {display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:2px}
+.ml-method span {display:grid;gap:4px;padding:6px 0;background:var(--surface2);font-size:.8rem}

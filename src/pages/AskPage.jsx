@@ -257,13 +257,13 @@ export default function AskPage({ navigate: _navigate, initialQuery = "" }) {
                 else if (revealed && isSelected) { bg = "rgba(239,68,68,0.1)"; border = "2px solid #EF4444"; color = "#EF4444"; }
                 else if (revealed) { bg = "var(--surface2)"; color = "var(--text-muted)"; }
                 return (
-                  <div key={key} onClick={() => !selectedOption && setSelectedOption(key)}
+                  <button type="button" key={key} onClick={() => !selectedOption && setSelectedOption(key)}
                     style={{ display: "flex", alignItems: "center", gap: "12px", padding: "12px 16px", background: bg, border, borderRadius: "10px", cursor: selectedOption ? "default" : "pointer", transition: "all 0.2s", color }}>
                     <span style={{ flexShrink: 0, width: "26px", height: "26px", borderRadius: "50%", background: isCorrect && revealed ? "#10B981" : "var(--surface2)", color: isCorrect && revealed ? "#fff" : "inherit", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "800", fontSize: "0.85rem", border: "1px solid var(--border)" }}>{key}</span>
                     <span style={{ fontWeight: "600", fontSize: "0.95rem" }}>{val}</span>
                     {revealed && isCorrect && <span style={{ marginLeft: "auto", fontWeight: "800" }}>✓</span>}
                     {revealed && isSelected && !isCorrect && <span style={{ marginLeft: "auto", fontWeight: "800" }}>✕</span>}
-                  </div>
+                  </button>
                 );
               })}
             </div>

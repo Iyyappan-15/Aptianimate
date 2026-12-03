@@ -285,7 +285,7 @@ export default function AISolver({ topicColor = 'var(--violet)', topicName = '' 
                 }
 
                 return (
-                  <div
+                  <button type="button"
                     key={key}
                     className={optionClass}
                     onClick={() => !selectedOption && setSelectedOption(key)}
@@ -294,7 +294,7 @@ export default function AISolver({ topicColor = 'var(--violet)', topicName = '' 
                     <span className="ai-option-val">{val}</span>
                     {showCorrectness && isCorrect && <span className="ai-option-tick">✓</span>}
                     {showCorrectness && isSelected && !isCorrect && <span className="ai-option-cross">✕</span>}
-                  </div>
+                  </button>
                 );
               })}
             </div>

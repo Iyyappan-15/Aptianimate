@@ -1,0 +1,19 @@
+.tt-stage {display:grid;gap:12px}
+.tt-surface {border-radius:12px;padding:12px;background:radial-gradient(ellipse at 50% 20%,#354d51,#18292e);color:#fff6df;overflow:hidden}
+.tt-surface svg {display:block;width:100%;max-height:255px}
+.tt-surface svg text {fill:#fcf4e4;font:600 13px system-ui,sans-serif}
+.tt-surface svg .tt-coin-letter {fill:#4c3616;font-weight:800}
+.tt-edge {fill:none;stroke:#b1c6c8;stroke-width:2}
+.tt-reveal,.tt-seat {transition:opacity .45s ease,fill .45s ease}
+.tt-hidden {opacity:0}
+.tt-route {transition:stroke-dashoffset .8s ease,transform .65s ease}
+.tt-seat {fill:#bb9577;stroke:#edcbae}
+.tt-seat.chosen {fill:#139d91;stroke:#aefff2}
+.tt-card-hand,.tt-tray {display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;padding:14px 0}
+.tt-card,.tt-dealt {font-weight:700;color:#433423;background:linear-gradient(140deg,#fffbed,#e8d8bb);border-radius:5px;box-shadow:0 3px 1px #9f8b72,0 5px 8px #17252b66;padding:8px;overflow-wrap:anywhere;text-align:center}
+.tt-card {transition:transform .45s ease,opacity .45s ease}
+.tt-picked {transform:translateY(-5px);opacity:.65}
+.tt-tray {position:relative;display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;margin:12px auto;max-width:330px}
+.tt-slot {border:1px dashed #adbfba;border-radius:6px;text-align:center;height:74px;margin:0 4px;padding-top:5px}
+.tt-dealt {position:absolute;top:29px;width:calc(50% - 16px);margin-left:8px;transition:left .6s ease,opacity .45s ease}
+@media(prefers-reduced-motion:reduce){.tt-stage * {transition:none!important}}
