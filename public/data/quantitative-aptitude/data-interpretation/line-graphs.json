@@ -4,2099 +4,5884 @@
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 1",
+    "question": "How many resolved tickets were recorded in March?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "135",
+      "120",
+      "150",
+      "180"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "135",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_001.png"
+    "setContext": "Support desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Support desk · Resolved tickets",
+      "xKey": "Month",
+      "yKeys": [
+        "Resolved tickets"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Resolved tickets": 120
+        },
+        {
+          "Month": "Feb",
+          "Resolved tickets": 150
+        },
+        {
+          "Month": "Mar",
+          "Resolved tickets": 135
+        },
+        {
+          "Month": "Apr",
+          "Resolved tickets": 180
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 135."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 135."
   },
   {
     "id": "DI_LINE_1_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 1",
+    "question": "How many more resolved tickets were recorded in April than in January?",
     "options": [
-      "Wrong 2",
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer"
+      "180",
+      "120",
+      "300",
+      "60"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "60",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_001.png"
+    "setContext": "Support desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Support desk · Resolved tickets",
+      "xKey": "Month",
+      "yKeys": [
+        "Resolved tickets"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Resolved tickets": 120
+        },
+        {
+          "Month": "Feb",
+          "Resolved tickets": 150
+        },
+        {
+          "Month": "Mar",
+          "Resolved tickets": 135
+        },
+        {
+          "Month": "Apr",
+          "Resolved tickets": 180
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 120.",
+      "April ends at 180.",
+      "Subtract the starting count: 180 − 120 = 60."
+    ],
+    "explanation": "January starts at 120. April ends at 180. Subtract the starting count: 180 − 120 = 60."
   },
   {
     "id": "DI_LINE_1_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 1",
+    "question": "What was the percentage change in resolved tickets from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer",
-      "Wrong 2"
+      "20%",
+      "125%",
+      "25%",
+      "-25%"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "25%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_001.png"
+    "setContext": "Support desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Support desk · Resolved tickets",
+      "xKey": "Month",
+      "yKeys": [
+        "Resolved tickets"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Resolved tickets": 120
+        },
+        {
+          "Month": "Feb",
+          "Resolved tickets": 150
+        },
+        {
+          "Month": "Mar",
+          "Resolved tickets": 135
+        },
+        {
+          "Month": "Apr",
+          "Resolved tickets": 180
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 120.",
+      "February reaches 150, a change of 150 − 120 = 30.",
+      "Divide the signed change by January: 30 ÷ 120 × 100 = 25%."
+    ],
+    "explanation": "January is the baseline: 120. February reaches 150, a change of 150 − 120 = 30. Divide the signed change by January: 30 ÷ 120 × 100 = 25%."
   },
   {
     "id": "DI_LINE_1_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 1",
+    "question": "What was the average monthly number of resolved tickets across the four months?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "146.25",
+      "585",
+      "195",
+      "150"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "146.25",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_001.png"
+    "setContext": "Support desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Support desk · Resolved tickets",
+      "xKey": "Month",
+      "yKeys": [
+        "Resolved tickets"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Resolved tickets": 120
+        },
+        {
+          "Month": "Feb",
+          "Resolved tickets": 150
+        },
+        {
+          "Month": "Mar",
+          "Resolved tickets": 135
+        },
+        {
+          "Month": "Apr",
+          "Resolved tickets": 180
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 120 + 150 + 135 + 180 = 585.",
+      "Divide by the four months: 585 ÷ 4 = 146.25."
+    ],
+    "explanation": "Add all four points: 120 + 150 + 135 + 180 = 585. Divide by the four months: 585 ÷ 4 = 146.25."
   },
   {
     "id": "DI_LINE_1_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 1",
+    "question": "If May records 10% more resolved tickets than April, how many would April and May record together?",
     "options": [
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 2",
-      "Wrong 1"
+      "180",
+      "378",
+      "360",
+      "198"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "378",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_001.png"
+    "setContext": "Support desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Support desk · Resolved tickets",
+      "xKey": "Month",
+      "yKeys": [
+        "Resolved tickets"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Resolved tickets": 120
+        },
+        {
+          "Month": "Feb",
+          "Resolved tickets": 150
+        },
+        {
+          "Month": "Mar",
+          "Resolved tickets": 135
+        },
+        {
+          "Month": "Apr",
+          "Resolved tickets": 180
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 180 as the baseline.",
+      "A 10% increase adds 18, giving 198 in May.",
+      "Combine the observed and forecast counts: 180 + 198 = 378."
+    ],
+    "explanation": "Use April’s observed value of 180 as the baseline. A 10% increase adds 18, giving 198 in May. Combine the observed and forecast counts: 180 + 198 = 378."
   },
   {
     "id": "DI_LINE_2_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 2",
+    "question": "How many shipped orders were recorded in March?",
     "options": [
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer",
-      "Wrong 2"
+      "240",
+      "210",
+      "270",
+      "300"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "270",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_002.png"
+    "setContext": "Fulfilment centre",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Fulfilment centre · Shipped orders",
+      "xKey": "Month",
+      "yKeys": [
+        "Shipped orders"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Shipped orders": 240
+        },
+        {
+          "Month": "Feb",
+          "Shipped orders": 210
+        },
+        {
+          "Month": "Mar",
+          "Shipped orders": 270
+        },
+        {
+          "Month": "Apr",
+          "Shipped orders": 300
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 270."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 270."
   },
   {
     "id": "DI_LINE_2_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 2",
+    "question": "How many more shipped orders were recorded in April than in January?",
     "options": [
-      "Correct Answer",
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1"
+      "60",
+      "300",
+      "240",
+      "540"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "60",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_002.png"
+    "setContext": "Fulfilment centre",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Fulfilment centre · Shipped orders",
+      "xKey": "Month",
+      "yKeys": [
+        "Shipped orders"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Shipped orders": 240
+        },
+        {
+          "Month": "Feb",
+          "Shipped orders": 210
+        },
+        {
+          "Month": "Mar",
+          "Shipped orders": 270
+        },
+        {
+          "Month": "Apr",
+          "Shipped orders": 300
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 240.",
+      "April ends at 300.",
+      "Subtract the starting count: 300 − 240 = 60."
+    ],
+    "explanation": "January starts at 240. April ends at 300. Subtract the starting count: 300 − 240 = 60."
   },
   {
     "id": "DI_LINE_2_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 2",
+    "question": "What was the percentage change in shipped orders from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 3",
-      "Wrong 2"
+      "-12.5%",
+      "-14.29%",
+      "87.5%",
+      "12.5%"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "-12.5%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_002.png"
+    "setContext": "Fulfilment centre",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Fulfilment centre · Shipped orders",
+      "xKey": "Month",
+      "yKeys": [
+        "Shipped orders"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Shipped orders": 240
+        },
+        {
+          "Month": "Feb",
+          "Shipped orders": 210
+        },
+        {
+          "Month": "Mar",
+          "Shipped orders": 270
+        },
+        {
+          "Month": "Apr",
+          "Shipped orders": 300
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 240.",
+      "February reaches 210, a change of 210 − 240 = -30.",
+      "Divide the signed change by January: -30 ÷ 240 × 100 = -12.5%."
+    ],
+    "explanation": "January is the baseline: 240. February reaches 210, a change of 210 − 240 = -30. Divide the signed change by January: -30 ÷ 240 × 100 = -12.5%."
   },
   {
     "id": "DI_LINE_2_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 2",
+    "question": "What was the average monthly number of shipped orders across the four months?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 3",
-      "Wrong 2"
+      "255",
+      "1,020",
+      "340",
+      "270"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "255",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_002.png"
+    "setContext": "Fulfilment centre",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Fulfilment centre · Shipped orders",
+      "xKey": "Month",
+      "yKeys": [
+        "Shipped orders"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Shipped orders": 240
+        },
+        {
+          "Month": "Feb",
+          "Shipped orders": 210
+        },
+        {
+          "Month": "Mar",
+          "Shipped orders": 270
+        },
+        {
+          "Month": "Apr",
+          "Shipped orders": 300
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 240 + 210 + 270 + 300 = 1020.",
+      "Divide by the four months: 1020 ÷ 4 = 255."
+    ],
+    "explanation": "Add all four points: 240 + 210 + 270 + 300 = 1020. Divide by the four months: 1020 ÷ 4 = 255."
   },
   {
     "id": "DI_LINE_2_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 2",
+    "question": "If May records 10% more shipped orders than April, how many would April and May record together?",
     "options": [
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 2"
+      "300",
+      "600",
+      "630",
+      "330"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "630",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_002.png"
+    "setContext": "Fulfilment centre",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Fulfilment centre · Shipped orders",
+      "xKey": "Month",
+      "yKeys": [
+        "Shipped orders"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Shipped orders": 240
+        },
+        {
+          "Month": "Feb",
+          "Shipped orders": 210
+        },
+        {
+          "Month": "Mar",
+          "Shipped orders": 270
+        },
+        {
+          "Month": "Apr",
+          "Shipped orders": 300
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 300 as the baseline.",
+      "A 10% increase adds 30, giving 330 in May.",
+      "Combine the observed and forecast counts: 300 + 330 = 630."
+    ],
+    "explanation": "Use April’s observed value of 300 as the baseline. A 10% increase adds 30, giving 330 in May. Combine the observed and forecast counts: 300 + 330 = 630."
   },
   {
     "id": "DI_LINE_3_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 3",
+    "question": "How many completed interviews were recorded in March?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "60",
+      "40",
+      "48",
+      "50"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "60",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_003.png"
+    "setContext": "Hiring team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Hiring team · Completed interviews",
+      "xKey": "Month",
+      "yKeys": [
+        "Completed interviews"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Completed interviews": 40
+        },
+        {
+          "Month": "Feb",
+          "Completed interviews": 48
+        },
+        {
+          "Month": "Mar",
+          "Completed interviews": 60
+        },
+        {
+          "Month": "Apr",
+          "Completed interviews": 50
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 60."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 60."
   },
   {
     "id": "DI_LINE_3_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 3",
+    "question": "How many more completed interviews were recorded in April than in January?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "50",
+      "40",
+      "90",
+      "10"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "10",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_003.png"
+    "setContext": "Hiring team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Hiring team · Completed interviews",
+      "xKey": "Month",
+      "yKeys": [
+        "Completed interviews"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Completed interviews": 40
+        },
+        {
+          "Month": "Feb",
+          "Completed interviews": 48
+        },
+        {
+          "Month": "Mar",
+          "Completed interviews": 60
+        },
+        {
+          "Month": "Apr",
+          "Completed interviews": 50
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 40.",
+      "April ends at 50.",
+      "Subtract the starting count: 50 − 40 = 10."
+    ],
+    "explanation": "January starts at 40. April ends at 50. Subtract the starting count: 50 − 40 = 10."
   },
   {
     "id": "DI_LINE_3_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 3",
+    "question": "What was the percentage change in completed interviews from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Wrong 2",
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer"
+      "16.67%",
+      "120%",
+      "-20%",
+      "20%"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "20%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_003.png"
+    "setContext": "Hiring team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Hiring team · Completed interviews",
+      "xKey": "Month",
+      "yKeys": [
+        "Completed interviews"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Completed interviews": 40
+        },
+        {
+          "Month": "Feb",
+          "Completed interviews": 48
+        },
+        {
+          "Month": "Mar",
+          "Completed interviews": 60
+        },
+        {
+          "Month": "Apr",
+          "Completed interviews": 50
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 40.",
+      "February reaches 48, a change of 48 − 40 = 8.",
+      "Divide the signed change by January: 8 ÷ 40 × 100 = 20%."
+    ],
+    "explanation": "January is the baseline: 40. February reaches 48, a change of 48 − 40 = 8. Divide the signed change by January: 8 ÷ 40 × 100 = 20%."
   },
   {
     "id": "DI_LINE_3_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 3",
+    "question": "What was the average monthly number of completed interviews across the four months?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "198",
+      "66",
+      "45",
+      "49.5"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "49.5",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_003.png"
+    "setContext": "Hiring team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Hiring team · Completed interviews",
+      "xKey": "Month",
+      "yKeys": [
+        "Completed interviews"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Completed interviews": 40
+        },
+        {
+          "Month": "Feb",
+          "Completed interviews": 48
+        },
+        {
+          "Month": "Mar",
+          "Completed interviews": 60
+        },
+        {
+          "Month": "Apr",
+          "Completed interviews": 50
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 40 + 48 + 60 + 50 = 198.",
+      "Divide by the four months: 198 ÷ 4 = 49.5."
+    ],
+    "explanation": "Add all four points: 40 + 48 + 60 + 50 = 198. Divide by the four months: 198 ÷ 4 = 49.5."
   },
   {
     "id": "DI_LINE_3_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 3",
+    "question": "If May records 10% more completed interviews than April, how many would April and May record together?",
     "options": [
-      "Wrong 2",
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer"
+      "50",
+      "100",
+      "55",
+      "105"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "105",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_003.png"
+    "setContext": "Hiring team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Hiring team · Completed interviews",
+      "xKey": "Month",
+      "yKeys": [
+        "Completed interviews"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Completed interviews": 40
+        },
+        {
+          "Month": "Feb",
+          "Completed interviews": 48
+        },
+        {
+          "Month": "Mar",
+          "Completed interviews": 60
+        },
+        {
+          "Month": "Apr",
+          "Completed interviews": 50
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 50 as the baseline.",
+      "A 10% increase adds 5, giving 55 in May.",
+      "Combine the observed and forecast counts: 50 + 55 = 105."
+    ],
+    "explanation": "Use April’s observed value of 50 as the baseline. A 10% increase adds 5, giving 55 in May. Combine the observed and forecast counts: 50 + 55 = 105."
   },
   {
     "id": "DI_LINE_4_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 4",
+    "question": "How many actual new subscribers were recorded in March?",
     "options": [
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 2"
+      "320",
+      "400",
+      "360",
+      "480"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "360",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_004.png"
+    "setContext": "Subscription service",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Subscription service · New subscribers",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 320,
+          "Target": 352
+        },
+        {
+          "Month": "Feb",
+          "Actual": 400,
+          "Target": 360
+        },
+        {
+          "Month": "Mar",
+          "Actual": 360,
+          "Target": 378
+        },
+        {
+          "Month": "Apr",
+          "Actual": 480,
+          "Target": 456
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 360."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 360."
   },
   {
     "id": "DI_LINE_4_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 4",
+    "question": "How many more actual new subscribers were recorded in April than in January?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "160",
+      "480",
+      "320",
+      "800"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "160",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_004.png"
+    "setContext": "Subscription service",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Subscription service · New subscribers",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 320,
+          "Target": 352
+        },
+        {
+          "Month": "Feb",
+          "Actual": 400,
+          "Target": 360
+        },
+        {
+          "Month": "Mar",
+          "Actual": 360,
+          "Target": 378
+        },
+        {
+          "Month": "Apr",
+          "Actual": 480,
+          "Target": 456
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 320.",
+      "April ends at 480.",
+      "Subtract the starting count: 480 − 320 = 160."
+    ],
+    "explanation": "January starts at 320. April ends at 480. Subtract the starting count: 480 − 320 = 160."
   },
   {
     "id": "DI_LINE_4_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 4",
+    "question": "In which month did actual new subscribers first exceed the monthly target?",
     "options": [
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2"
+      "January",
+      "February",
+      "March",
+      "April"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "February",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_004.png"
+    "setContext": "Subscription service",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Subscription service · New subscribers",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 320,
+          "Target": 352
+        },
+        {
+          "Month": "Feb",
+          "Actual": 400,
+          "Target": 360
+        },
+        {
+          "Month": "Mar",
+          "Actual": 360,
+          "Target": 378
+        },
+        {
+          "Month": "Apr",
+          "Actual": 480,
+          "Target": 456
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "In January, actual (320) is below target (352).",
+      "In February, actual reaches 400 while the target is 360.",
+      "February is the first observed month above target, by 40."
+    ],
+    "explanation": "In January, actual (320) is below target (352). In February, actual reaches 400 while the target is 360. February is the first observed month above target, by 40."
   },
   {
     "id": "DI_LINE_4_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 4",
+    "question": "What was the average monthly number of actual new subscribers across the four months?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "1,560",
+      "520",
+      "400",
+      "390"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "390",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_004.png"
+    "setContext": "Subscription service",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Subscription service · New subscribers",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 320,
+          "Target": 352
+        },
+        {
+          "Month": "Feb",
+          "Actual": 400,
+          "Target": 360
+        },
+        {
+          "Month": "Mar",
+          "Actual": 360,
+          "Target": 378
+        },
+        {
+          "Month": "Apr",
+          "Actual": 480,
+          "Target": 456
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 320 + 400 + 360 + 480 = 1560.",
+      "Divide by the four months: 1560 ÷ 4 = 390."
+    ],
+    "explanation": "Add all four points: 320 + 400 + 360 + 480 = 1560. Divide by the four months: 1560 ÷ 4 = 390."
   },
   {
     "id": "DI_LINE_4_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 4",
+    "question": "If May records 10% more actual new subscribers than April, how many would April and May record together?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "1,008",
+      "480",
+      "960",
+      "528"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "1,008",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_004.png"
+    "setContext": "Subscription service",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Subscription service · New subscribers",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 320,
+          "Target": 352
+        },
+        {
+          "Month": "Feb",
+          "Actual": 400,
+          "Target": 360
+        },
+        {
+          "Month": "Mar",
+          "Actual": 360,
+          "Target": 378
+        },
+        {
+          "Month": "Apr",
+          "Actual": 480,
+          "Target": 456
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 480 as the baseline.",
+      "A 10% increase adds 48, giving 528 in May.",
+      "Combine the observed and forecast counts: 480 + 528 = 1,008."
+    ],
+    "explanation": "Use April’s observed value of 480 as the baseline. A 10% increase adds 48, giving 528 in May. Combine the observed and forecast counts: 480 + 528 = 1,008."
   },
   {
     "id": "DI_LINE_5_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 5",
+    "question": "How many paid upgrades were recorded in March?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 3",
-      "Wrong 2"
+      "96",
+      "80",
+      "100",
+      "120"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "96",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_005.png"
+    "setContext": "Mobile app",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Mobile app · Paid upgrades",
+      "xKey": "Month",
+      "yKeys": [
+        "Paid upgrades"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Paid upgrades": 80
+        },
+        {
+          "Month": "Feb",
+          "Paid upgrades": 100
+        },
+        {
+          "Month": "Mar",
+          "Paid upgrades": 96
+        },
+        {
+          "Month": "Apr",
+          "Paid upgrades": 120
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 96."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 96."
   },
   {
     "id": "DI_LINE_5_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 5",
+    "question": "How many more paid upgrades were recorded in April than in January?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "120",
+      "80",
+      "200",
+      "40"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "40",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_005.png"
+    "setContext": "Mobile app",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Mobile app · Paid upgrades",
+      "xKey": "Month",
+      "yKeys": [
+        "Paid upgrades"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Paid upgrades": 80
+        },
+        {
+          "Month": "Feb",
+          "Paid upgrades": 100
+        },
+        {
+          "Month": "Mar",
+          "Paid upgrades": 96
+        },
+        {
+          "Month": "Apr",
+          "Paid upgrades": 120
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 80.",
+      "April ends at 120.",
+      "Subtract the starting count: 120 − 80 = 40."
+    ],
+    "explanation": "January starts at 80. April ends at 120. Subtract the starting count: 120 − 80 = 40."
   },
   {
     "id": "DI_LINE_5_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 5",
+    "question": "What was the percentage change in paid upgrades from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Wrong 2",
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer"
+      "20%",
+      "125%",
+      "-25%",
+      "25%"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "25%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_005.png"
+    "setContext": "Mobile app",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Mobile app · Paid upgrades",
+      "xKey": "Month",
+      "yKeys": [
+        "Paid upgrades"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Paid upgrades": 80
+        },
+        {
+          "Month": "Feb",
+          "Paid upgrades": 100
+        },
+        {
+          "Month": "Mar",
+          "Paid upgrades": 96
+        },
+        {
+          "Month": "Apr",
+          "Paid upgrades": 120
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 80.",
+      "February reaches 100, a change of 100 − 80 = 20.",
+      "Divide the signed change by January: 20 ÷ 80 × 100 = 25%."
+    ],
+    "explanation": "January is the baseline: 80. February reaches 100, a change of 100 − 80 = 20. Divide the signed change by January: 20 ÷ 80 × 100 = 25%."
   },
   {
     "id": "DI_LINE_5_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 5",
+    "question": "What was the average monthly number of paid upgrades across the four months?",
     "options": [
-      "Wrong 2",
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer"
+      "396",
+      "132",
+      "100",
+      "99"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "99",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_005.png"
+    "setContext": "Mobile app",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Mobile app · Paid upgrades",
+      "xKey": "Month",
+      "yKeys": [
+        "Paid upgrades"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Paid upgrades": 80
+        },
+        {
+          "Month": "Feb",
+          "Paid upgrades": 100
+        },
+        {
+          "Month": "Mar",
+          "Paid upgrades": 96
+        },
+        {
+          "Month": "Apr",
+          "Paid upgrades": 120
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 80 + 100 + 96 + 120 = 396.",
+      "Divide by the four months: 396 ÷ 4 = 99."
+    ],
+    "explanation": "Add all four points: 80 + 100 + 96 + 120 = 396. Divide by the four months: 396 ÷ 4 = 99."
   },
   {
     "id": "DI_LINE_5_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 5",
+    "question": "If May records 10% more paid upgrades than April, how many would April and May record together?",
     "options": [
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3",
-      "Correct Answer"
+      "120",
+      "240",
+      "132",
+      "252"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "252",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_005.png"
+    "setContext": "Mobile app",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Mobile app · Paid upgrades",
+      "xKey": "Month",
+      "yKeys": [
+        "Paid upgrades"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Paid upgrades": 80
+        },
+        {
+          "Month": "Feb",
+          "Paid upgrades": 100
+        },
+        {
+          "Month": "Mar",
+          "Paid upgrades": 96
+        },
+        {
+          "Month": "Apr",
+          "Paid upgrades": 120
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 120 as the baseline.",
+      "A 10% increase adds 12, giving 132 in May.",
+      "Combine the observed and forecast counts: 120 + 132 = 252."
+    ],
+    "explanation": "Use April’s observed value of 120 as the baseline. A 10% increase adds 12, giving 132 in May. Combine the observed and forecast counts: 120 + 132 = 252."
   },
   {
     "id": "DI_LINE_6_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 6",
+    "question": "How many dispatched pallets were recorded in March?",
     "options": [
-      "Correct Answer",
-      "Wrong 3",
-      "Wrong 1",
-      "Wrong 2"
+      "140",
+      "150",
+      "165",
+      "180"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "140",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_006.png"
+    "setContext": "Regional warehouse",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Regional warehouse · Dispatched pallets",
+      "xKey": "Month",
+      "yKeys": [
+        "Dispatched pallets"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Dispatched pallets": 150
+        },
+        {
+          "Month": "Feb",
+          "Dispatched pallets": 165
+        },
+        {
+          "Month": "Mar",
+          "Dispatched pallets": 140
+        },
+        {
+          "Month": "Apr",
+          "Dispatched pallets": 180
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 140."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 140."
   },
   {
     "id": "DI_LINE_6_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 6",
+    "question": "How many more dispatched pallets were recorded in April than in January?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "30",
+      "180",
+      "150",
+      "330"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "30",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_006.png"
+    "setContext": "Regional warehouse",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Regional warehouse · Dispatched pallets",
+      "xKey": "Month",
+      "yKeys": [
+        "Dispatched pallets"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Dispatched pallets": 150
+        },
+        {
+          "Month": "Feb",
+          "Dispatched pallets": 165
+        },
+        {
+          "Month": "Mar",
+          "Dispatched pallets": 140
+        },
+        {
+          "Month": "Apr",
+          "Dispatched pallets": 180
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 150.",
+      "April ends at 180.",
+      "Subtract the starting count: 180 − 150 = 30."
+    ],
+    "explanation": "January starts at 150. April ends at 180. Subtract the starting count: 180 − 150 = 30."
   },
   {
     "id": "DI_LINE_6_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 6",
+    "question": "What was the percentage change in dispatched pallets from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 3",
-      "Wrong 2"
+      "10%",
+      "9.09%",
+      "110%",
+      "-10%"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "10%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_006.png"
+    "setContext": "Regional warehouse",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Regional warehouse · Dispatched pallets",
+      "xKey": "Month",
+      "yKeys": [
+        "Dispatched pallets"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Dispatched pallets": 150
+        },
+        {
+          "Month": "Feb",
+          "Dispatched pallets": 165
+        },
+        {
+          "Month": "Mar",
+          "Dispatched pallets": 140
+        },
+        {
+          "Month": "Apr",
+          "Dispatched pallets": 180
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 150.",
+      "February reaches 165, a change of 165 − 150 = 15.",
+      "Divide the signed change by January: 15 ÷ 150 × 100 = 10%."
+    ],
+    "explanation": "January is the baseline: 150. February reaches 165, a change of 165 − 150 = 15. Divide the signed change by January: 15 ÷ 150 × 100 = 10%."
   },
   {
     "id": "DI_LINE_6_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 6",
+    "question": "What was the average monthly number of dispatched pallets across the four months?",
     "options": [
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer",
-      "Wrong 2"
+      "635",
+      "211.67",
+      "158.75",
+      "165"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "158.75",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_006.png"
+    "setContext": "Regional warehouse",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Regional warehouse · Dispatched pallets",
+      "xKey": "Month",
+      "yKeys": [
+        "Dispatched pallets"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Dispatched pallets": 150
+        },
+        {
+          "Month": "Feb",
+          "Dispatched pallets": 165
+        },
+        {
+          "Month": "Mar",
+          "Dispatched pallets": 140
+        },
+        {
+          "Month": "Apr",
+          "Dispatched pallets": 180
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 150 + 165 + 140 + 180 = 635.",
+      "Divide by the four months: 635 ÷ 4 = 158.75."
+    ],
+    "explanation": "Add all four points: 150 + 165 + 140 + 180 = 635. Divide by the four months: 635 ÷ 4 = 158.75."
   },
   {
     "id": "DI_LINE_6_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 6",
+    "question": "If May records 10% more dispatched pallets than April, how many would April and May record together?",
     "options": [
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 2"
+      "180",
+      "360",
+      "378",
+      "198"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "378",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_006.png"
+    "setContext": "Regional warehouse",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Regional warehouse · Dispatched pallets",
+      "xKey": "Month",
+      "yKeys": [
+        "Dispatched pallets"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Dispatched pallets": 150
+        },
+        {
+          "Month": "Feb",
+          "Dispatched pallets": 165
+        },
+        {
+          "Month": "Mar",
+          "Dispatched pallets": 140
+        },
+        {
+          "Month": "Apr",
+          "Dispatched pallets": 180
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 180 as the baseline.",
+      "A 10% increase adds 18, giving 198 in May.",
+      "Combine the observed and forecast counts: 180 + 198 = 378."
+    ],
+    "explanation": "Use April’s observed value of 180 as the baseline. A 10% increase adds 18, giving 198 in May. Combine the observed and forecast counts: 180 + 198 = 378."
   },
   {
     "id": "DI_LINE_7_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 7",
+    "question": "How many processed claims were recorded in March?",
     "options": [
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 2",
-      "Wrong 1"
+      "200",
+      "220",
+      "240",
+      "260"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "220",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_007.png"
+    "setContext": "Insurance office",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Insurance office · Processed claims",
+      "xKey": "Month",
+      "yKeys": [
+        "Processed claims"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Processed claims": 200
+        },
+        {
+          "Month": "Feb",
+          "Processed claims": 240
+        },
+        {
+          "Month": "Mar",
+          "Processed claims": 220
+        },
+        {
+          "Month": "Apr",
+          "Processed claims": 260
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 220."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 220."
   },
   {
     "id": "DI_LINE_7_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 7",
+    "question": "How many more processed claims were recorded in April than in January?",
     "options": [
-      "Wrong 2",
-      "Correct Answer",
-      "Wrong 3",
-      "Wrong 1"
+      "260",
+      "60",
+      "200",
+      "460"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "60",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_007.png"
+    "setContext": "Insurance office",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Insurance office · Processed claims",
+      "xKey": "Month",
+      "yKeys": [
+        "Processed claims"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Processed claims": 200
+        },
+        {
+          "Month": "Feb",
+          "Processed claims": 240
+        },
+        {
+          "Month": "Mar",
+          "Processed claims": 220
+        },
+        {
+          "Month": "Apr",
+          "Processed claims": 260
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 200.",
+      "April ends at 260.",
+      "Subtract the starting count: 260 − 200 = 60."
+    ],
+    "explanation": "January starts at 200. April ends at 260. Subtract the starting count: 260 − 200 = 60."
   },
   {
     "id": "DI_LINE_7_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 7",
+    "question": "What was the percentage change in processed claims from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "16.67%",
+      "120%",
+      "-20%",
+      "20%"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "20%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_007.png"
+    "setContext": "Insurance office",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Insurance office · Processed claims",
+      "xKey": "Month",
+      "yKeys": [
+        "Processed claims"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Processed claims": 200
+        },
+        {
+          "Month": "Feb",
+          "Processed claims": 240
+        },
+        {
+          "Month": "Mar",
+          "Processed claims": 220
+        },
+        {
+          "Month": "Apr",
+          "Processed claims": 260
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 200.",
+      "February reaches 240, a change of 240 − 200 = 40.",
+      "Divide the signed change by January: 40 ÷ 200 × 100 = 20%."
+    ],
+    "explanation": "January is the baseline: 200. February reaches 240, a change of 240 − 200 = 40. Divide the signed change by January: 40 ÷ 200 × 100 = 20%."
   },
   {
     "id": "DI_LINE_7_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 7",
+    "question": "What was the average monthly number of processed claims across the four months?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "230",
+      "920",
+      "306.67",
+      "261"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "230",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_007.png"
+    "setContext": "Insurance office",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Insurance office · Processed claims",
+      "xKey": "Month",
+      "yKeys": [
+        "Processed claims"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Processed claims": 200
+        },
+        {
+          "Month": "Feb",
+          "Processed claims": 240
+        },
+        {
+          "Month": "Mar",
+          "Processed claims": 220
+        },
+        {
+          "Month": "Apr",
+          "Processed claims": 260
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 200 + 240 + 220 + 260 = 920.",
+      "Divide by the four months: 920 ÷ 4 = 230."
+    ],
+    "explanation": "Add all four points: 200 + 240 + 220 + 260 = 920. Divide by the four months: 920 ÷ 4 = 230."
   },
   {
     "id": "DI_LINE_7_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 7",
+    "question": "If May records 10% more processed claims than April, how many would April and May record together?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "260",
+      "520",
+      "286",
+      "546"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "546",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_007.png"
+    "setContext": "Insurance office",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Insurance office · Processed claims",
+      "xKey": "Month",
+      "yKeys": [
+        "Processed claims"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Processed claims": 200
+        },
+        {
+          "Month": "Feb",
+          "Processed claims": 240
+        },
+        {
+          "Month": "Mar",
+          "Processed claims": 220
+        },
+        {
+          "Month": "Apr",
+          "Processed claims": 260
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 260 as the baseline.",
+      "A 10% increase adds 26, giving 286 in May.",
+      "Combine the observed and forecast counts: 260 + 286 = 546."
+    ],
+    "explanation": "Use April’s observed value of 260 as the baseline. A 10% increase adds 26, giving 286 in May. Combine the observed and forecast counts: 260 + 286 = 546."
   },
   {
     "id": "DI_LINE_8_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 8",
+    "question": "How many actual course completions were recorded in March?",
     "options": [
-      "Wrong 2",
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer"
+      "60",
+      "72",
+      "84",
+      "90"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "90",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_008.png"
+    "setContext": "Training team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Training team · Course completions",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 60,
+          "Target": 66
+        },
+        {
+          "Month": "Feb",
+          "Actual": 72,
+          "Target": 65
+        },
+        {
+          "Month": "Mar",
+          "Actual": 90,
+          "Target": 94
+        },
+        {
+          "Month": "Apr",
+          "Actual": 84,
+          "Target": 80
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 90."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 90."
   },
   {
     "id": "DI_LINE_8_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 8",
+    "question": "How many more actual course completions were recorded in April than in January?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "84",
+      "60",
+      "144",
+      "24"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "24",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_008.png"
+    "setContext": "Training team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Training team · Course completions",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 60,
+          "Target": 66
+        },
+        {
+          "Month": "Feb",
+          "Actual": 72,
+          "Target": 65
+        },
+        {
+          "Month": "Mar",
+          "Actual": 90,
+          "Target": 94
+        },
+        {
+          "Month": "Apr",
+          "Actual": 84,
+          "Target": 80
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 60.",
+      "April ends at 84.",
+      "Subtract the starting count: 84 − 60 = 24."
+    ],
+    "explanation": "January starts at 60. April ends at 84. Subtract the starting count: 84 − 60 = 24."
   },
   {
     "id": "DI_LINE_8_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 8",
+    "question": "In which month did actual course completions first exceed the monthly target?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "January",
+      "March",
+      "April",
+      "February"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "February",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_008.png"
+    "setContext": "Training team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Training team · Course completions",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 60,
+          "Target": 66
+        },
+        {
+          "Month": "Feb",
+          "Actual": 72,
+          "Target": 65
+        },
+        {
+          "Month": "Mar",
+          "Actual": 90,
+          "Target": 94
+        },
+        {
+          "Month": "Apr",
+          "Actual": 84,
+          "Target": 80
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "In January, actual (60) is below target (66).",
+      "In February, actual reaches 72 while the target is 65.",
+      "February is the first observed month above target, by 7."
+    ],
+    "explanation": "In January, actual (60) is below target (66). In February, actual reaches 72 while the target is 65. February is the first observed month above target, by 7."
   },
   {
     "id": "DI_LINE_8_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 8",
+    "question": "What was the average monthly number of actual course completions across the four months?",
     "options": [
-      "Wrong 2",
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer"
+      "306",
+      "102",
+      "72",
+      "76.5"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "76.5",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_008.png"
+    "setContext": "Training team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Training team · Course completions",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 60,
+          "Target": 66
+        },
+        {
+          "Month": "Feb",
+          "Actual": 72,
+          "Target": 65
+        },
+        {
+          "Month": "Mar",
+          "Actual": 90,
+          "Target": 94
+        },
+        {
+          "Month": "Apr",
+          "Actual": 84,
+          "Target": 80
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 60 + 72 + 90 + 84 = 306.",
+      "Divide by the four months: 306 ÷ 4 = 76.5."
+    ],
+    "explanation": "Add all four points: 60 + 72 + 90 + 84 = 306. Divide by the four months: 306 ÷ 4 = 76.5."
   },
   {
     "id": "DI_LINE_8_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 8",
+    "question": "If May records 100% more actual course completions than April, how many would April and May record together?",
     "options": [
-      "Wrong 2",
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 1"
+      "84",
+      "168",
+      "252",
+      "85"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "252",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_008.png"
+    "setContext": "Training team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Training team · Course completions",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 60,
+          "Target": 66
+        },
+        {
+          "Month": "Feb",
+          "Actual": 72,
+          "Target": 65
+        },
+        {
+          "Month": "Mar",
+          "Actual": 90,
+          "Target": 94
+        },
+        {
+          "Month": "Apr",
+          "Actual": 84,
+          "Target": 80
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "April recorded 84.",
+      "A 100% increase doubles that value to 168 in May.",
+      "The combined count is 84 + 168 = 252."
+    ],
+    "explanation": "April recorded 84. A 100% increase doubles that value to 168 in May. The combined count is 84 + 168 = 252."
   },
   {
     "id": "DI_LINE_9_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 9",
+    "question": "How many signed contracts were recorded in March?",
     "options": [
-      "Wrong 2",
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 1"
+      "24",
+      "30",
+      "27",
+      "36"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "27",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_009.png"
+    "setContext": "Sales desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Sales desk · Signed contracts",
+      "xKey": "Month",
+      "yKeys": [
+        "Signed contracts"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Signed contracts": 24
+        },
+        {
+          "Month": "Feb",
+          "Signed contracts": 30
+        },
+        {
+          "Month": "Mar",
+          "Signed contracts": 27
+        },
+        {
+          "Month": "Apr",
+          "Signed contracts": 36
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 27."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 27."
   },
   {
     "id": "DI_LINE_9_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 9",
+    "question": "How many more signed contracts were recorded in April than in January?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "36",
+      "24",
+      "60",
+      "12"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "12",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_009.png"
+    "setContext": "Sales desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Sales desk · Signed contracts",
+      "xKey": "Month",
+      "yKeys": [
+        "Signed contracts"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Signed contracts": 24
+        },
+        {
+          "Month": "Feb",
+          "Signed contracts": 30
+        },
+        {
+          "Month": "Mar",
+          "Signed contracts": 27
+        },
+        {
+          "Month": "Apr",
+          "Signed contracts": 36
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 24.",
+      "April ends at 36.",
+      "Subtract the starting count: 36 − 24 = 12."
+    ],
+    "explanation": "January starts at 24. April ends at 36. Subtract the starting count: 36 − 24 = 12."
   },
   {
     "id": "DI_LINE_9_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 9",
+    "question": "What was the percentage change in signed contracts from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "25%",
+      "20%",
+      "125%",
+      "-25%"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "25%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_009.png"
+    "setContext": "Sales desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Sales desk · Signed contracts",
+      "xKey": "Month",
+      "yKeys": [
+        "Signed contracts"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Signed contracts": 24
+        },
+        {
+          "Month": "Feb",
+          "Signed contracts": 30
+        },
+        {
+          "Month": "Mar",
+          "Signed contracts": 27
+        },
+        {
+          "Month": "Apr",
+          "Signed contracts": 36
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 24.",
+      "February reaches 30, a change of 30 − 24 = 6.",
+      "Divide the signed change by January: 6 ÷ 24 × 100 = 25%."
+    ],
+    "explanation": "January is the baseline: 24. February reaches 30, a change of 30 − 24 = 6. Divide the signed change by January: 6 ÷ 24 × 100 = 25%."
   },
   {
     "id": "DI_LINE_9_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 9",
+    "question": "What was the average monthly number of signed contracts across the four months?",
     "options": [
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer",
-      "Wrong 3"
+      "117",
+      "39",
+      "29.25",
+      "30"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "29.25",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_009.png"
+    "setContext": "Sales desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Sales desk · Signed contracts",
+      "xKey": "Month",
+      "yKeys": [
+        "Signed contracts"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Signed contracts": 24
+        },
+        {
+          "Month": "Feb",
+          "Signed contracts": 30
+        },
+        {
+          "Month": "Mar",
+          "Signed contracts": 27
+        },
+        {
+          "Month": "Apr",
+          "Signed contracts": 36
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 24 + 30 + 27 + 36 = 117.",
+      "Divide by the four months: 117 ÷ 4 = 29.25."
+    ],
+    "explanation": "Add all four points: 24 + 30 + 27 + 36 = 117. Divide by the four months: 117 ÷ 4 = 29.25."
   },
   {
     "id": "DI_LINE_9_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 9",
+    "question": "If May records 100% more signed contracts than April, how many would April and May record together?",
     "options": [
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer",
-      "Wrong 3"
+      "36",
+      "72",
+      "108",
+      "37"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "108",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_009.png"
+    "setContext": "Sales desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Sales desk · Signed contracts",
+      "xKey": "Month",
+      "yKeys": [
+        "Signed contracts"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Signed contracts": 24
+        },
+        {
+          "Month": "Feb",
+          "Signed contracts": 30
+        },
+        {
+          "Month": "Mar",
+          "Signed contracts": 27
+        },
+        {
+          "Month": "Apr",
+          "Signed contracts": 36
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "April recorded 36.",
+      "A 100% increase doubles that value to 72 in May.",
+      "The combined count is 36 + 72 = 108."
+    ],
+    "explanation": "April recorded 36. A 100% increase doubles that value to 72 in May. The combined count is 36 + 72 = 108."
   },
   {
     "id": "DI_LINE_10_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 10",
+    "question": "How many completed repairs were recorded in March?",
     "options": [
-      "Wrong 2",
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer"
+      "160",
+      "200",
+      "240",
+      "180"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "180",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_010.png"
+    "setContext": "Service centre",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Service centre · Completed repairs",
+      "xKey": "Month",
+      "yKeys": [
+        "Completed repairs"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Completed repairs": 160
+        },
+        {
+          "Month": "Feb",
+          "Completed repairs": 200
+        },
+        {
+          "Month": "Mar",
+          "Completed repairs": 180
+        },
+        {
+          "Month": "Apr",
+          "Completed repairs": 240
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 180."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 180."
   },
   {
     "id": "DI_LINE_10_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 10",
+    "question": "How many more completed repairs were recorded in April than in January?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "80",
+      "240",
+      "160",
+      "400"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "80",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_010.png"
+    "setContext": "Service centre",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Service centre · Completed repairs",
+      "xKey": "Month",
+      "yKeys": [
+        "Completed repairs"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Completed repairs": 160
+        },
+        {
+          "Month": "Feb",
+          "Completed repairs": 200
+        },
+        {
+          "Month": "Mar",
+          "Completed repairs": 180
+        },
+        {
+          "Month": "Apr",
+          "Completed repairs": 240
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 160.",
+      "April ends at 240.",
+      "Subtract the starting count: 240 − 160 = 80."
+    ],
+    "explanation": "January starts at 160. April ends at 240. Subtract the starting count: 240 − 160 = 80."
   },
   {
     "id": "DI_LINE_10_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 10",
+    "question": "What was the percentage change in completed repairs from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "20%",
+      "125%",
+      "-25%",
+      "25%"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "25%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_010.png"
+    "setContext": "Service centre",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Service centre · Completed repairs",
+      "xKey": "Month",
+      "yKeys": [
+        "Completed repairs"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Completed repairs": 160
+        },
+        {
+          "Month": "Feb",
+          "Completed repairs": 200
+        },
+        {
+          "Month": "Mar",
+          "Completed repairs": 180
+        },
+        {
+          "Month": "Apr",
+          "Completed repairs": 240
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 160.",
+      "February reaches 200, a change of 200 − 160 = 40.",
+      "Divide the signed change by January: 40 ÷ 160 × 100 = 25%."
+    ],
+    "explanation": "January is the baseline: 160. February reaches 200, a change of 200 − 160 = 40. Divide the signed change by January: 40 ÷ 160 × 100 = 25%."
   },
   {
     "id": "DI_LINE_10_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 10",
+    "question": "What was the average monthly number of completed repairs across the four months?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "195",
+      "780",
+      "260",
+      "200"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "195",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_010.png"
+    "setContext": "Service centre",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Service centre · Completed repairs",
+      "xKey": "Month",
+      "yKeys": [
+        "Completed repairs"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Completed repairs": 160
+        },
+        {
+          "Month": "Feb",
+          "Completed repairs": 200
+        },
+        {
+          "Month": "Mar",
+          "Completed repairs": 180
+        },
+        {
+          "Month": "Apr",
+          "Completed repairs": 240
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 160 + 200 + 180 + 240 = 780.",
+      "Divide by the four months: 780 ÷ 4 = 195."
+    ],
+    "explanation": "Add all four points: 160 + 200 + 180 + 240 = 780. Divide by the four months: 780 ÷ 4 = 195."
   },
   {
     "id": "DI_LINE_10_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 10",
+    "question": "If May records 10% more completed repairs than April, how many would April and May record together?",
     "options": [
-      "Wrong 2",
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer"
+      "240",
+      "480",
+      "264",
+      "504"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "504",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_010.png"
+    "setContext": "Service centre",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Service centre · Completed repairs",
+      "xKey": "Month",
+      "yKeys": [
+        "Completed repairs"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Completed repairs": 160
+        },
+        {
+          "Month": "Feb",
+          "Completed repairs": 200
+        },
+        {
+          "Month": "Mar",
+          "Completed repairs": 180
+        },
+        {
+          "Month": "Apr",
+          "Completed repairs": 240
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 240 as the baseline.",
+      "A 10% increase adds 24, giving 264 in May.",
+      "Combine the observed and forecast counts: 240 + 264 = 504."
+    ],
+    "explanation": "Use April’s observed value of 240 as the baseline. A 10% increase adds 24, giving 264 in May. Combine the observed and forecast counts: 240 + 264 = 504."
   },
   {
     "id": "DI_LINE_11_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 11",
+    "question": "How many online orders were recorded in March?",
     "options": [
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 2"
+      "300",
+      "360",
+      "330",
+      "420"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "330",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_011.png"
+    "setContext": "Retail shop",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Retail shop · Online orders",
+      "xKey": "Month",
+      "yKeys": [
+        "Online orders"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Online orders": 300
+        },
+        {
+          "Month": "Feb",
+          "Online orders": 360
+        },
+        {
+          "Month": "Mar",
+          "Online orders": 330
+        },
+        {
+          "Month": "Apr",
+          "Online orders": 420
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 330."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 330."
   },
   {
     "id": "DI_LINE_11_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 11",
+    "question": "How many more online orders were recorded in April than in January?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "420",
+      "300",
+      "720",
+      "120"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "120",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_011.png"
+    "setContext": "Retail shop",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Retail shop · Online orders",
+      "xKey": "Month",
+      "yKeys": [
+        "Online orders"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Online orders": 300
+        },
+        {
+          "Month": "Feb",
+          "Online orders": 360
+        },
+        {
+          "Month": "Mar",
+          "Online orders": 330
+        },
+        {
+          "Month": "Apr",
+          "Online orders": 420
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 300.",
+      "April ends at 420.",
+      "Subtract the starting count: 420 − 300 = 120."
+    ],
+    "explanation": "January starts at 300. April ends at 420. Subtract the starting count: 420 − 300 = 120."
   },
   {
     "id": "DI_LINE_11_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 11",
+    "question": "What was the percentage change in online orders from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2"
+      "16.67%",
+      "20%",
+      "120%",
+      "-20%"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "20%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_011.png"
+    "setContext": "Retail shop",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Retail shop · Online orders",
+      "xKey": "Month",
+      "yKeys": [
+        "Online orders"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Online orders": 300
+        },
+        {
+          "Month": "Feb",
+          "Online orders": 360
+        },
+        {
+          "Month": "Mar",
+          "Online orders": 330
+        },
+        {
+          "Month": "Apr",
+          "Online orders": 420
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 300.",
+      "February reaches 360, a change of 360 − 300 = 60.",
+      "Divide the signed change by January: 60 ÷ 300 × 100 = 20%."
+    ],
+    "explanation": "January is the baseline: 300. February reaches 360, a change of 360 − 300 = 60. Divide the signed change by January: 60 ÷ 300 × 100 = 20%."
   },
   {
     "id": "DI_LINE_11_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 11",
+    "question": "What was the average monthly number of online orders across the four months?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "352.5",
+      "1,410",
+      "470",
+      "360"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "352.5",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_011.png"
+    "setContext": "Retail shop",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Retail shop · Online orders",
+      "xKey": "Month",
+      "yKeys": [
+        "Online orders"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Online orders": 300
+        },
+        {
+          "Month": "Feb",
+          "Online orders": 360
+        },
+        {
+          "Month": "Mar",
+          "Online orders": 330
+        },
+        {
+          "Month": "Apr",
+          "Online orders": 420
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 300 + 360 + 330 + 420 = 1410.",
+      "Divide by the four months: 1410 ÷ 4 = 352.5."
+    ],
+    "explanation": "Add all four points: 300 + 360 + 330 + 420 = 1410. Divide by the four months: 1410 ÷ 4 = 352.5."
   },
   {
     "id": "DI_LINE_11_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 11",
+    "question": "If May records 10% more online orders than April, how many would April and May record together?",
     "options": [
-      "Wrong 2",
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer"
+      "420",
+      "840",
+      "462",
+      "882"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "882",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_011.png"
+    "setContext": "Retail shop",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Retail shop · Online orders",
+      "xKey": "Month",
+      "yKeys": [
+        "Online orders"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Online orders": 300
+        },
+        {
+          "Month": "Feb",
+          "Online orders": 360
+        },
+        {
+          "Month": "Mar",
+          "Online orders": 330
+        },
+        {
+          "Month": "Apr",
+          "Online orders": 420
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 420 as the baseline.",
+      "A 10% increase adds 42, giving 462 in May.",
+      "Combine the observed and forecast counts: 420 + 462 = 882."
+    ],
+    "explanation": "Use April’s observed value of 420 as the baseline. A 10% increase adds 42, giving 462 in May. Combine the observed and forecast counts: 420 + 462 = 882."
   },
   {
     "id": "DI_LINE_12_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 12",
+    "question": "How many actual closed incidents were recorded in March?",
     "options": [
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2"
+      "90",
+      "99",
+      "108",
+      "126"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "99",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_012.png"
+    "setContext": "IT operations",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "IT operations · Closed incidents",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 90,
+          "Target": 99
+        },
+        {
+          "Month": "Feb",
+          "Actual": 108,
+          "Target": 97
+        },
+        {
+          "Month": "Mar",
+          "Actual": 99,
+          "Target": 104
+        },
+        {
+          "Month": "Apr",
+          "Actual": 126,
+          "Target": 120
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 99."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 99."
   },
   {
     "id": "DI_LINE_12_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 12",
+    "question": "How many more actual closed incidents were recorded in April than in January?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "36",
+      "126",
+      "90",
+      "216"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "36",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_012.png"
+    "setContext": "IT operations",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "IT operations · Closed incidents",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 90,
+          "Target": 99
+        },
+        {
+          "Month": "Feb",
+          "Actual": 108,
+          "Target": 97
+        },
+        {
+          "Month": "Mar",
+          "Actual": 99,
+          "Target": 104
+        },
+        {
+          "Month": "Apr",
+          "Actual": 126,
+          "Target": 120
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 90.",
+      "April ends at 126.",
+      "Subtract the starting count: 126 − 90 = 36."
+    ],
+    "explanation": "January starts at 90. April ends at 126. Subtract the starting count: 126 − 90 = 36."
   },
   {
     "id": "DI_LINE_12_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 12",
+    "question": "In which month did actual closed incidents first exceed the monthly target?",
     "options": [
-      "Wrong 2",
-      "Correct Answer",
-      "Wrong 3",
-      "Wrong 1"
+      "January",
+      "February",
+      "March",
+      "April"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "February",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_012.png"
+    "setContext": "IT operations",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "IT operations · Closed incidents",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 90,
+          "Target": 99
+        },
+        {
+          "Month": "Feb",
+          "Actual": 108,
+          "Target": 97
+        },
+        {
+          "Month": "Mar",
+          "Actual": 99,
+          "Target": 104
+        },
+        {
+          "Month": "Apr",
+          "Actual": 126,
+          "Target": 120
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "In January, actual (90) is below target (99).",
+      "In February, actual reaches 108 while the target is 97.",
+      "February is the first observed month above target, by 11."
+    ],
+    "explanation": "In January, actual (90) is below target (99). In February, actual reaches 108 while the target is 97. February is the first observed month above target, by 11."
   },
   {
     "id": "DI_LINE_12_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 12",
+    "question": "What was the average monthly number of actual closed incidents across the four months?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "423",
+      "141",
+      "108",
+      "105.75"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "105.75",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_012.png"
+    "setContext": "IT operations",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "IT operations · Closed incidents",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 90,
+          "Target": 99
+        },
+        {
+          "Month": "Feb",
+          "Actual": 108,
+          "Target": 97
+        },
+        {
+          "Month": "Mar",
+          "Actual": 99,
+          "Target": 104
+        },
+        {
+          "Month": "Apr",
+          "Actual": 126,
+          "Target": 120
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 90 + 108 + 99 + 126 = 423.",
+      "Divide by the four months: 423 ÷ 4 = 105.75."
+    ],
+    "explanation": "Add all four points: 90 + 108 + 99 + 126 = 423. Divide by the four months: 423 ÷ 4 = 105.75."
   },
   {
     "id": "DI_LINE_12_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 12",
+    "question": "If May records 100% more actual closed incidents than April, how many would April and May record together?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "126",
+      "252",
+      "127",
+      "378"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "378",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_012.png"
+    "setContext": "IT operations",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "IT operations · Closed incidents",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 90,
+          "Target": 99
+        },
+        {
+          "Month": "Feb",
+          "Actual": 108,
+          "Target": 97
+        },
+        {
+          "Month": "Mar",
+          "Actual": 99,
+          "Target": 104
+        },
+        {
+          "Month": "Apr",
+          "Actual": 126,
+          "Target": 120
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "April recorded 126.",
+      "A 100% increase doubles that value to 252 in May.",
+      "The combined count is 126 + 252 = 378."
+    ],
+    "explanation": "April recorded 126. A 100% increase doubles that value to 252 in May. The combined count is 126 + 252 = 378."
   },
   {
     "id": "DI_LINE_13_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 13",
+    "question": "How many inspected batches were recorded in March?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "75",
+      "50",
+      "60",
+      "70"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "75",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_013.png"
+    "setContext": "Quality team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Quality team · Inspected batches",
+      "xKey": "Month",
+      "yKeys": [
+        "Inspected batches"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Inspected batches": 50
+        },
+        {
+          "Month": "Feb",
+          "Inspected batches": 60
+        },
+        {
+          "Month": "Mar",
+          "Inspected batches": 75
+        },
+        {
+          "Month": "Apr",
+          "Inspected batches": 70
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 75."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 75."
   },
   {
     "id": "DI_LINE_13_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 13",
+    "question": "How many more inspected batches were recorded in April than in January?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "70",
+      "50",
+      "120",
+      "20"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "20",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_013.png"
+    "setContext": "Quality team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Quality team · Inspected batches",
+      "xKey": "Month",
+      "yKeys": [
+        "Inspected batches"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Inspected batches": 50
+        },
+        {
+          "Month": "Feb",
+          "Inspected batches": 60
+        },
+        {
+          "Month": "Mar",
+          "Inspected batches": 75
+        },
+        {
+          "Month": "Apr",
+          "Inspected batches": 70
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 50.",
+      "April ends at 70.",
+      "Subtract the starting count: 70 − 50 = 20."
+    ],
+    "explanation": "January starts at 50. April ends at 70. Subtract the starting count: 70 − 50 = 20."
   },
   {
     "id": "DI_LINE_13_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 13",
+    "question": "What was the percentage change in inspected batches from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "16.67%",
+      "120%",
+      "-20%",
+      "20%"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "20%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_013.png"
+    "setContext": "Quality team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Quality team · Inspected batches",
+      "xKey": "Month",
+      "yKeys": [
+        "Inspected batches"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Inspected batches": 50
+        },
+        {
+          "Month": "Feb",
+          "Inspected batches": 60
+        },
+        {
+          "Month": "Mar",
+          "Inspected batches": 75
+        },
+        {
+          "Month": "Apr",
+          "Inspected batches": 70
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 50.",
+      "February reaches 60, a change of 60 − 50 = 10.",
+      "Divide the signed change by January: 10 ÷ 50 × 100 = 20%."
+    ],
+    "explanation": "January is the baseline: 50. February reaches 60, a change of 60 − 50 = 10. Divide the signed change by January: 10 ÷ 50 × 100 = 20%."
   },
   {
     "id": "DI_LINE_13_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 13",
+    "question": "What was the average monthly number of inspected batches across the four months?",
     "options": [
-      "Correct Answer",
-      "Wrong 3",
-      "Wrong 1",
-      "Wrong 2"
+      "63.75",
+      "255",
+      "85",
+      "60"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "63.75",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_013.png"
+    "setContext": "Quality team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Quality team · Inspected batches",
+      "xKey": "Month",
+      "yKeys": [
+        "Inspected batches"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Inspected batches": 50
+        },
+        {
+          "Month": "Feb",
+          "Inspected batches": 60
+        },
+        {
+          "Month": "Mar",
+          "Inspected batches": 75
+        },
+        {
+          "Month": "Apr",
+          "Inspected batches": 70
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 50 + 60 + 75 + 70 = 255.",
+      "Divide by the four months: 255 ÷ 4 = 63.75."
+    ],
+    "explanation": "Add all four points: 50 + 60 + 75 + 70 = 255. Divide by the four months: 255 ÷ 4 = 63.75."
   },
   {
     "id": "DI_LINE_13_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 13",
+    "question": "If May records 10% more inspected batches than April, how many would April and May record together?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "147",
+      "70",
+      "140",
+      "77"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "147",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_013.png"
+    "setContext": "Quality team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Quality team · Inspected batches",
+      "xKey": "Month",
+      "yKeys": [
+        "Inspected batches"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Inspected batches": 50
+        },
+        {
+          "Month": "Feb",
+          "Inspected batches": 60
+        },
+        {
+          "Month": "Mar",
+          "Inspected batches": 75
+        },
+        {
+          "Month": "Apr",
+          "Inspected batches": 70
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 70 as the baseline.",
+      "A 10% increase adds 7, giving 77 in May.",
+      "Combine the observed and forecast counts: 70 + 77 = 147."
+    ],
+    "explanation": "Use April’s observed value of 70 as the baseline. A 10% increase adds 7, giving 77 in May. Combine the observed and forecast counts: 70 + 77 = 147."
   },
   {
     "id": "DI_LINE_14_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 14",
+    "question": "How many processed invoices were recorded in March?",
     "options": [
-      "Wrong 1",
-      "Wrong 3",
-      "Wrong 2",
-      "Correct Answer"
+      "400",
+      "450",
+      "475",
+      "500"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "500",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_014.png"
+    "setContext": "Finance team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Finance team · Processed invoices",
+      "xKey": "Month",
+      "yKeys": [
+        "Processed invoices"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Processed invoices": 400
+        },
+        {
+          "Month": "Feb",
+          "Processed invoices": 450
+        },
+        {
+          "Month": "Mar",
+          "Processed invoices": 500
+        },
+        {
+          "Month": "Apr",
+          "Processed invoices": 475
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 500."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 500."
   },
   {
     "id": "DI_LINE_14_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 14",
+    "question": "How many more processed invoices were recorded in April than in January?",
     "options": [
-      "Wrong 2",
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer"
+      "475",
+      "400",
+      "875",
+      "75"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "75",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_014.png"
+    "setContext": "Finance team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Finance team · Processed invoices",
+      "xKey": "Month",
+      "yKeys": [
+        "Processed invoices"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Processed invoices": 400
+        },
+        {
+          "Month": "Feb",
+          "Processed invoices": 450
+        },
+        {
+          "Month": "Mar",
+          "Processed invoices": 500
+        },
+        {
+          "Month": "Apr",
+          "Processed invoices": 475
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 400.",
+      "April ends at 475.",
+      "Subtract the starting count: 475 − 400 = 75."
+    ],
+    "explanation": "January starts at 400. April ends at 475. Subtract the starting count: 475 − 400 = 75."
   },
   {
     "id": "DI_LINE_14_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 14",
+    "question": "What was the percentage change in processed invoices from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 2"
+      "11.11%",
+      "112.5%",
+      "12.5%",
+      "-12.5%"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "12.5%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_014.png"
+    "setContext": "Finance team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Finance team · Processed invoices",
+      "xKey": "Month",
+      "yKeys": [
+        "Processed invoices"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Processed invoices": 400
+        },
+        {
+          "Month": "Feb",
+          "Processed invoices": 450
+        },
+        {
+          "Month": "Mar",
+          "Processed invoices": 500
+        },
+        {
+          "Month": "Apr",
+          "Processed invoices": 475
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 400.",
+      "February reaches 450, a change of 450 − 400 = 50.",
+      "Divide the signed change by January: 50 ÷ 400 × 100 = 12.5%."
+    ],
+    "explanation": "January is the baseline: 400. February reaches 450, a change of 450 − 400 = 50. Divide the signed change by January: 50 ÷ 400 × 100 = 12.5%."
   },
   {
     "id": "DI_LINE_14_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 14",
+    "question": "What was the average monthly number of processed invoices across the four months?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "1,825",
+      "608.33",
+      "437.5",
+      "456.25"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "456.25",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_014.png"
+    "setContext": "Finance team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Finance team · Processed invoices",
+      "xKey": "Month",
+      "yKeys": [
+        "Processed invoices"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Processed invoices": 400
+        },
+        {
+          "Month": "Feb",
+          "Processed invoices": 450
+        },
+        {
+          "Month": "Mar",
+          "Processed invoices": 500
+        },
+        {
+          "Month": "Apr",
+          "Processed invoices": 475
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 400 + 450 + 500 + 475 = 1825.",
+      "Divide by the four months: 1825 ÷ 4 = 456.25."
+    ],
+    "explanation": "Add all four points: 400 + 450 + 500 + 475 = 1825. Divide by the four months: 1825 ÷ 4 = 456.25."
   },
   {
     "id": "DI_LINE_14_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 14",
+    "question": "If May records 100% more processed invoices than April, how many would April and May record together?",
     "options": [
-      "Correct Answer",
-      "Wrong 3",
-      "Wrong 1",
-      "Wrong 2"
+      "1,425",
+      "475",
+      "950",
+      "476"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "1,425",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_014.png"
+    "setContext": "Finance team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Finance team · Processed invoices",
+      "xKey": "Month",
+      "yKeys": [
+        "Processed invoices"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Processed invoices": 400
+        },
+        {
+          "Month": "Feb",
+          "Processed invoices": 450
+        },
+        {
+          "Month": "Mar",
+          "Processed invoices": 500
+        },
+        {
+          "Month": "Apr",
+          "Processed invoices": 475
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "April recorded 475.",
+      "A 100% increase doubles that value to 950 in May.",
+      "The combined count is 475 + 950 = 1425."
+    ],
+    "explanation": "April recorded 475. A 100% increase doubles that value to 950 in May. The combined count is 475 + 950 = 1425."
   },
   {
     "id": "DI_LINE_15_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 15",
+    "question": "How many delivered parcels were recorded in March?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "600",
+      "660",
+      "690",
+      "720"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "720",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_015.png"
+    "setContext": "Delivery hub",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Delivery hub · Delivered parcels",
+      "xKey": "Month",
+      "yKeys": [
+        "Delivered parcels"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Delivered parcels": 600
+        },
+        {
+          "Month": "Feb",
+          "Delivered parcels": 660
+        },
+        {
+          "Month": "Mar",
+          "Delivered parcels": 720
+        },
+        {
+          "Month": "Apr",
+          "Delivered parcels": 690
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 720."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 720."
   },
   {
     "id": "DI_LINE_15_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 15",
+    "question": "How many more delivered parcels were recorded in April than in January?",
     "options": [
-      "Wrong 2",
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer"
+      "690",
+      "600",
+      "1,290",
+      "90"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "90",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_015.png"
+    "setContext": "Delivery hub",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Delivery hub · Delivered parcels",
+      "xKey": "Month",
+      "yKeys": [
+        "Delivered parcels"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Delivered parcels": 600
+        },
+        {
+          "Month": "Feb",
+          "Delivered parcels": 660
+        },
+        {
+          "Month": "Mar",
+          "Delivered parcels": 720
+        },
+        {
+          "Month": "Apr",
+          "Delivered parcels": 690
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 600.",
+      "April ends at 690.",
+      "Subtract the starting count: 690 − 600 = 90."
+    ],
+    "explanation": "January starts at 600. April ends at 690. Subtract the starting count: 690 − 600 = 90."
   },
   {
     "id": "DI_LINE_15_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 15",
+    "question": "What was the percentage change in delivered parcels from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Wrong 1",
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 2"
+      "9.09%",
+      "110%",
+      "10%",
+      "-10%"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "10%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_015.png"
+    "setContext": "Delivery hub",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Delivery hub · Delivered parcels",
+      "xKey": "Month",
+      "yKeys": [
+        "Delivered parcels"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Delivered parcels": 600
+        },
+        {
+          "Month": "Feb",
+          "Delivered parcels": 660
+        },
+        {
+          "Month": "Mar",
+          "Delivered parcels": 720
+        },
+        {
+          "Month": "Apr",
+          "Delivered parcels": 690
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 600.",
+      "February reaches 660, a change of 660 − 600 = 60.",
+      "Divide the signed change by January: 60 ÷ 600 × 100 = 10%."
+    ],
+    "explanation": "January is the baseline: 600. February reaches 660, a change of 660 − 600 = 60. Divide the signed change by January: 60 ÷ 600 × 100 = 10%."
   },
   {
     "id": "DI_LINE_15_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 15",
+    "question": "What was the average monthly number of delivered parcels across the four months?",
     "options": [
-      "Correct Answer",
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1"
+      "667.5",
+      "2,670",
+      "890",
+      "645"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "667.5",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_015.png"
+    "setContext": "Delivery hub",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Delivery hub · Delivered parcels",
+      "xKey": "Month",
+      "yKeys": [
+        "Delivered parcels"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Delivered parcels": 600
+        },
+        {
+          "Month": "Feb",
+          "Delivered parcels": 660
+        },
+        {
+          "Month": "Mar",
+          "Delivered parcels": 720
+        },
+        {
+          "Month": "Apr",
+          "Delivered parcels": 690
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 600 + 660 + 720 + 690 = 2670.",
+      "Divide by the four months: 2670 ÷ 4 = 667.5."
+    ],
+    "explanation": "Add all four points: 600 + 660 + 720 + 690 = 2670. Divide by the four months: 2670 ÷ 4 = 667.5."
   },
   {
     "id": "DI_LINE_15_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 15",
+    "question": "If May records 10% more delivered parcels than April, how many would April and May record together?",
     "options": [
-      "Wrong 1",
-      "Correct Answer",
-      "Wrong 2",
-      "Wrong 3"
+      "690",
+      "1,449",
+      "1,380",
+      "759"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "1,449",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_015.png"
+    "setContext": "Delivery hub",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Delivery hub · Delivered parcels",
+      "xKey": "Month",
+      "yKeys": [
+        "Delivered parcels"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Delivered parcels": 600
+        },
+        {
+          "Month": "Feb",
+          "Delivered parcels": 660
+        },
+        {
+          "Month": "Mar",
+          "Delivered parcels": 720
+        },
+        {
+          "Month": "Apr",
+          "Delivered parcels": 690
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 690 as the baseline.",
+      "A 10% increase adds 69, giving 759 in May.",
+      "Combine the observed and forecast counts: 690 + 759 = 1,449."
+    ],
+    "explanation": "Use April’s observed value of 690 as the baseline. A 10% increase adds 69, giving 759 in May. Combine the observed and forecast counts: 690 + 759 = 1,449."
   },
   {
     "id": "DI_LINE_16_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 16",
+    "question": "How many actual renewed accounts were recorded in March?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "115",
+      "100",
+      "125",
+      "150"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "115",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_016.png"
+    "setContext": "Customer success",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Customer success · Renewed accounts",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 100,
+          "Target": 110
+        },
+        {
+          "Month": "Feb",
+          "Actual": 125,
+          "Target": 112
+        },
+        {
+          "Month": "Mar",
+          "Actual": 115,
+          "Target": 121
+        },
+        {
+          "Month": "Apr",
+          "Actual": 150,
+          "Target": 142
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 115."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 115."
   },
   {
     "id": "DI_LINE_16_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 16",
+    "question": "How many more actual renewed accounts were recorded in April than in January?",
     "options": [
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer",
-      "Wrong 3"
+      "150",
+      "100",
+      "50",
+      "250"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "50",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_016.png"
+    "setContext": "Customer success",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Customer success · Renewed accounts",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 100,
+          "Target": 110
+        },
+        {
+          "Month": "Feb",
+          "Actual": 125,
+          "Target": 112
+        },
+        {
+          "Month": "Mar",
+          "Actual": 115,
+          "Target": 121
+        },
+        {
+          "Month": "Apr",
+          "Actual": 150,
+          "Target": 142
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 100.",
+      "April ends at 150.",
+      "Subtract the starting count: 150 − 100 = 50."
+    ],
+    "explanation": "January starts at 100. April ends at 150. Subtract the starting count: 150 − 100 = 50."
   },
   {
     "id": "DI_LINE_16_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 16",
+    "question": "In which month did actual renewed accounts first exceed the monthly target?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "February",
+      "January",
+      "March",
+      "April"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "February",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_016.png"
+    "setContext": "Customer success",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Customer success · Renewed accounts",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 100,
+          "Target": 110
+        },
+        {
+          "Month": "Feb",
+          "Actual": 125,
+          "Target": 112
+        },
+        {
+          "Month": "Mar",
+          "Actual": 115,
+          "Target": 121
+        },
+        {
+          "Month": "Apr",
+          "Actual": 150,
+          "Target": 142
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "In January, actual (100) is below target (110).",
+      "In February, actual reaches 125 while the target is 112.",
+      "February is the first observed month above target, by 13."
+    ],
+    "explanation": "In January, actual (100) is below target (110). In February, actual reaches 125 while the target is 112. February is the first observed month above target, by 13."
   },
   {
     "id": "DI_LINE_16_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 16",
+    "question": "What was the average monthly number of actual renewed accounts across the four months?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "122.5",
+      "490",
+      "163.33",
+      "125"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "122.5",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_016.png"
+    "setContext": "Customer success",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Customer success · Renewed accounts",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 100,
+          "Target": 110
+        },
+        {
+          "Month": "Feb",
+          "Actual": 125,
+          "Target": 112
+        },
+        {
+          "Month": "Mar",
+          "Actual": 115,
+          "Target": 121
+        },
+        {
+          "Month": "Apr",
+          "Actual": 150,
+          "Target": 142
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 100 + 125 + 115 + 150 = 490.",
+      "Divide by the four months: 490 ÷ 4 = 122.5."
+    ],
+    "explanation": "Add all four points: 100 + 125 + 115 + 150 = 490. Divide by the four months: 490 ÷ 4 = 122.5."
   },
   {
     "id": "DI_LINE_16_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 16",
+    "question": "If May records 10% more actual renewed accounts than April, how many would April and May record together?",
     "options": [
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2"
+      "150",
+      "315",
+      "300",
+      "165"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "315",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_016.png"
+    "setContext": "Customer success",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Customer success · Renewed accounts",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 100,
+          "Target": 110
+        },
+        {
+          "Month": "Feb",
+          "Actual": 125,
+          "Target": 112
+        },
+        {
+          "Month": "Mar",
+          "Actual": 115,
+          "Target": 121
+        },
+        {
+          "Month": "Apr",
+          "Actual": 150,
+          "Target": 142
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 150 as the baseline.",
+      "A 10% increase adds 15, giving 165 in May.",
+      "Combine the observed and forecast counts: 150 + 165 = 315."
+    ],
+    "explanation": "Use April’s observed value of 150 as the baseline. A 10% increase adds 15, giving 165 in May. Combine the observed and forecast counts: 150 + 165 = 315."
   },
   {
     "id": "DI_LINE_17_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 17",
+    "question": "How many assembled pumps were recorded in March?",
     "options": [
-      "Wrong 2",
-      "Correct Answer",
-      "Wrong 3",
-      "Wrong 1"
+      "180",
+      "198",
+      "216",
+      "252"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "198",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_017.png"
+    "setContext": "Manufacturing plant",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Manufacturing plant · Assembled pumps",
+      "xKey": "Month",
+      "yKeys": [
+        "Assembled pumps"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Assembled pumps": 180
+        },
+        {
+          "Month": "Feb",
+          "Assembled pumps": 216
+        },
+        {
+          "Month": "Mar",
+          "Assembled pumps": 198
+        },
+        {
+          "Month": "Apr",
+          "Assembled pumps": 252
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 198."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 198."
   },
   {
     "id": "DI_LINE_17_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 17",
+    "question": "How many more assembled pumps were recorded in April than in January?",
     "options": [
-      "Correct Answer",
-      "Wrong 3",
-      "Wrong 1",
-      "Wrong 2"
+      "72",
+      "252",
+      "180",
+      "432"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "72",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_017.png"
+    "setContext": "Manufacturing plant",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Manufacturing plant · Assembled pumps",
+      "xKey": "Month",
+      "yKeys": [
+        "Assembled pumps"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Assembled pumps": 180
+        },
+        {
+          "Month": "Feb",
+          "Assembled pumps": 216
+        },
+        {
+          "Month": "Mar",
+          "Assembled pumps": 198
+        },
+        {
+          "Month": "Apr",
+          "Assembled pumps": 252
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 180.",
+      "April ends at 252.",
+      "Subtract the starting count: 252 − 180 = 72."
+    ],
+    "explanation": "January starts at 180. April ends at 252. Subtract the starting count: 252 − 180 = 72."
   },
   {
     "id": "DI_LINE_17_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 17",
+    "question": "What was the percentage change in assembled pumps from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "16.67%",
+      "120%",
+      "-20%",
+      "20%"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "20%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_017.png"
+    "setContext": "Manufacturing plant",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Manufacturing plant · Assembled pumps",
+      "xKey": "Month",
+      "yKeys": [
+        "Assembled pumps"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Assembled pumps": 180
+        },
+        {
+          "Month": "Feb",
+          "Assembled pumps": 216
+        },
+        {
+          "Month": "Mar",
+          "Assembled pumps": 198
+        },
+        {
+          "Month": "Apr",
+          "Assembled pumps": 252
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 180.",
+      "February reaches 216, a change of 216 − 180 = 36.",
+      "Divide the signed change by January: 36 ÷ 180 × 100 = 20%."
+    ],
+    "explanation": "January is the baseline: 180. February reaches 216, a change of 216 − 180 = 36. Divide the signed change by January: 36 ÷ 180 × 100 = 20%."
   },
   {
     "id": "DI_LINE_17_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 17",
+    "question": "What was the average monthly number of assembled pumps across the four months?",
     "options": [
-      "Wrong 2",
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 3"
+      "846",
+      "211.5",
+      "282",
+      "216"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "211.5",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_017.png"
+    "setContext": "Manufacturing plant",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Manufacturing plant · Assembled pumps",
+      "xKey": "Month",
+      "yKeys": [
+        "Assembled pumps"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Assembled pumps": 180
+        },
+        {
+          "Month": "Feb",
+          "Assembled pumps": 216
+        },
+        {
+          "Month": "Mar",
+          "Assembled pumps": 198
+        },
+        {
+          "Month": "Apr",
+          "Assembled pumps": 252
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 180 + 216 + 198 + 252 = 846.",
+      "Divide by the four months: 846 ÷ 4 = 211.5."
+    ],
+    "explanation": "Add all four points: 180 + 216 + 198 + 252 = 846. Divide by the four months: 846 ÷ 4 = 211.5."
   },
   {
     "id": "DI_LINE_17_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 17",
+    "question": "If May records 100% more assembled pumps than April, how many would April and May record together?",
     "options": [
-      "Correct Answer",
-      "Wrong 3",
-      "Wrong 1",
-      "Wrong 2"
+      "756",
+      "252",
+      "504",
+      "253"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "756",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_017.png"
+    "setContext": "Manufacturing plant",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Manufacturing plant · Assembled pumps",
+      "xKey": "Month",
+      "yKeys": [
+        "Assembled pumps"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Assembled pumps": 180
+        },
+        {
+          "Month": "Feb",
+          "Assembled pumps": 216
+        },
+        {
+          "Month": "Mar",
+          "Assembled pumps": 198
+        },
+        {
+          "Month": "Apr",
+          "Assembled pumps": 252
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "April recorded 252.",
+      "A 100% increase doubles that value to 504 in May.",
+      "The combined count is 252 + 504 = 756."
+    ],
+    "explanation": "April recorded 252. A 100% increase doubles that value to 504 in May. The combined count is 252 + 504 = 756."
   },
   {
     "id": "DI_LINE_18_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 18",
+    "question": "How many booked shipments were recorded in March?",
     "options": [
-      "Wrong 1",
-      "Correct Answer",
-      "Wrong 3",
-      "Wrong 2"
+      "75",
+      "105",
+      "90",
+      "120"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "105",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_018.png"
+    "setContext": "Logistics desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Logistics desk · Booked shipments",
+      "xKey": "Month",
+      "yKeys": [
+        "Booked shipments"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Booked shipments": 75
+        },
+        {
+          "Month": "Feb",
+          "Booked shipments": 90
+        },
+        {
+          "Month": "Mar",
+          "Booked shipments": 105
+        },
+        {
+          "Month": "Apr",
+          "Booked shipments": 120
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 105."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 105."
   },
   {
     "id": "DI_LINE_18_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 18",
+    "question": "How many more booked shipments were recorded in April than in January?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "120",
+      "75",
+      "195",
+      "45"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "45",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_018.png"
+    "setContext": "Logistics desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Logistics desk · Booked shipments",
+      "xKey": "Month",
+      "yKeys": [
+        "Booked shipments"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Booked shipments": 75
+        },
+        {
+          "Month": "Feb",
+          "Booked shipments": 90
+        },
+        {
+          "Month": "Mar",
+          "Booked shipments": 105
+        },
+        {
+          "Month": "Apr",
+          "Booked shipments": 120
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 75.",
+      "April ends at 120.",
+      "Subtract the starting count: 120 − 75 = 45."
+    ],
+    "explanation": "January starts at 75. April ends at 120. Subtract the starting count: 120 − 75 = 45."
   },
   {
     "id": "DI_LINE_18_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 18",
+    "question": "What was the percentage change in booked shipments from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "20%",
+      "16.67%",
+      "120%",
+      "-20%"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "20%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_018.png"
+    "setContext": "Logistics desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Logistics desk · Booked shipments",
+      "xKey": "Month",
+      "yKeys": [
+        "Booked shipments"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Booked shipments": 75
+        },
+        {
+          "Month": "Feb",
+          "Booked shipments": 90
+        },
+        {
+          "Month": "Mar",
+          "Booked shipments": 105
+        },
+        {
+          "Month": "Apr",
+          "Booked shipments": 120
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 75.",
+      "February reaches 90, a change of 90 − 75 = 15.",
+      "Divide the signed change by January: 15 ÷ 75 × 100 = 20%."
+    ],
+    "explanation": "January is the baseline: 75. February reaches 90, a change of 90 − 75 = 15. Divide the signed change by January: 15 ÷ 75 × 100 = 20%."
   },
   {
     "id": "DI_LINE_18_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 18",
+    "question": "What was the average monthly number of booked shipments across the four months?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "97.5",
+      "390",
+      "130",
+      "121"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "97.5",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_018.png"
+    "setContext": "Logistics desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Logistics desk · Booked shipments",
+      "xKey": "Month",
+      "yKeys": [
+        "Booked shipments"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Booked shipments": 75
+        },
+        {
+          "Month": "Feb",
+          "Booked shipments": 90
+        },
+        {
+          "Month": "Mar",
+          "Booked shipments": 105
+        },
+        {
+          "Month": "Apr",
+          "Booked shipments": 120
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 75 + 90 + 105 + 120 = 390.",
+      "Divide by the four months: 390 ÷ 4 = 97.5."
+    ],
+    "explanation": "Add all four points: 75 + 90 + 105 + 120 = 390. Divide by the four months: 390 ÷ 4 = 97.5."
   },
   {
     "id": "DI_LINE_18_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 18",
+    "question": "If May records 10% more booked shipments than April, how many would April and May record together?",
     "options": [
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2"
+      "120",
+      "252",
+      "240",
+      "132"
     ],
     "correctAnswer": 1,
-    "answer": "Correct Answer",
+    "answer": "252",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_018.png"
+    "setContext": "Logistics desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Logistics desk · Booked shipments",
+      "xKey": "Month",
+      "yKeys": [
+        "Booked shipments"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Booked shipments": 75
+        },
+        {
+          "Month": "Feb",
+          "Booked shipments": 90
+        },
+        {
+          "Month": "Mar",
+          "Booked shipments": 105
+        },
+        {
+          "Month": "Apr",
+          "Booked shipments": 120
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 120 as the baseline.",
+      "A 10% increase adds 12, giving 132 in May.",
+      "Combine the observed and forecast counts: 120 + 132 = 252."
+    ],
+    "explanation": "Use April’s observed value of 120 as the baseline. A 10% increase adds 12, giving 132 in May. Combine the observed and forecast counts: 120 + 132 = 252."
   },
   {
     "id": "DI_LINE_19_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 19",
+    "question": "How many screened applicants were recorded in March?",
     "options": [
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer",
-      "Wrong 3"
+      "250",
+      "300",
+      "275",
+      "350"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "275",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_019.png"
+    "setContext": "Recruitment desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Recruitment desk · Screened applicants",
+      "xKey": "Month",
+      "yKeys": [
+        "Screened applicants"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Screened applicants": 250
+        },
+        {
+          "Month": "Feb",
+          "Screened applicants": 300
+        },
+        {
+          "Month": "Mar",
+          "Screened applicants": 275
+        },
+        {
+          "Month": "Apr",
+          "Screened applicants": 350
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 275."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 275."
   },
   {
     "id": "DI_LINE_19_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 19",
+    "question": "How many more screened applicants were recorded in April than in January?",
     "options": [
-      "Wrong 2",
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer"
+      "350",
+      "250",
+      "600",
+      "100"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "100",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_019.png"
+    "setContext": "Recruitment desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Recruitment desk · Screened applicants",
+      "xKey": "Month",
+      "yKeys": [
+        "Screened applicants"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Screened applicants": 250
+        },
+        {
+          "Month": "Feb",
+          "Screened applicants": 300
+        },
+        {
+          "Month": "Mar",
+          "Screened applicants": 275
+        },
+        {
+          "Month": "Apr",
+          "Screened applicants": 350
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 250.",
+      "April ends at 350.",
+      "Subtract the starting count: 350 − 250 = 100."
+    ],
+    "explanation": "January starts at 250. April ends at 350. Subtract the starting count: 350 − 250 = 100."
   },
   {
     "id": "DI_LINE_19_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 19",
+    "question": "What was the percentage change in screened applicants from January to February? Use a minus sign for a decrease.",
     "options": [
-      "Wrong 2",
-      "Wrong 3",
-      "Correct Answer",
-      "Wrong 1"
+      "16.67%",
+      "120%",
+      "20%",
+      "-20%"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "20%",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_019.png"
+    "setContext": "Recruitment desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Recruitment desk · Screened applicants",
+      "xKey": "Month",
+      "yKeys": [
+        "Screened applicants"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Screened applicants": 250
+        },
+        {
+          "Month": "Feb",
+          "Screened applicants": 300
+        },
+        {
+          "Month": "Mar",
+          "Screened applicants": 275
+        },
+        {
+          "Month": "Apr",
+          "Screened applicants": 350
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "January is the baseline: 250.",
+      "February reaches 300, a change of 300 − 250 = 50.",
+      "Divide the signed change by January: 50 ÷ 250 × 100 = 20%."
+    ],
+    "explanation": "January is the baseline: 250. February reaches 300, a change of 300 − 250 = 50. Divide the signed change by January: 50 ÷ 250 × 100 = 20%."
   },
   {
     "id": "DI_LINE_19_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 19",
+    "question": "What was the average monthly number of screened applicants across the four months?",
     "options": [
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer",
-      "Wrong 3"
+      "1,175",
+      "391.67",
+      "293.75",
+      "300"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "293.75",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_019.png"
+    "setContext": "Recruitment desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Recruitment desk · Screened applicants",
+      "xKey": "Month",
+      "yKeys": [
+        "Screened applicants"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Screened applicants": 250
+        },
+        {
+          "Month": "Feb",
+          "Screened applicants": 300
+        },
+        {
+          "Month": "Mar",
+          "Screened applicants": 275
+        },
+        {
+          "Month": "Apr",
+          "Screened applicants": 350
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 250 + 300 + 275 + 350 = 1175.",
+      "Divide by the four months: 1175 ÷ 4 = 293.75."
+    ],
+    "explanation": "Add all four points: 250 + 300 + 275 + 350 = 1175. Divide by the four months: 1175 ÷ 4 = 293.75."
   },
   {
     "id": "DI_LINE_19_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 19",
+    "question": "If May records 10% more screened applicants than April, how many would April and May record together?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "350",
+      "700",
+      "385",
+      "735"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "735",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_019.png"
+    "setContext": "Recruitment desk",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Recruitment desk · Screened applicants",
+      "xKey": "Month",
+      "yKeys": [
+        "Screened applicants"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Screened applicants": 250
+        },
+        {
+          "Month": "Feb",
+          "Screened applicants": 300
+        },
+        {
+          "Month": "Mar",
+          "Screened applicants": 275
+        },
+        {
+          "Month": "Apr",
+          "Screened applicants": 350
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 350 as the baseline.",
+      "A 10% increase adds 35, giving 385 in May.",
+      "Combine the observed and forecast counts: 350 + 385 = 735."
+    ],
+    "explanation": "Use April’s observed value of 350 as the baseline. A 10% increase adds 35, giving 385 in May. Combine the observed and forecast counts: 350 + 385 = 735."
   },
   {
     "id": "DI_LINE_20_1",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 1 for Line Graph 20",
+    "question": "How many actual reconciled transfers were recorded in March?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "500",
+      "600",
+      "700",
+      "550"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "550",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_020.png"
+    "setContext": "Payments team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Payments team · Reconciled transfers",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 500,
+          "Target": 550
+        },
+        {
+          "Month": "Feb",
+          "Actual": 600,
+          "Target": 540
+        },
+        {
+          "Month": "Mar",
+          "Actual": 550,
+          "Target": 578
+        },
+        {
+          "Month": "Apr",
+          "Actual": 700,
+          "Target": 665
+        }
+      ]
+    },
+    "focus": [
+      2
+    ],
+    "work": [
+      "Find March on the horizontal axis.",
+      "Trace up to the March point. Its value is 550."
+    ],
+    "explanation": "Find March on the horizontal axis. Trace up to the March point. Its value is 550."
   },
   {
     "id": "DI_LINE_20_2",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Easy",
-    "question": "Sample Question 2 for Line Graph 20",
+    "question": "How many more actual reconciled transfers were recorded in April than in January?",
     "options": [
-      "Wrong 3",
-      "Wrong 2",
-      "Wrong 1",
-      "Correct Answer"
+      "700",
+      "500",
+      "1,200",
+      "200"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "200",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 60,
-    "image": "/assets/di-images/line-graphs/line_020.png"
+    "setContext": "Payments team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Payments team · Reconciled transfers",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 500,
+          "Target": 550
+        },
+        {
+          "Month": "Feb",
+          "Actual": 600,
+          "Target": 540
+        },
+        {
+          "Month": "Mar",
+          "Actual": 550,
+          "Target": 578
+        },
+        {
+          "Month": "Apr",
+          "Actual": 700,
+          "Target": 665
+        }
+      ]
+    },
+    "focus": [
+      0,
+      3
+    ],
+    "work": [
+      "January starts at 500.",
+      "April ends at 700.",
+      "Subtract the starting count: 700 − 500 = 200."
+    ],
+    "explanation": "January starts at 500. April ends at 700. Subtract the starting count: 700 − 500 = 200."
   },
   {
     "id": "DI_LINE_20_3",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 3 for Line Graph 20",
+    "question": "In which month did actual reconciled transfers first exceed the monthly target?",
     "options": [
-      "Correct Answer",
-      "Wrong 1",
-      "Wrong 2",
-      "Wrong 3"
+      "February",
+      "January",
+      "March",
+      "April"
     ],
     "correctAnswer": 0,
-    "answer": "Correct Answer",
+    "answer": "February",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_020.png"
+    "setContext": "Payments team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Payments team · Reconciled transfers",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 500,
+          "Target": 550
+        },
+        {
+          "Month": "Feb",
+          "Actual": 600,
+          "Target": 540
+        },
+        {
+          "Month": "Mar",
+          "Actual": 550,
+          "Target": 578
+        },
+        {
+          "Month": "Apr",
+          "Actual": 700,
+          "Target": 665
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1
+    ],
+    "work": [
+      "In January, actual (500) is below target (550).",
+      "In February, actual reaches 600 while the target is 540.",
+      "February is the first observed month above target, by 60."
+    ],
+    "explanation": "In January, actual (500) is below target (550). In February, actual reaches 600 while the target is 540. February is the first observed month above target, by 60."
   },
   {
     "id": "DI_LINE_20_4",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Medium",
-    "question": "Sample Question 4 for Line Graph 20",
+    "question": "What was the average monthly number of actual reconciled transfers across the four months?",
     "options": [
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer",
-      "Wrong 2"
+      "2,350",
+      "783.33",
+      "587.5",
+      "600"
     ],
     "correctAnswer": 2,
-    "answer": "Correct Answer",
+    "answer": "587.5",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 90,
-    "image": "/assets/di-images/line-graphs/line_020.png"
+    "setContext": "Payments team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Payments team · Reconciled transfers",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 500,
+          "Target": 550
+        },
+        {
+          "Month": "Feb",
+          "Actual": 600,
+          "Target": 540
+        },
+        {
+          "Month": "Mar",
+          "Actual": 550,
+          "Target": 578
+        },
+        {
+          "Month": "Apr",
+          "Actual": 700,
+          "Target": 665
+        }
+      ]
+    },
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "work": [
+      "Add all four points: 500 + 600 + 550 + 700 = 2350.",
+      "Divide by the four months: 2350 ÷ 4 = 587.5."
+    ],
+    "explanation": "Add all four points: 500 + 600 + 550 + 700 = 2350. Divide by the four months: 2350 ÷ 4 = 587.5."
   },
   {
     "id": "DI_LINE_20_5",
     "topic": "Data Interpretation",
     "subtopic": "Line Graphs",
     "difficulty": "Hard",
-    "question": "Sample Question 5 for Line Graph 20",
+    "question": "If May records 10% more actual reconciled transfers than April, how many would April and May record together?",
     "options": [
-      "Wrong 2",
-      "Wrong 3",
-      "Wrong 1",
-      "Correct Answer"
+      "700",
+      "1,400",
+      "770",
+      "1,470"
     ],
     "correctAnswer": 3,
-    "answer": "Correct Answer",
+    "answer": "1,470",
     "tags": [
       "DI",
       "line-graphs"
     ],
     "estimatedTime": 120,
-    "image": "/assets/di-images/line-graphs/line_020.png"
+    "setContext": "Payments team",
+    "chartType": "line",
+    "chartData": {
+      "type": "line",
+      "title": "Payments team · Reconciled transfers",
+      "xKey": "Month",
+      "yKeys": [
+        "Actual",
+        "Target"
+      ],
+      "data": [
+        {
+          "Month": "Jan",
+          "Actual": 500,
+          "Target": 550
+        },
+        {
+          "Month": "Feb",
+          "Actual": 600,
+          "Target": 540
+        },
+        {
+          "Month": "Mar",
+          "Actual": 550,
+          "Target": 578
+        },
+        {
+          "Month": "Apr",
+          "Actual": 700,
+          "Target": 665
+        }
+      ]
+    },
+    "focus": [
+      3
+    ],
+    "work": [
+      "Use April’s observed value of 700 as the baseline.",
+      "A 10% increase adds 70, giving 770 in May.",
+      "Combine the observed and forecast counts: 700 + 770 = 1,470."
+    ],
+    "explanation": "Use April’s observed value of 700 as the baseline. A 10% increase adds 70, giving 770 in May. Combine the observed and forecast counts: 700 + 770 = 1,470."
   }
 ]

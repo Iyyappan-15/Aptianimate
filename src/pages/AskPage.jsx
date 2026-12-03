@@ -1,6 +1,8 @@
 // src/pages/AskPage.jsx
 import { useState, useEffect, useRef } from "react";
 import { parseUserQuestion, pingBackend } from "../api/groqApi";
+import PracticeChart from "../components/PracticeChart";
+import { loadChartQuestion, chartLesson } from "../data/diPractice";
 import AnimationPlayer from "../components/AnimationPlayer";
 import AIThinkingLoader from "../components/AIThinkingLoader";
 
@@ -21,6 +23,7 @@ export default function AskPage({ navigate: _navigate, initialQuery = "" }) {
   const [question, setQuestion] = useState(initialQuery);
   const [state, setState] = useState(STATES.IDLE);
   const [result, setResult] = useState(null);
+  const [practiceChart, setPracticeChart] = useState(null);
   const [errorMsg, setErrorMsg] = useState("");
   const [retryMsg, setRetryMsg] = useState("");        // live retry feedback
   const [history, setHistory] = useState(loadHistory);
@@ -36,6 +39,7 @@ export default function AskPage({ navigate: _navigate, initialQuery = "" }) {
     if (e) e.preventDefault();
     const q = (overrideQ !== undefined ? overrideQ : question).trim();
     if (!q && !selectedImage) return;
+    setPracticeChart(null);
     setState(STATES.LOADING);
     setResult(null); setErrorMsg(""); setRetryMsg("");
     setSelectedOption(null); setShowExplanation(false); setShowFollowUp(false);
@@ -60,6 +64,22 @@ export default function AskPage({ navigate: _navigate, initialQuery = "" }) {
   // Wake up Render backend on mount + auto-submit if initialQuery is set.
   // We await pingBackend so we know when the server is warm before auto-submitting.
   useEffect(() => {
+    const legacyLine = /^Sample Question ([1-5]) for Line Graph (\d{1,2})(?:\s|$)/i.exec(initialQuery);
+    const chartId = new URLSearchParams(window.location.search).get('di') || (legacyLine && 'DI_LINE_' + legacyLine[2] + '_' + legacyLine[1]);
+    if (chartId) {
+      let active = true;
+      setState(STATES.LOADING);
+      loadChartQuestion(chartId).then(q => {
+        if (!active) return;
+        setQuestion(q.question);
+        setPracticeChart(q);
+        setResult(chartLesson(q));
+        setState(STATES.SUCCESS);
+      }).catch(err => {
+        if (active) { setErrorMsg(err.message); setState(STATES.ERROR); }
+      });
+      return () => { active = false; };
+    }
     (async () => {
       const { cold } = await pingBackend();
       if (cold) {
@@ -247,6 +267,7 @@ export default function AskPage({ navigate: _navigate, initialQuery = "" }) {
             <span style={{ flexShrink: 0, width: "28px", height: "28px", borderRadius: "50%", background: "var(--violet)", color: "#fff", fontWeight: "900", fontSize: "0.85rem", display: "flex", alignItems: "center", justifyContent: "center" }}>Q</span>
             <p style={{ margin: 0, color: "var(--text-main)", fontSize: "1rem", lineHeight: 1.6 }}>{result.question_text}</p>
           </div>
+          {practiceChart && !showExplanation && <PracticeChart question={practiceChart}/>}
           {/* Options */}
           {result.options && (
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "10px", marginBottom: "16px" }}>
@@ -283,7 +304,7 @@ export default function AskPage({ navigate: _navigate, initialQuery = "" }) {
           {showExplanation && (
             <div style={{ animation: "slideUp 0.6s ease", display: "flex", flexDirection: "column", gap: "20px" }}>
               {result.animation_script?.length > 0 && (
-                <AnimationPlayer animationScript={result.animation_script} conceptSummary={result.concept_summary || result.concept} formula={result.formula} verification={result.verification} onComplete={() => setTimeout(() => setShowFollowUp(true), 800)} />
+                <AnimationPlayer practiceChart={practiceChart} animationScript={result.animation_script} conceptSummary={result.concept_summary || result.concept} formula={result.formula} verification={result.verification} onComplete={() => setTimeout(() => setShowFollowUp(true), 800)} />
               )}
               <div style={{ padding: "16px 20px", borderRadius: "12px", background: "linear-gradient(135deg, rgba(124,58,237,0.08), rgba(20,184,166,0.08))", border: "1px solid var(--border)", display: "flex", gap: "14px", alignItems: "center" }}>
                 <div style={{ flexShrink: 0, width: "44px", height: "44px", borderRadius: "50%", background: "linear-gradient(135deg, var(--violet), var(--teal))", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.4rem" }}>🎯</div>

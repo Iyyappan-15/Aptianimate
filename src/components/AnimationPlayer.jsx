@@ -2,10 +2,11 @@
 // Professional redesign: full-width visual stage → step nav dots → explanation card
 
 import { useState, useEffect, useRef, useCallback } from 'react';
+import PracticeChart from './PracticeChart';
 import StepRenderer from './StepRenderer';
 import { stepDurationMs } from '../utils/animationHelpers';
 
-export default function AnimationPlayer({ animationScript, conceptSummary, formula, verification, onComplete }) {
+export default function AnimationPlayer({ animationScript, conceptSummary, formula, verification, onComplete, practiceChart }) {
   const [currentStep, setCurrentStep] = useState(0);
   const [isPlaying, setIsPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
@@ -104,7 +105,7 @@ export default function AnimationPlayer({ animationScript, conceptSummary, formu
       {/* Visual Stage - inner wrapper fixes centered-overflow-left-clipping bug */}
       <div className="ap-stage">
         <div className="ap-stage-inner">
-          <StepRenderer step={step} isActive={true} steps={steps} currentStep={currentStep} />
+          {practiceChart ? <PracticeChart question={practiceChart} focus={step.focus}/> : <StepRenderer step={step} isActive={true} steps={steps} currentStep={currentStep} />}
         </div>
       </div>
 
