@@ -7,6 +7,8 @@ import { addQuestionBookmark, removeQuestionBookmark, findQuestionBookmark } fro
 import { recordBulkSessions } from "../repositories/analyticsRepository";
 import { getTopicCategoryPath } from "../utils/categoryMapper";
 import TopicSkeleton from "../components/TopicSkeleton";
+import PracticeChart from "../components/PracticeChart";
+import { chartBank } from "../data/diPractice";
 import DataInterpretationVisualizer from "../components/DataInterpretationVisualizer";
 import { resolveQuestionAnswer, getQuestionExplanation } from "../utils/answerResolver";
 
@@ -509,7 +511,7 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
 
           {/* Dynamic Chart / Static Image for Data Interpretation */}
           {(activeQuestion.chartData || activeQuestion.tableData) ? (
-            <DataInterpretationVisualizer question={activeQuestion} />
+            chartBank(activeQuestion.id) && activeQuestion.chartData ? <PracticeChart question={activeQuestion}/> : <DataInterpretationVisualizer question={activeQuestion} />
           ) : activeQuestion.image ? (
             <div style={{ marginBottom: "24px", textAlign: "center", background: "#fff", padding: "16px", borderRadius: "12px", border: "1px solid var(--border)" }}>
               <img
@@ -623,6 +625,10 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
                 {/* AI Visual Explainer */}
                 <button
                   onClick={() => {
+                    if (chartBank(activeQuestion.id) && activeQuestion.chartData) {
+                      window.open('/ask?di=' + encodeURIComponent(activeQuestion.id), '_blank', 'noopener');
+                      return;
+                    }
                     const opts = activeQuestion.options || [];
                     const queryText = `${activeQuestion.question}\n\nOptions:\nA) ${getOptionString(opts[0])}\nB) ${getOptionString(opts[1])}\nC) ${getOptionString(opts[2])}\nD) ${getOptionString(opts[3])}\n\nExplain step-by-step with visual details.`;
                     window.open(`/ask?q=${encodeURIComponent(queryText)}`, "_blank");
@@ -637,7 +643,7 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
                   onMouseOver={e => { e.currentTarget.style.transform="translateY(-2px)"; }}
                   onMouseOut={e => { e.currentTarget.style.transform="translateY(0)"; }}
                 >
-                  🎬 Solve Visually (AI)
+                  🎬 {chartBank(activeQuestion.id) ? 'View chart walkthrough' : 'Solve Visually (AI)'}
                 </button>
 
                 {/* Next / Finish */}

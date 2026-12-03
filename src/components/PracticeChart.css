@@ -1,0 +1,15 @@
+.di-plot{padding:clamp(12px,2vw,20px);background:var(--surface);color:var(--text-main);border:1px solid var(--border);border-radius:14px;margin:10px 0 16px;min-width:0;width:100%;box-sizing:border-box;text-align:left}
+.di-plot h3{margin:0 0 8px;font-size:1rem;line-height:1.4}
+.di-canvas{position:relative;height:clamp(155px,24vw,218px);min-width:0}
+.di-total{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;pointer-events:none;font-variant-numeric:tabular-nums}
+.di-total small{color:var(--text-sec)}
+.di-series{display:flex;flex-wrap:wrap;gap:10px;font-size:.8rem}
+.di-plot i{display:inline-block;width:.65em;height:.65em;border-radius:2px;margin-right:5px}
+.di-readings{overflow:auto}
+.di-plot table{width:100%;border-collapse:collapse;font-size:.8rem;font-variant-numeric:tabular-nums}
+.di-plot th,.di-plot td{padding:4px 8px;border-bottom:1px solid var(--border);text-align:right}
+.di-plot th:first-child{text-align:left}
+.di-plot thead{color:var(--text-sec)}
+.di-focus{background:color-mix(in srgb,var(--violet) 14%,var(--surface))}
+.di-plot tr,.di-plot .recharts-sector,.di-plot .recharts-rectangle{transition:opacity .35s,background-color .35s}
+@media(prefers-reduced-motion:reduce){.di-plot *{transition:none!important}}
