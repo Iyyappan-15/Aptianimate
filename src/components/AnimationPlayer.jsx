@@ -18,8 +18,8 @@ export default function AnimationPlayer({ animationScript, conceptSummary, formu
   const goToStep = useCallback((idx) => {
     const clamped = Math.max(0, Math.min(idx, steps.length - 1));
     setCurrentStep(clamped);
+    setFinished(clamped === steps.length - 1);
     if (clamped === steps.length - 1) {
-      setFinished(true);
       setIsPlaying(false);
       clearTimer();
       if (onComplete) onComplete();
@@ -27,18 +27,8 @@ export default function AnimationPlayer({ animationScript, conceptSummary, formu
   }, [steps.length, onComplete]);
 
   const nextStep = useCallback(() => {
-    setCurrentStep(prev => {
-      const next = prev + 1;
-      if (next >= steps.length) {
-        setFinished(true);
-        setIsPlaying(false);
-        clearTimer();
-        if (onComplete) onComplete();
-        return prev;
-      }
-      return next;
-    });
-  }, [steps.length, onComplete]);
+    goToStep(currentStep + 1);
+  }, [currentStep, goToStep]);
 
   // Auto-play engine
   useEffect(() => {
@@ -54,6 +44,7 @@ export default function AnimationPlayer({ animationScript, conceptSummary, formu
   // Keyboard navigation
   useEffect(() => {
     const handler = (e) => {
+      if (e.target.closest?.('input,textarea,select,button,[contenteditable=true]')) return;
       if (e.key === 'ArrowRight') { clearTimer(); nextStep(); }
       if (e.key === 'ArrowLeft')  { clearTimer(); goToStep(currentStep - 1); }
       if (e.key === ' ')          { e.preventDefault(); setIsPlaying(p => !p); }
@@ -62,9 +53,9 @@ export default function AnimationPlayer({ animationScript, conceptSummary, formu
     return () => window.removeEventListener('keydown', handler);
   }, [currentStep, nextStep, goToStep]);
 
-  const handlePlay   = () => { setIsPlaying(true); setFinished(false); };
+  const handlePlay   = () => { if (finished) setCurrentStep(0); setIsPlaying(true); setFinished(false); };
   const handlePause  = () => { setIsPlaying(false); clearTimer(); };
-  const handleReplay = () => { clearTimer(); setCurrentStep(0); setFinished(false); setTimeout(() => setIsPlaying(true), 100); };
+  const handleReplay = () => { clearTimer(); setCurrentStep(0); setFinished(false); setIsPlaying(true); };
 
   const progress = steps.length > 1 ? (currentStep / (steps.length - 1)) * 100 : 0;
   const step = steps[currentStep];

@@ -9,12 +9,17 @@ import BoatPhysicsEngine from './engines/BoatPhysicsEngine';
 import CisternPhysicsEngine from './engines/CisternPhysicsEngine';
 import ClockPhysicsEngine from './engines/ClockPhysicsEngine';
 import RacePhysicsEngine from './engines/RacePhysicsEngine';
+import WorkedScene from './WorkedScene';
 
 export default function StepRenderer({ step, isActive, steps, currentStep }) {
   if (!step) return null;
 
   // Route based on the new visual_engine field (or fallback to old visual_type for backwards compatibility)
   const engine = step.visual_engine || step.visual_type;
+  if (engine === 'worked_scene' && step.render_data) {
+    const final = currentStep === steps.length - 1;
+    return <WorkedScene data={step.render_data} phase={step.phase ?? currentStep} caption={step.caption} showBase={step.showBase} final={final} />;
+  }
 
   // 1. Train & Relative Speed
   const isTrainScenario = engine === 'train_engine' || (
