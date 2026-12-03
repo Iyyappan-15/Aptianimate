@@ -33,16 +33,37 @@ export function Ratio({data,phase,explore}) {
 export function NumberLine({data,phase,explore}) {
   const [delta,setDelta]=useState(data.delta);
   const span=Math.max(5,Math.ceil(Math.abs(data.delta)));
-  const left=Math.min(0,data.start-span), right=Math.max(0,data.start+span);
-  const x=n=>22+(n-left)/(right-left)*276;
-  const from=x(data.start), end=data.start+(phase?delta:0), to=x(end);
+  // Keep the worked ruler fixed across steps. Explore reserves space on both sides.
+  const lo=data.start+(explore?-span:Math.min(0,data.delta));
+  const hi=data.start+(explore?span:Math.max(0,data.delta));
+  const range=Math.max(1,hi-lo);
+  const power=10**Math.floor(Math.log10(range/8));
+  const unit=[1,2,5,10].map(n=>n*power).find(n=>n>=range/10) ?? 10*power;
+  const tick=Number.isInteger(data.start)&&Number.isInteger(data.delta)?Math.max(1,unit):unit;
+  const left=Math.floor(lo/tick)*tick-tick, right=Math.ceil(hi/tick)*tick+tick;
+  const x=n=>18+(n-left)/(right-left)*284;
+  const end=data.start+(phase?delta:0), direction=Math.sign(delta);
+  const ticks=Array.from({length:Math.round((right-left)/tick)+1},(_,i)=>left+i*tick);
+  const hop=Math.abs(delta)<=8 && Number.isInteger(delta)?1:tick;
+  const count=Math.ceil(Number((Math.abs(delta)/hop).toPrecision(12)));
+  const color=delta<0?'#2984c5':'#d95743';
   return <>
-    <Diagram label={`Start ${data.start}, endpoint ${f(end)}`}>
-      <path d="M18 86H302" stroke={ink}/>
-      {[...new Set([left,0,right])].map(v=><g key={v}><path d={`M${x(v)} 81v10`} stroke={ink}/><Label x={x(v)} y={111}>{f(v)}</Label></g>)}
-      <path d={`M${from} 78 Q${(from+to)/2} 12 ${to} 78`} fill="none" stroke={teal} strokeWidth="3"/>
-      <circle cx={from} cy="86" r="6" fill={violet}/><circle cx={to} cy="78" r="6" fill={teal}/>
-      <Label x={160} y={22}>{phase?`${f(Math.abs(delta))} units ${delta<0?'left':delta>0?'right':'moved'}`:'Starting position'}</Label>
+    <Diagram label={`Start ${f(data.start)}, endpoint ${f(end)}`}>
+      <path d="M9 83H311" stroke={ink} strokeWidth="1.5"/>
+      {ticks.map((v,i)=><g key={i}><path d={`M${x(v)} 78v10`} stroke={ink}/><text className="ar-ruler-label" x={x(v)} y={103+i%2*(Math.abs(v)>=1000?12:0)} textAnchor="middle" fill={ink}>{f(v)}</text></g>)}
+      <circle cx={x(data.start)} cy="83" r="4" fill={violet}/>
+      {phase>0&&Array.from({length:count},(_,i)=>{
+        const distance=Math.min(hop,Math.abs(delta)-i*hop);
+        const a=x(data.start+direction*i*hop), b=x(data.start+direction*(i*hop+distance));
+        const width=Math.abs(b-a), height=Math.min(30,width*.85);
+        return <g key={i} className="ar-hop" style={{'--hop-delay':(explore?0:i*.07)+'s'}}>
+          <path d={`M${a} 74 Q${(a+b)/2} ${74-height*2} ${b} 74`} stroke={color} strokeWidth="2.7" fill="none" pathLength="1" className="ar-hop-curve"/>
+          {i===count-1&&<path d={`M${b-direction*Math.min(5,width/2)} 71 L${b} 74 l${direction*Math.min(1,width/4)} -6`} fill="none" stroke={color} strokeWidth="2.5" strokeLinejoin="round"/>}
+          {width>=17&&<text x={(a+b)/2} y={68-height} className="ar-ruler-label" textAnchor="middle" fill={ink}>{direction>0?'+':'−'}{f(distance)}</text>}
+        </g>;
+      })}
+      {phase>0&&<circle cx={x(end)} cy="83" r="3.5" fill={color}/>}
+      <Label x={160} y={20}>{phase?(delta===0?'No movement':`${f(Math.abs(delta))} units ${delta<0?'left':'right'}`):'Starting position'}</Label>
     </Diagram>
     <Readout>Start {f(data.start)} <b>Position {f(end)}</b></Readout>
     {explore && <Slider label="Displacement" min={-span} max={span} step="any" value={delta} change={setDelta}/>}

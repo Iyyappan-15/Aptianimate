@@ -40,7 +40,12 @@ const remaining = [
   ['Ada, Ben and Cora sit in a row from left to right. Who sits 1 seat left of Ben?', 'Seating arrangements','Ada',3],
   ['18 like tea, 15 like coffee, and 6 like both. How many like at least one?', 'Venn diagram','27',5],
 ].map(row=>[...row,'range','Deduction step',/Step 1/]);
-const examples = process.argv.includes('--remaining') ? remaining : process.argv.includes('--die') ? phaseFive.filter(row=>row[1]==='Cube & dice') : process.argv.includes('--phase5') ? phaseFive : process.argv.includes('--phase3') ? phaseThree : process.argv.includes('--phase2') ? phaseTwo : phaseOne;
+const rulerExamples = [
+  ['Start at 12 and move 4 units right. Where do you land?', '16', /Position 7/],
+  ['Start at 8 and move 4 units left. Where do you land?', '4', /Position 3/],
+  ['Start at -2 and move 5 units right. Where do you land?', '3', /Position -7/]
+].map(([q,a,check])=>[q,'Number line',a,3,'range','Displacement',check]);
+const examples = process.argv.includes('--ruler') ? rulerExamples : process.argv.includes('--remaining') ? remaining : process.argv.includes('--die') ? phaseFive.filter(row=>row[1]==='Cube & dice') : process.argv.includes('--phase5') ? phaseFive : process.argv.includes('--phase3') ? phaseThree : process.argv.includes('--phase2') ? phaseTwo : phaseOne;
 
 const browser = await puppeteer.launch({executablePath: process.env.TEST_BROWSER_PATH, headless: true});
 try {
@@ -95,6 +100,12 @@ try {
       };
       if (title === 'Cube & dice') assert.equal(await frontFace(),2);
       await page.click('button[title^="Next"]');
+      if (title==='Number line' && process.argv.includes('--ruler')) {
+        const distance=Number(question.match(/move (\d+)/)[1]);
+        const jumps=await page.$$eval('.ar-hop text',els=>els.map(el=>el.textContent));
+        assert.deepEqual(jumps,Array(distance).fill(question.includes('left')?'−1':'+1'));
+        assert.match(await page.$eval('.ar-diagram',el=>el.getAttribute('aria-label')),new RegExp('endpoint '+answer+'$'));
+      }
       if (title === 'Cube & dice') {
         assert.ok([1,3,4,6].includes(await frontFace()));
         await page.click('button[title^="Next"]');
