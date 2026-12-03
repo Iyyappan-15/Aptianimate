@@ -1,3 +1,5 @@
+import { resolveQuestionAnswer, isSelectedOptionCorrect } from './answerResolver';
+
 /**
  * scoreCalculator.js
  * Pure utility function: takes user answers and questions, returns full analytics.
@@ -21,12 +23,14 @@ export function calculateScore({ questions, answers, marked, timeTakenSeconds, t
   const breakdown = questions.map((q) => {
     const userAnswer = answers[q.id];
     const isAttempted = !!userAnswer;
-    const isCorrect = isAttempted && userAnswer === q.correctAnswer;
+    const resolved = resolveQuestionAnswer(q);
+    const verdict = isAttempted ? isSelectedOptionCorrect(q, userAnswer) : null;
+    const isCorrect = verdict === true;
     const isMarkedQ = !!marked[q.id];
 
     if (!isAttempted) unattempted++;
-    else if (isCorrect) correct++;
-    else incorrect++;
+    else if (verdict === true) correct++;
+    else if (verdict === false) incorrect++;
 
     // Build options as object for consistent usage in results page
     const optionsObj = Array.isArray(q.options)
@@ -37,7 +41,7 @@ export function calculateScore({ questions, answers, marked, timeTakenSeconds, t
       id: q.id,
       question: q.question,
       options: optionsObj,
-      correctAnswer: q.correctAnswer,
+      correctAnswer: resolved.status === 'valid' ? resolved.correctLabel : null,
       userAnswer: userAnswer || null,
       isCorrect,
       isAttempted,

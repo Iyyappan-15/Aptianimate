@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "validate:questions": "node scripts/validate_question_banks.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.110.0",

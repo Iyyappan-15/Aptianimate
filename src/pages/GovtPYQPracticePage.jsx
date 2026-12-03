@@ -7,6 +7,7 @@ import Mascot from '../components/Mascot';
 import Confetti from '../components/Confetti';
 import { useAuth } from '../contexts/AuthContext';
 import { recordBulkSessions } from '../repositories/analyticsRepository';
+import { resolveQuestionAnswer, isSelectedOptionCorrect } from '../utils/answerResolver';
 
 // ─── In-Memory Cache ──────────────────────────────────────────────────────────
 const setCache = new Map();
@@ -111,7 +112,7 @@ function QuestionPalette({ total, current, answers, onJump }) {
 
 // ─── Score Summary ────────────────────────────────────────────────────────────
 function ScoreSummary({ questions: _questions, answers, onRestart, navigate }) {
-  const scored   = answers.filter(a => a?.correct !== null && a !== undefined);
+  const scored   = answers.filter(a => typeof a?.correct === 'boolean');
   const correct  = answers.filter(a => a?.correct === true).length;
   const wrong    = answers.filter(a => a?.correct === false).length;
   const skipped  = answers.filter(a => !a || (!a.answered && a.correct == null)).length;
@@ -270,9 +271,9 @@ export default function GovtPYQPracticePage({ examId, setId, navigate }) {
 
   const handleSubmit = useCallback((chosenLabel) => {
     const q = questions[current];
-    const isNA = !q.correct_answer;
-    let correct = null;
-    if (!isNA) correct = chosenLabel === q.correct_answer;
+    const resolvedQ = resolveQuestionAnswer(q);
+    const isNA = resolvedQ.status !== 'valid';
+    const correct = isNA ? null : isSelectedOptionCorrect(q, chosenLabel);
 
     const newAnswers = [...answers];
     newAnswers[current] = { answered: true, chosen: chosenLabel, correct, notAvailable: isNA };
@@ -324,7 +325,8 @@ export default function GovtPYQPracticePage({ examId, setId, navigate }) {
   }
 
   const q = questions[current];
-  const isNA = !q.correct_answer;
+  const resolvedQ = resolveQuestionAnswer(q);
+  const isNA = resolvedQ.status !== 'valid';
   const progressPercent = ((current + 1) / questions.length) * 100;
 
   return (
@@ -447,8 +449,8 @@ export default function GovtPYQPracticePage({ examId, setId, navigate }) {
                     let isWrong = false;
                     
                     if (submitted && !isNA) {
-                      isCorrect = opt.label === q.correct_answer;
-                      isWrong = isSelected && opt.label !== q.correct_answer;
+                      isCorrect = opt.label === resolvedQ.correctLabel;
+                      isWrong = isSelected && opt.label !== resolvedQ.correctLabel;
                     }
 
                     // Styling logic
@@ -562,7 +564,7 @@ export default function GovtPYQPracticePage({ examId, setId, navigate }) {
                             {isNA 
                               ? 'The official answer key for this question was not provided or was challenged.' 
                               : result === 'wrong' 
-                              ? <span>The correct answer is Option <strong style={{color: '#dc2626'}}>{q.correct_answer}</strong>.</span> 
+                              ? <span>The correct answer is Option <strong style={{color: '#dc2626'}}>{resolvedQ.correctLabel}</strong>.</span> 
                               : 'You selected the correct answer.'}
                           </div>
                         </div>

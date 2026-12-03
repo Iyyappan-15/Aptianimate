@@ -138,7 +138,7 @@ export default function TodayGoalProgress({ navigate, onOpenDailyChallenge }) {
             <button
               onClick={() => {
                 if (onOpenDailyChallenge) onOpenDailyChallenge();
-                else navigate('category/quantitative-aptitude');
+                else navigate('govt-daily');
               }}
               style={{
                 background: 'var(--surface-hover)',

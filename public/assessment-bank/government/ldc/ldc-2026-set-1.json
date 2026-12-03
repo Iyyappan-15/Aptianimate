@@ -433,8 +433,8 @@
       "LDC/LGS",
       "General Recruitment"
     ],
-    "verification_status": "Verified",
-    "status": "published",
+    "verification_status": "Needs Review",
+    "status": "draft",
     "options": [
       {
         "label": "A",
@@ -608,8 +608,8 @@
       "LDC/LGS",
       "General Recruitment"
     ],
-    "verification_status": "Verified",
-    "status": "published",
+    "verification_status": "Needs Review",
+    "status": "draft",
     "options": [
       {
         "label": "A",
@@ -748,8 +748,8 @@
       "LDC/LGS",
       "General Recruitment"
     ],
-    "verification_status": "Verified",
-    "status": "published",
+    "verification_status": "Needs Review",
+    "status": "draft",
     "options": [
       {
         "label": "A",
@@ -853,8 +853,8 @@
       "LDC/LGS",
       "General Recruitment"
     ],
-    "verification_status": "Verified",
-    "status": "published",
+    "verification_status": "Needs Review",
+    "status": "draft",
     "options": [
       {
         "label": "A",
@@ -1028,8 +1028,8 @@
       "LDC/LGS",
       "General Recruitment"
     ],
-    "verification_status": "Verified",
-    "status": "published",
+    "verification_status": "Needs Review",
+    "status": "draft",
     "options": [
       {
         "label": "A",
@@ -1623,8 +1623,8 @@
       "LDC/LGS",
       "General Recruitment"
     ],
-    "verification_status": "Verified",
-    "status": "published",
+    "verification_status": "Needs Review",
+    "status": "draft",
     "options": [
       {
         "label": "A",

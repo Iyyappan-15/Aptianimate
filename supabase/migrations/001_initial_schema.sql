@@ -1,29 +1,17 @@
 -- ══════════════════════════════════════════════════════════════════════
--- Migration: 001 — Initial Schema
--- AptiAnimate | Created: 2026-07-20
+-- Migration: 001 — Initial Schema (Idempotent & Non-Destructive)
+-- AptiAnimate | Updated: 2026-12-03
 --
--- This is the source-of-truth schema for all core tables.
--- Run this ONCE on a fresh Supabase project.
--- Re-running is safe: DROP IF EXISTS is used before each table.
+-- Safe to run on both fresh staging projects and existing databases.
 -- ══════════════════════════════════════════════════════════════════════
 
 -- ────────────────────────────────────────────────────────────────────
--- STEP 1: CLEAN SLATE — DROP OLD TABLES IF THEY EXIST
--- (Safe to re-run: CASCADE removes dependent policies automatically)
--- ────────────────────────────────────────────────────────────────────
-DROP TABLE IF EXISTS public.question_bookmarks CASCADE;
-DROP TABLE IF EXISTS public.roadmap_progress CASCADE;
-DROP TABLE IF EXISTS public.topic_progress CASCADE;
-DROP TABLE IF EXISTS public.bookmarks CASCADE;
-DROP TABLE IF EXISTS public.profiles CASCADE;
-
--- ────────────────────────────────────────────────────────────────────
--- STEP 2: CREATE TABLES
+-- STEP 1: CREATE TABLES (IF NOT EXISTS)
 -- ────────────────────────────────────────────────────────────────────
 
 -- Profiles Table
 -- Stores public user profile data. Linked to Supabase auth.users via UUID.
-CREATE TABLE public.profiles (
+CREATE TABLE IF NOT EXISTS public.profiles (
   id UUID REFERENCES auth.users(id) ON DELETE CASCADE PRIMARY KEY,
   username TEXT UNIQUE NOT NULL,
   full_name TEXT,

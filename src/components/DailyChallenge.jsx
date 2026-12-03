@@ -6,6 +6,7 @@ import { getISTDateStr, getLocalDailyChallenge, completeLocalDailyChallenge } fr
 import { recordDailyChallenge, recordBulkSessions } from '../repositories/analyticsRepository';
 import { useAuth } from '../contexts/AuthContext';
 import Confetti from './Confetti';
+import { isSelectedOptionCorrect } from '../utils/answerResolver';
 
 export default function DailyChallenge({ onChallengeCompleted, onStreakUpdate }) {
   const { user, profile } = useAuth();
@@ -47,7 +48,7 @@ export default function DailyChallenge({ onChallengeCompleted, onStreakUpdate })
 
   const handleSelect = (option) => {
     if (isCurrentAnswered) return;
-    const isCorrect = option === currentQ.correct_answer;
+    const isCorrect = isSelectedOptionCorrect(currentQ, option) === true;
     setSelectedOption(option);
     setAnswers(prev => ({
       ...prev,
