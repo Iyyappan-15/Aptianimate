@@ -16,49 +16,39 @@ export const getISTDateStr = (date = new Date()) => {
   return ist.toISOString().slice(0, 10);
 };
 
+const generateAttemptId = () => {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+    return crypto.randomUUID();
+  }
+  return `att_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
+};
+
 // ─────────────────────────────────────────────
-// Write helpers (called from existing practice flow)
+// Write helpers (atomic & idempotent via Supabase RPCs)
 // ─────────────────────────────────────────────
 
 /**
- * Record a single practice attempt and update the daily_activity rollup.
+ * Record a single practice attempt and atomically update the daily_activity rollup.
+ * Retrying with the same attemptId is idempotent (counted once).
  */
-export const recordSession = async (userId, { questionId, topic, solved, timeSeconds }) => {
+export const recordSession = async (userId, { questionId, topic, solved, timeSeconds, attemptId }) => {
   if (guard('recordSession')) return null;
   const today = getISTDateStr();
+  const idempotencyKey = attemptId || generateAttemptId();
 
-  // 1. Insert raw session
-  const { error: se } = await supabase.from('practice_sessions').insert({
-    user_id: userId,
-    question_id: questionId,
-    topic: topic || null,
-    solved: !!solved,
-    time_seconds: timeSeconds || 0,
-    session_date: today,
+  const { error: rpcErr } = await supabase.rpc('record_practice_attempt', {
+    p_attempt_id: idempotencyKey,
+    p_question_id: questionId || 'unknown',
+    p_topic: topic || null,
+    p_solved: !!solved,
+    p_time_seconds: timeSeconds || 0,
+    p_activity_date: today,
   });
-  if (se) { console.error('recordSession insert:', se.message); return null; }
 
-  // 2. Upsert daily_activity rollup
-  const { data: existing } = await supabase
-    .from('daily_activity')
-    .select('*')
-    .eq('user_id', userId)
-    .eq('activity_date', today)
-    .maybeSingle();
-
-  const minutes = Math.round((timeSeconds || 0) / 60);
-  const topicsSet = new Set(existing?.topics_studied || []);
-  if (topic) topicsSet.add(topic);
-
-  await supabase.from('daily_activity').upsert({
-    user_id: userId,
-    activity_date: today,
-    problems_solved: (existing?.problems_solved || 0) + (solved ? 1 : 0),
-    minutes_practiced: (existing?.minutes_practiced || 0) + minutes,
-    topics_studied: [...topicsSet],
-    sessions_count: (existing?.sessions_count || 0) + 1,
-    updated_at: new Date().toISOString(),
-  }, { onConflict: 'user_id,activity_date' });
+  if (rpcErr) {
+    console.error('recordSession rpc:', rpcErr.message);
+    return null;
+  }
 
   // Recalculate streak & dispatch update
   getCurrentStreak(userId).catch(() => {});
@@ -70,51 +60,28 @@ export const recordSession = async (userId, { questionId, topic, solved, timeSec
 };
 
 /**
- * Record multiple practice attempts at once and update daily_activity.
- * This prevents slowing down Supabase with too many requests.
+ * Record multiple practice attempts atomically and idempotently in a single RPC call.
+ * Retrying with the same attemptId is a safe no-op (counted once).
  */
-export const recordBulkSessions = async (userId, topic, totalTimeSeconds, results) => {
+export const recordBulkSessions = async (userId, topic, totalTimeSeconds, results, attemptId) => {
   if (guard('recordBulkSessions')) return null;
   if (!results || results.length === 0) return true;
 
   const today = getISTDateStr();
+  const idempotencyKey = attemptId || generateAttemptId();
 
-  // 1. Bulk insert raw sessions
-  const sessionsToInsert = results.map(r => ({
-    user_id: userId,
-    question_id: r.questionId || 'unknown',
-    topic: topic || null,
-    solved: !!r.solved,
-    time_seconds: 0, // Individual times not tracked in this flow
-    session_date: today,
-  }));
+  const { error: rpcErr } = await supabase.rpc('record_bulk_practice_attempts', {
+    p_attempt_id: idempotencyKey,
+    p_topic: topic || null,
+    p_total_time_seconds: totalTimeSeconds || 0,
+    p_results: results,
+    p_activity_date: today,
+  });
 
-  const { error: se } = await supabase.from('practice_sessions').insert(sessionsToInsert);
-  if (se) { console.error('recordBulkSessions insert:', se.message); return null; }
-
-  // 2. Upsert daily_activity rollup
-  const { data: existing } = await supabase
-    .from('daily_activity')
-    .select('*')
-    .eq('user_id', userId)
-    .eq('activity_date', today)
-    .maybeSingle();
-
-  const minutes = Math.max(1, Math.round((totalTimeSeconds || 0) / 60)); // at least 1 minute if they practiced
-  // Each question attempted in Daily Challenge counts toward the daily 5-question goal
-  const countToAdd = results.length;
-  const topicsSet = new Set(existing?.topics_studied || []);
-  if (topic) topicsSet.add(topic);
-
-  await supabase.from('daily_activity').upsert({
-    user_id: userId,
-    activity_date: today,
-    problems_solved: (existing?.problems_solved || 0) + countToAdd,
-    minutes_practiced: (existing?.minutes_practiced || 0) + minutes,
-    topics_studied: [...topicsSet],
-    sessions_count: (existing?.sessions_count || 0) + 1, // Count as 1 session block
-    updated_at: new Date().toISOString(),
-  }, { onConflict: 'user_id,activity_date' });
+  if (rpcErr) {
+    console.error('recordBulkSessions rpc:', rpcErr.message);
+    return null;
+  }
 
   // Recalculate streak & notify UI components
   getCurrentStreak(userId).catch(() => {});
@@ -390,31 +357,18 @@ export const getTodayActivity = async (userId) => {
 };
 
 /**
- * Record daily challenge completion and award 1 Streak Freeze.
+ * Record daily challenge completion atomically and award 1 Streak Freeze.
  */
-export const recordDailyChallenge = async (userId, _score = 5) => {
+export const recordDailyChallenge = async (_userId, _score = 5) => {
   if (guard('recordDailyChallenge')) return null;
   const today = getISTDateStr();
 
   try {
-    const { data: prof } = await supabase
-      .from('profiles')
-      .select('streak_freeze_count, daily_challenge_last_date')
-      .eq('id', userId)
-      .maybeSingle();
-
-    if (prof?.daily_challenge_last_date === today) {
-      return { alreadyCompleted: true, streakFreezeCount: prof.streak_freeze_count || 0 };
-    }
-
-    const newFreezeCount = Math.min(2, (prof?.streak_freeze_count || 0) + 1);
-
-    await supabase.from('profiles').update({
-      streak_freeze_count: newFreezeCount,
-      daily_challenge_last_date: today,
-    }).eq('id', userId);
-
-    return { alreadyCompleted: false, streakFreezeCount: newFreezeCount };
+    const { data, error } = await supabase.rpc('complete_daily_challenge', {
+      p_activity_date: today,
+    });
+    if (error) throw error;
+    return data || { alreadyCompleted: false, streakFreezeCount: 1 };
   } catch (err) {
     console.warn('recordDailyChallenge error:', err.message);
     return { alreadyCompleted: false, streakFreezeCount: 1 };

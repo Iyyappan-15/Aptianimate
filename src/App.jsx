@@ -309,7 +309,7 @@ function App() {
                   streak={streak}
                   todaySolved={todaySolved}
                   streakFreezes={profile?.streak_freeze_count || guestProgress.streakFreezes || 0}
-                  onPracticeClick={() => navigate('category/quantitative-aptitude')}
+                  onPracticeClick={() => navigate('govt-daily')}
                 />
                 <nav className="navbar">
                   {systemSettings?.announcement_text && (

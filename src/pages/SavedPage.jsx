@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { getQuestionBookmarks, removeQuestionBookmark } from '../repositories/questionBookmarkRepository';
 import AuthPrompt from '../components/AuthPrompt';
+import { resolveQuestionAnswer } from '../utils/answerResolver';
 const getOptionString = (opt) => {
   if (typeof opt === 'object' && opt !== null) return opt.text || "(Image Option)";
   return String(opt || "");
@@ -17,16 +18,7 @@ const renderOption = (opt, letter) => {
 };
 
 function resolveCorrectIndex(question) {
-  const ca = question.correctAnswer;
-  const opts = question.options || [];
-  if (typeof ca === "number") return ca;
-  if (typeof ca === "string") {
-    const letter = ca.trim().toUpperCase();
-    if (/^[A-D]$/.test(letter)) return letter.charCodeAt(0) - 65;
-    const idx = opts.indexOf(ca);
-    return idx >= 0 ? idx : 0;
-  }
-  return 0;
+  return resolveQuestionAnswer(question).correctIndex;
 }
 
 export default function SavedPage({ navigate }) {

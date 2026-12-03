@@ -8,6 +8,7 @@ import { recordBulkSessions } from "../repositories/analyticsRepository";
 import { getTopicCategoryPath } from "../utils/categoryMapper";
 import TopicSkeleton from "../components/TopicSkeleton";
 import DataInterpretationVisualizer from "../components/DataInterpretationVisualizer";
+import { resolveQuestionAnswer, getQuestionExplanation } from "../utils/answerResolver";
 
 const TOPIC_META = {
   default:                  { difficulty: "Medium", time: 30, concepts: 8,  questions: 80,  desc: "Master this topic with step-by-step visual lessons and guided practice." },
@@ -34,35 +35,6 @@ const PRACTICE_LEVELS = [
   { id: "mixed",  emoji: "🔴", label: "Mixed Challenge",  count: 100, color: "#ef4444", desc: "All levels combined for real exam simulation" },
 ];
 
-// ─── Universal answer resolver ─────────────────────────────────────────────
-// Handles 3 formats found in different JSON files:
-//   1. number  (0-3) — most generated topics (e.g. percentages, error-spotting)
-//   2. letter  (A/B/C/D) — number-series, letter-series etc.
-//   3. string  (exact text) — number-system-basics
-function resolveCorrectIndex(question) {
-  const ca = question.correctAnswer;
-  const opts = question.options || [];
-  if (typeof ca === "number") return ca; // already an index
-  if (typeof ca === "string") {
-    // Letter A/B/C/D ?
-    const letter = ca.trim().toUpperCase();
-    if (/^[A-D]$/.test(letter)) return letter.charCodeAt(0) - 65;
-    // Otherwise find exact text match
-    const idx = opts.indexOf(ca);
-    return idx >= 0 ? idx : 0;
-  }
-  return 0;
-}
-
-function _isAnswerCorrect(question, selectedOption) {
-  const correctIdx = resolveCorrectIndex(question);
-  return selectedOption === (question.options || [])[correctIdx];
-}
-
-function _getCorrectText(question) {
-  const correctIdx = resolveCorrectIndex(question);
-  return (question.options || [])[correctIdx] || "";
-}
 
 function renderOption(opt, letter) {
   if (typeof opt === 'object' && opt !== null) {
@@ -262,10 +234,11 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
     saveProgress(100);
     const elapsedSecs = Math.round((Date.now() - startRef.current) / 1000);
     const elapsed = Math.round(elapsedSecs / 60);
-    const actualAccuracy = questionsList.length > 0
-      ? Math.round((correctCount / questionsList.length) * 100)
-      : Math.floor(Math.random() * 20) + 75;
-    const actualCorrect = questionsList.length > 0 ? correctCount : Math.floor(questionsList.length * actualAccuracy / 100);
+    const scoredCount = sessionResults.length;
+    const actualAccuracy = scoredCount > 0
+      ? Math.round((correctCount / scoredCount) * 100)
+      : 0;
+    const actualCorrect = correctCount;
     const totalQ = questionsList.length || practiceLevel?.count || 20;
     const timeStr = elapsed >= 60
       ? `${Math.floor(elapsed / 60)}h ${elapsed % 60}m`
@@ -476,9 +449,12 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
     );
 
     // Compute correct index and correct text ONCE for this question
-    const correctIdx = resolveCorrectIndex(activeQuestion);
-    const correctText = (activeQuestion.options || [])[correctIdx] || "";
-    const isAnsweredCorrectly = submitted && selectedOption === correctText;
+    const resolvedAnswer = resolveQuestionAnswer(activeQuestion);
+    const hasValidKey = resolvedAnswer.status === "valid";
+    const correctIdx = resolvedAnswer.correctIndex;
+    const correctText = hasValidKey ? (activeQuestion.options || [])[correctIdx] : "";
+    const isAnsweredCorrectly = submitted && hasValidKey && selectedOption === correctText;
+    const explanationText = getQuestionExplanation(activeQuestion);
 
     return (
       <div className="topic-page page" style={{ animation:"fadeIn .4s ease",maxWidth:760,margin:"0 auto",padding:"24px 16px 80px" }}>
@@ -554,10 +530,10 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
             {(activeQuestion.options || []).map((opt, idx) => {
               const letter = optionKeys[idx] || String(idx + 1);
               const isSelected = selectedOption === opt;
-              const isThisCorrect = idx === correctIdx;
+              const isThisCorrect = hasValidKey && idx === correctIdx;
 
               let btnClass = "option-btn";
-              if (submitted) {
+              if (submitted && hasValidKey) {
                 if (isThisCorrect) btnClass = "option-btn correct";
                 else if (isSelected && !isThisCorrect) btnClass = "option-btn wrong";
               } else if (isSelected) {
@@ -572,14 +548,16 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
                     if (!submitted) {
                       setSelectedOption(opt);
                       setSubmitted(true);
-                      const isCorrect = idx === correctIdx;
-                      if (isCorrect) {
-                        setCorrectCount(prev => prev + 1);
+                      if (hasValidKey) {
+                        const isCorrect = idx === correctIdx;
+                        if (isCorrect) {
+                          setCorrectCount(prev => prev + 1);
+                        }
+                        setSessionResults(prev => [
+                          ...prev,
+                          { questionId: activeQuestion.id || activeQuestion.question.substring(0, 50), solved: isCorrect }
+                        ]);
                       }
-                      setSessionResults(prev => [
-                        ...prev,
-                        { questionId: activeQuestion.id || activeQuestion.question.substring(0, 50), solved: isCorrect }
-                      ]);
                     }
                   }}
                   disabled={submitted}
@@ -606,18 +584,22 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
           {submitted && (
             <div style={{ animation:"slideUp 0.3s ease",display:"flex",flexDirection:"column",gap:"20px" }}>
 
-              {/* Correct / Wrong Banner */}
+              {/* Correct / Wrong / Unavailable Banner */}
               <div style={{
                 padding:"14px 20px",borderRadius:"12px",
-                background: isAnsweredCorrectly ? "rgba(16,185,129,0.1)" : "rgba(239,68,68,0.1)",
-                border: `1px solid ${isAnsweredCorrectly ? "var(--teal)" : "var(--coral)"}`,
+                background: !hasValidKey
+                  ? "rgba(245,158,11,0.1)"
+                  : isAnsweredCorrectly ? "rgba(16,185,129,0.1)" : "rgba(239,68,68,0.1)",
+                border: `1px solid ${!hasValidKey ? "var(--amber)" : isAnsweredCorrectly ? "var(--teal)" : "var(--coral)"}`,
                 fontSize:"1rem",fontWeight:700,
-                color: isAnsweredCorrectly ? "var(--teal)" : "var(--coral)",
+                color: !hasValidKey ? "var(--amber)" : isAnsweredCorrectly ? "var(--teal)" : "var(--coral)",
                 display:"flex",alignItems:"center",gap:"8px"
               }}>
-                {isAnsweredCorrectly
-                  ? "🎉 Correct! Great job."
-                  : `❌ Wrong. Correct answer: Option ${optionKeys[correctIdx]} — ${getOptionString(correctText)}`
+                {!hasValidKey
+                  ? "⚠️ Answer key unavailable for this question (not counted against your accuracy)."
+                  : isAnsweredCorrectly
+                    ? "🎉 Correct! Great job."
+                    : `❌ Wrong. Correct answer: Option ${optionKeys[correctIdx]} — ${getOptionString(correctText)}`
                 }
               </div>
 
@@ -629,9 +611,9 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
               )}
 
               {/* Explanation if available */}
-              {activeQuestion.explanation && (
-                <div style={{ background:"var(--surface2)",padding:"16px 20px",borderRadius:"12px",fontSize:"0.9rem",color:"var(--text-sec)",borderLeft:"3px solid "+color }}>
-                  📖 <strong>Explanation:</strong> {activeQuestion.explanation}
+              {explanationText && (
+                <div style={{ background:"var(--surface2)",padding:"16px 20px",borderRadius:"12px",fontSize:"0.9rem",color:"var(--text-sec)",borderLeft:"3px solid "+color,whiteSpace:"pre-line" }}>
+                  📖 <strong>Explanation:</strong> {explanationText}
                 </div>
               )}
 

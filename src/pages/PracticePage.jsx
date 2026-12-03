@@ -8,6 +8,7 @@ import AnimationPlayer from '../components/AnimationPlayer';
 import QuizCheck from '../components/QuizCheck';
 import Mascot from '../components/Mascot';
 import Confetti from '../components/Confetti';
+import { isSelectedOptionCorrect } from '../utils/answerResolver';
 
 export default function PracticePage({ questionId, navigate }) {
   const [question, setQuestion] = useState(null);
@@ -54,10 +55,13 @@ export default function PracticePage({ questionId, navigate }) {
   if (!question) return null;
 
   const handleSubmit = (ans) => {
-    const isCorrect = ans === question.correct_answer;
+    const verdict = isSelectedOptionCorrect(question, ans);
+    const isCorrect = verdict === true;
     setSubmitted(true);
-    setResult(isCorrect ? 'correct' : 'wrong');
-    recordAnswer(question.id, question.category, isCorrect);
+    setResult(verdict === null ? null : isCorrect ? 'correct' : 'wrong');
+    if (verdict !== null) {
+      recordAnswer(question.id, question.category, isCorrect);
+    }
     // Always show the visual explanation regardless of right or wrong
     setShowAnimation(true);
   };

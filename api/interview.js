@@ -10,6 +10,24 @@
 const ALLOWED_MODELS = new Set(['llama-3.1-8b-instant', 'llama-3.3-70b-versatile']);
 const MAX_MESSAGES = 30;
 const MAX_TOTAL_CHARS = 12000;
+const RATE_WINDOW_MS = 10 * 60 * 1000; // 10 minutes (aligned with backend aiLimiter)
+const RATE_MAX_REQUESTS = 15;
+const ipBuckets = new Map();
+
+function checkRateLimit(req) {
+  const rawIp = req.headers['x-forwarded-for'] || req.socket?.remoteAddress || 'unknown';
+  const ip = String(rawIp).split(',')[0].trim();
+  const now = Date.now();
+  const windowStart = now - RATE_WINDOW_MS;
+  const timestamps = (ipBuckets.get(ip) || []).filter((ts) => ts > windowStart);
+  if (timestamps.length >= RATE_MAX_REQUESTS) {
+    ipBuckets.set(ip, timestamps);
+    return false;
+  }
+  timestamps.push(now);
+  ipBuckets.set(ip, timestamps);
+  return true;
+}
 
 function isAllowedOrigin(origin) {
   if (!origin) return process.env.NODE_ENV !== 'production';
@@ -33,6 +51,13 @@ export default async function handler(req, res) {
   // Only allow POST requests
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method Not Allowed' });
+  }
+
+  if (!checkRateLimit(req)) {
+    res.setHeader('Retry-After', '600');
+    return res.status(429).json({
+      error: `Too many requests. Limit is ${RATE_MAX_REQUESTS} interview requests per 10 minutes. Please wait and try again.`,
+    });
   }
 
   const { model, messages, temperature, max_tokens } = req.body || {};

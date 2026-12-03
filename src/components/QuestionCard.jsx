@@ -1,17 +1,21 @@
 // src/components/QuestionCard.jsx
 
 import BookmarkButton from './BookmarkButton';
+import { resolveQuestionAnswer, isSelectedOptionCorrect } from '../utils/answerResolver';
 
 export default function QuestionCard({
   question, onSubmit, submitted, selectedOption, onOptionSelect
 }) {
   if (!question) return null;
-  const { options, correct_answer } = question;
+  const resolved = resolveQuestionAnswer(question);
+  const hasValidKey = resolved.status === 'valid';
+  const verdict = submitted ? isSelectedOptionCorrect(question, selectedOption) : null;
 
   const getOptionClass = (key) => {
     if (!submitted) return selectedOption === key ? 'option-btn selected' : 'option-btn';
-    if (key === correct_answer) return 'option-btn correct';
-    if (key === selectedOption && key !== correct_answer) return 'option-btn wrong';
+    if (!hasValidKey) return selectedOption === key ? 'option-btn selected' : 'option-btn';
+    if (key === resolved.correctLabel) return 'option-btn correct';
+    if (key === selectedOption && key !== resolved.correctLabel) return 'option-btn wrong';
     return 'option-btn';
   };
 
@@ -33,19 +37,19 @@ export default function QuestionCard({
 
       {/* Options */}
       <div className="options-grid">
-        {Object.entries(options).map(([key, val]) => (
+        {resolved.options.map((opt) => (
           <button
-            key={key}
-            className={getOptionClass(key)}
-            onClick={() => !submitted && onOptionSelect(key)}
+            key={opt.label}
+            className={getOptionClass(opt.label)}
+            onClick={() => !submitted && onOptionSelect(opt.label)}
             disabled={submitted}
           >
-            <span className="opt-letter">{key}</span>
-            <span>{val}</span>
-            {submitted && key === correct_answer && (
+            <span className="opt-letter">{opt.label}</span>
+            <span>{opt.text}</span>
+            {submitted && hasValidKey && opt.label === resolved.correctLabel && (
               <span style={{ marginLeft: 'auto', color: 'var(--teal)' }}>✓</span>
             )}
-            {submitted && key === selectedOption && key !== correct_answer && (
+            {submitted && hasValidKey && opt.label === selectedOption && opt.label !== resolved.correctLabel && (
               <span style={{ marginLeft: 'auto', color: 'var(--coral)' }}>✗</span>
             )}
           </button>
@@ -65,16 +69,20 @@ export default function QuestionCard({
         ) : (
           <div style={{
             padding: '10px 16px', borderRadius: 'var(--radius-sm)',
-            background: selectedOption === correct_answer
-              ? 'rgba(29,158,117,0.1)' : 'rgba(216,90,48,0.1)',
-            border: `1px solid ${selectedOption === correct_answer ? 'var(--teal)' : 'var(--coral)'}`,
+            background: verdict === null
+              ? 'rgba(245,158,11,0.1)'
+              : verdict
+                ? 'rgba(29,158,117,0.1)' : 'rgba(216,90,48,0.1)',
+            border: `1px solid ${verdict === null ? 'var(--amber)' : verdict ? 'var(--teal)' : 'var(--coral)'}`,
             fontSize: '0.875rem', fontWeight: 600,
-            color: selectedOption === correct_answer ? 'var(--teal)' : 'var(--coral)',
+            color: verdict === null ? 'var(--amber)' : verdict ? 'var(--teal)' : 'var(--coral)',
             animation: 'slideDown 0.3s ease'
           }}>
-            {selectedOption === correct_answer
-              ? '🎉 Correct! Watch the explanation below.'
-              : `❌ Not quite. Correct answer: ${correct_answer}. See explanation ↓`}
+            {verdict === null
+              ? '⚠️ Official answer unavailable. Watch the explanation below ↓'
+              : verdict
+                ? '🎉 Correct! Watch the explanation below.'
+                : `❌ Not quite. Correct answer: ${resolved.correctLabel}. See explanation ↓`}
           </div>
         )}
       </div>

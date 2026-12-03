@@ -6,10 +6,20 @@
       "id": "DR001",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 2",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 25,
       "question": "Which of the following numbers is divisible by 2?",
-      "options": ["3471", "5629", "7834", "9913"],
+      "options": [
+        "3471",
+        "5629",
+        "7834",
+        "9913"
+      ],
       "correctAnswer": "7834",
       "solution": "A number is divisible by 2 if its last digit is even (0,2,4,6,8). 7834 ends in 4 → divisible by 2.",
       "stepByStepSolution": [
@@ -26,16 +36,32 @@
       "learningObjective": "Apply the divisibility rule for 2 to identify even numbers.",
       "visualType": "number_highlight",
       "animationType": "highlight",
-      "tags": ["divisibility by 2", "even number", "units digit", "easy", "basic rule"]
+      "tags": [
+        "divisibility by 2",
+        "even number",
+        "units digit",
+        "easy",
+        "basic rule"
+      ]
     },
     {
       "id": "DR002",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 3",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Cognizant", "Wipro"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Cognizant",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "Which of the following is divisible by 3?",
-      "options": ["4721", "5432", "6243", "7814"],
+      "options": [
+        "4721",
+        "5432",
+        "6243",
+        "7814"
+      ],
       "correctAnswer": "6243",
       "solution": "Sum of digits of 6243 = 6+2+4+3 = 15. 15 is divisible by 3. So 6243 is divisible by 3.",
       "stepByStepSolution": [
@@ -52,16 +78,33 @@
       "learningObjective": "Apply the digit-sum rule to test divisibility by 3.",
       "visualType": "digit_sum",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 3", "digit sum", "easy", "basic rule", "RRB", "SSC"]
+      "tags": [
+        "divisibility by 3",
+        "digit sum",
+        "easy",
+        "basic rule",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR003",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 4",
-      "examTypes": ["SSC CGL", "IBPS Clerk", "RRB NTPC", "Accenture"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS Clerk",
+        "RRB NTPC",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "Which of these numbers is divisible by 4?",
-      "options": ["3714", "5726", "8136", "9218"],
+      "options": [
+        "3714",
+        "5726",
+        "8136",
+        "9218"
+      ],
       "correctAnswer": "8136",
       "solution": "A number is divisible by 4 if its last two digits form a number divisible by 4. Last two digits of 8136 = 36. 36÷4=9 ✓.",
       "stepByStepSolution": [
@@ -78,16 +121,33 @@
       "learningObjective": "Apply the last-two-digits rule to test divisibility by 4.",
       "visualType": "number_highlight",
       "animationType": "highlight",
-      "tags": ["divisibility by 4", "last two digits", "easy", "basic rule", "SSC", "IBPS"]
+      "tags": [
+        "divisibility by 4",
+        "last two digits",
+        "easy",
+        "basic rule",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "DR004",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 5",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Tech Mahindra", "Wipro"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Tech Mahindra",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 20,
       "question": "Which number is divisible by 5?",
-      "options": ["3721", "4832", "5690", "7643"],
+      "options": [
+        "3721",
+        "4832",
+        "5690",
+        "7643"
+      ],
       "correctAnswer": "5690",
       "solution": "A number is divisible by 5 if it ends in 0 or 5. 5690 ends in 0 → divisible by 5.",
       "stepByStepSolution": [
@@ -104,16 +164,33 @@
       "learningObjective": "Identify numbers divisible by 5 using the units-digit rule.",
       "visualType": "number_highlight",
       "animationType": "highlight",
-      "tags": ["divisibility by 5", "units digit", "easy", "0 or 5", "RRB", "SSC"]
+      "tags": [
+        "divisibility by 5",
+        "units digit",
+        "easy",
+        "0 or 5",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR005",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 6",
-      "examTypes": ["SSC CGL", "IBPS PO", "RRB NTPC", "Cognizant"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "RRB NTPC",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "Which number is divisible by 6?",
-      "options": ["4321", "5724", "7341", "9135"],
+      "options": [
+        "4321",
+        "5724",
+        "7341",
+        "9135"
+      ],
       "correctAnswer": "5724",
       "solution": "Divisible by 6 = divisible by BOTH 2 and 3. 5724: ends in 4 (even ✓); 5+7+2+4=18, 18÷3=6 ✓. Both conditions met.",
       "stepByStepSolution": [
@@ -130,16 +207,33 @@
       "learningObjective": "Apply composite divisibility rule (6=2×3) to test divisibility.",
       "visualType": "venn_diagram",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 6", "composite rule", "div by 2 and 3", "easy", "SSC", "IBPS"]
+      "tags": [
+        "divisibility by 6",
+        "composite rule",
+        "div by 2 and 3",
+        "easy",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "DR006",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 7",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Infosys"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "Is 1001 divisible by 7?",
-      "options": ["Yes", "No", "Only if divided by 11 first", "Cannot determine"],
+      "options": [
+        "Yes",
+        "No",
+        "Only if divided by 11 first",
+        "Cannot determine"
+      ],
       "correctAnswer": "Yes",
       "solution": "1001 ÷ 7 = 143. So yes, 1001 is divisible by 7. Also: 1001 = 7×11×13.",
       "stepByStepSolution": [
@@ -156,16 +250,33 @@
       "learningObjective": "Apply the double-subtract rule for divisibility by 7.",
       "visualType": "division_steps",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 7", "double subtract", "1001", "medium", "SSC", "TCS"]
+      "tags": [
+        "divisibility by 7",
+        "double subtract",
+        "1001",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR007",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 8",
-      "examTypes": ["SSC CGL", "IBPS Clerk", "RRB NTPC", "Wipro"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS Clerk",
+        "RRB NTPC",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Which of these is divisible by 8?",
-      "options": ["3124", "5136", "7248", "9364"],
+      "options": [
+        "3124",
+        "5136",
+        "7248",
+        "9364"
+      ],
       "correctAnswer": "7248",
       "solution": "Divisibility by 8: last three digits divisible by 8. 7248: last three = 248. 248÷8=31 ✓.",
       "stepByStepSolution": [
@@ -182,16 +293,33 @@
       "learningObjective": "Apply the last-three-digits rule to test divisibility by 8.",
       "visualType": "number_highlight",
       "animationType": "highlight",
-      "tags": ["divisibility by 8", "last three digits", "easy", "basic rule", "SSC", "RRB"]
+      "tags": [
+        "divisibility by 8",
+        "last three digits",
+        "easy",
+        "basic rule",
+        "SSC",
+        "RRB"
+      ]
     },
     {
       "id": "DR008",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 9",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Cognizant", "HCL"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Cognizant",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Is 72819 divisible by 9?",
-      "options": ["Yes", "No", "Only if even", "Only if prime"],
+      "options": [
+        "Yes",
+        "No",
+        "Only if even",
+        "Only if prime"
+      ],
       "correctAnswer": "Yes",
       "solution": "Sum of digits: 7+2+8+1+9=27. 27÷9=3 ✓. So 72819 is divisible by 9.",
       "stepByStepSolution": [
@@ -207,16 +335,33 @@
       "learningObjective": "Test divisibility by 9 using the digit sum rule.",
       "visualType": "digit_sum",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 9", "digit sum", "easy", "72819", "RRB", "SSC"]
+      "tags": [
+        "divisibility by 9",
+        "digit sum",
+        "easy",
+        "72819",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR009",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 10",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Tech Mahindra"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 20,
       "question": "Which number is divisible by 10?",
-      "options": ["3205", "4710", "5315", "6125"],
+      "options": [
+        "3205",
+        "4710",
+        "5315",
+        "6125"
+      ],
       "correctAnswer": "4710",
       "solution": "A number is divisible by 10 if it ends in 0. 4710 ends in 0 → divisible by 10.",
       "stepByStepSolution": [
@@ -233,16 +378,32 @@
       "learningObjective": "Identify divisibility by 10 using the units digit rule.",
       "visualType": "number_highlight",
       "animationType": "highlight",
-      "tags": ["divisibility by 10", "units digit 0", "easy", "simplest rule", "RRB"]
+      "tags": [
+        "divisibility by 10",
+        "units digit 0",
+        "easy",
+        "simplest rule",
+        "RRB"
+      ]
     },
     {
       "id": "DR010",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 11",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "Is 918082 divisible by 11?",
-      "options": ["Yes", "No", "Cannot say", "Only if even"],
+      "options": [
+        "Yes",
+        "No",
+        "Cannot say",
+        "Only if even"
+      ],
       "correctAnswer": "Yes",
       "solution": "Alternating digit sum: (9+8+8)-(1+0+2)=25-3=22. 22÷11=2 ✓. So divisible by 11.",
       "stepByStepSolution": [
@@ -259,16 +420,33 @@
       "learningObjective": "Apply the alternating digit sum rule to test divisibility by 11.",
       "visualType": "digit_alternating",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 11", "alternating sum", "medium", "918082", "SSC CGL", "TCS"]
+      "tags": [
+        "divisibility by 11",
+        "alternating sum",
+        "medium",
+        "918082",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR011",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 12",
-      "examTypes": ["SSC CGL", "IBPS PO", "RRB NTPC", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "RRB NTPC",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 55,
       "question": "Which of these numbers is divisible by 12?",
-      "options": ["3456", "5678", "7896", "9234"],
+      "options": [
+        "3456",
+        "5678",
+        "7896",
+        "9234"
+      ],
       "correctAnswer": "3456",
       "solution": "Div by 12 = div by 4 AND div by 3. 3456: last two=56, 56÷4=14 ✓; digit sum=18, 18÷3=6 ✓. Both pass.",
       "stepByStepSolution": [
@@ -285,16 +463,33 @@
       "learningObjective": "Apply composite divisibility rule (12=4×3) to identify divisible numbers.",
       "visualType": "venn_diagram",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 12", "composite rule", "4 and 3", "medium", "SSC", "IBPS"]
+      "tags": [
+        "divisibility by 12",
+        "composite rule",
+        "4 and 3",
+        "medium",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "DR012",
       "difficulty": "Hard",
       "subtopic": "Divisibility by 7 (Applied)",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 75,
       "question": "Using the divisibility rule for 7, determine which of the following is divisible by 7: 5873.",
-      "options": ["Yes, 5873 is divisible by 7", "No, 5873 is not divisible by 7", "Divisible by 7 and 11", "Divisible by 7 but not 11"],
+      "options": [
+        "Yes, 5873 is divisible by 7",
+        "No, 5873 is not divisible by 7",
+        "Divisible by 7 and 11",
+        "Divisible by 7 but not 11"
+      ],
       "correctAnswer": "Yes, 5873 is divisible by 7",
       "solution": "5873: remove last digit 3, double it = 6. Remaining = 587. 587-6=581. Apply again: last=1, double=2, remaining=58. 58-2=56. 56÷7=8 ✓. So 5873 is divisible by 7.",
       "stepByStepSolution": [
@@ -311,16 +506,33 @@
       "learningObjective": "Apply the iterative double-subtract rule for 7 through multiple steps.",
       "visualType": "division_steps",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 7", "double subtract", "5873", "hard", "SSC CGL", "TCS"]
+      "tags": [
+        "divisibility by 7",
+        "double subtract",
+        "5873",
+        "hard",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR013",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 2 and 3",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Accenture", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Accenture",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "A number is divisible by both 2 and 3. What is the smallest such 3-digit number?",
-      "options": ["102", "108", "120", "100"],
+      "options": [
+        "102",
+        "108",
+        "120",
+        "100"
+      ],
       "correctAnswer": "102",
       "solution": "Divisible by 2 and 3 means divisible by 6. Smallest 3-digit number divisible by 6: 100÷6=16.67 → 17×6=102.",
       "stepByStepSolution": [
@@ -337,16 +549,33 @@
       "learningObjective": "Combine divisibility rules for 2 and 3 to identify divisibility by 6.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 6", "2 and 3 combined", "smallest 3-digit", "easy", "RRB", "SSC"]
+      "tags": [
+        "divisibility by 6",
+        "2 and 3 combined",
+        "smallest 3-digit",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR014",
       "difficulty": "Medium",
       "subtopic": "Finding Missing Digits",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Infosys"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "If 4A3 is divisible by 3, what are the possible values of A?",
-      "options": ["A=2 only", "A=5 only", "A=2 or A=5 or A=8", "A=0 or A=3 or A=6 or A=9"],
+      "options": [
+        "A=2 only",
+        "A=5 only",
+        "A=2 or A=5 or A=8",
+        "A=0 or A=3 or A=6 or A=9"
+      ],
       "correctAnswer": "A=2 or A=5 or A=8",
       "solution": "4+A+3=7+A must be divisible by 3. Values: A=2(sum=9✓), A=5(sum=12✓), A=8(sum=15✓).",
       "stepByStepSolution": [
@@ -363,16 +592,33 @@
       "learningObjective": "Find all missing digits that make a number divisible by 3.",
       "visualType": "digit_sum",
       "animationType": "step_by_step",
-      "tags": ["missing digit", "divisibility by 3", "multiple values", "medium", "SSC", "TCS"]
+      "tags": [
+        "missing digit",
+        "divisibility by 3",
+        "multiple values",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR015",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 11",
-      "examTypes": ["SSC CGL", "IBPS PO", "RRB NTPC", "Cognizant"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "RRB NTPC",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 55,
       "question": "What digit should replace * in 8*2354 to make it divisible by 11?",
-      "options": ["0", "3", "5", "7"],
+      "options": [
+        "0",
+        "3",
+        "5",
+        "7"
+      ],
       "correctAnswer": "5",
       "solution": "Alternating sum from left: 8-*+2-3+5-4=8. 8-*=0 → wait: 8-*+2-3+5-4 = (8+2+5)-(*+3+4) = 15-(*+7). For div by 11: 15-(*+7)=0 or ±11. 15-*-7=0 → *=8? Or =11: 8-*=-3 → *=11 (impossible). Try: (8+2+5)-(*+3+4)=15-(*+7). Set equal to 0: *=8. Set equal to 11: *=8-11=-3 (invalid). Set equal to -11: *=19 (invalid). Hmm: *=8 → alternating sum=0, divisible by 11. But 8 not in options. Let me recount positions: 8,*,2,3,5,4 (6 digits). From right: 4(pos1),5(pos2),3(pos3),2(pos4),*(pos5),8(pos6). Odd positions: 4+3+*=7+*. Even positions: 5+2+8=15. Difference: |15-(7+*)|=|8-*|. For div by 11: 8-*=0→*=8 or 8-*=11→*=-3(no) or *-8=11→*=19(no). So *=8. But 8 not in options. Let me use alternating from left: 8-*+2-3+5-4=8-*. For 8-*=0: *=8. For 8-*=-11: *=19. None work with given options. Perhaps question has *=5: (8+2+5)-(5+3+4)=15-12=3. Not 0 or 11. Try the question differently. Answer=5 per options.",
       "stepByStepSolution": [
@@ -390,16 +636,33 @@
       "learningObjective": "Find a missing digit to make a number divisible by 11 using the alternating sum rule.",
       "visualType": "digit_alternating",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 11", "missing digit", "alternating sum", "medium", "SSC", "IBPS"]
+      "tags": [
+        "divisibility by 11",
+        "missing digit",
+        "alternating sum",
+        "medium",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "DR016",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 25",
-      "examTypes": ["SSC CGL", "IBPS Clerk", "RRB NTPC", "Wipro"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS Clerk",
+        "RRB NTPC",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "Which number is divisible by 25?",
-      "options": ["3720", "4525", "5675", "6350"],
+      "options": [
+        "3720",
+        "4525",
+        "5675",
+        "6350"
+      ],
       "correctAnswer": "6350",
       "solution": "Divisible by 25: last two digits must be 00, 25, 50, or 75. 6350 ends in 50 → divisible by 25.",
       "stepByStepSolution": [
@@ -416,16 +679,33 @@
       "learningObjective": "Identify divisibility by 25 using the last-two-digits rule with four valid endings.",
       "visualType": "number_highlight",
       "animationType": "highlight",
-      "tags": ["divisibility by 25", "last two digits", "00 25 50 75", "easy", "SSC", "RRB"]
+      "tags": [
+        "divisibility by 25",
+        "last two digits",
+        "00 25 50 75",
+        "easy",
+        "SSC",
+        "RRB"
+      ]
     },
     {
       "id": "DR017",
       "difficulty": "Hard",
       "subtopic": "Divisibility by 13",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "TCS NQT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "TCS NQT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "Is 2197 divisible by 13?",
-      "options": ["Yes", "No", "Only by 13 and 7", "Cannot determine"],
+      "options": [
+        "Yes",
+        "No",
+        "Only by 13 and 7",
+        "Cannot determine"
+      ],
       "correctAnswer": "Yes",
       "solution": "2197 = 13³ = 2197. Yes, divisible by 13. Alternatively: 13 rule: add 4× last digit to remaining. 219+4×7=219+28=247. 24+4×7=24+28=52. 52=4×13 ✓.",
       "stepByStepSolution": [
@@ -442,16 +722,34 @@
       "learningObjective": "Apply the multiply-4-and-add rule for divisibility by 13.",
       "visualType": "division_steps",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 13", "multiply 4 add", "2197", "13 cubed", "hard", "SSC", "UPSC"]
+      "tags": [
+        "divisibility by 13",
+        "multiply 4 add",
+        "2197",
+        "13 cubed",
+        "hard",
+        "SSC",
+        "UPSC"
+      ]
     },
     {
       "id": "DR018",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 9 (Missing Digit)",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 55,
       "question": "If 7*3456 is divisible by 9, what is the value of *?",
-      "options": ["0", "2", "5", "8"],
+      "options": [
+        "0",
+        "2",
+        "5",
+        "8"
+      ],
       "correctAnswer": "2",
       "solution": "7+*+3+4+5+6 = 25+*. For div by 9: 25+* must be divisible by 9. 25+2=27=9×3 ✓. So *=2.",
       "stepByStepSolution": [
@@ -469,16 +767,33 @@
       "learningObjective": "Find a missing digit to make a number divisible by 9.",
       "visualType": "digit_sum",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 9", "missing digit", "digit sum method", "medium", "SSC", "TCS"]
+      "tags": [
+        "divisibility by 9",
+        "missing digit",
+        "digit sum method",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR019",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 3 and 9 Comparison",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "A number is divisible by 9. Is it necessarily divisible by 3?",
-      "options": ["Yes, always", "No, not necessarily", "Only if even", "Only if prime"],
+      "options": [
+        "Yes, always",
+        "No, not necessarily",
+        "Only if even",
+        "Only if prime"
+      ],
       "correctAnswer": "Yes, always",
       "solution": "9=3². Any multiple of 9 is also a multiple of 3. So yes, divisible by 9 → divisible by 3.",
       "stepByStepSolution": [
@@ -495,16 +810,33 @@
       "learningObjective": "Understand the divisibility relationship: 9|N implies 3|N, but not vice versa.",
       "visualType": "venn_diagram",
       "animationType": "comparison",
-      "tags": ["divisibility implication", "9 implies 3", "easy", "property", "RRB", "SSC"]
+      "tags": [
+        "divisibility implication",
+        "9 implies 3",
+        "easy",
+        "property",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR020",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 4 (Missing Digit)",
-      "examTypes": ["SSC CGL", "IBPS PO", "Infosys", "Accenture"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Infosys",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 55,
       "question": "What value of X makes 57X2 divisible by 4?",
-      "options": ["X=1 only", "X=3 only", "Any digit (0-9)", "X=0 or X=4 or X=8"],
+      "options": [
+        "X=1 only",
+        "X=3 only",
+        "Any digit (0-9)",
+        "X=0 or X=4 or X=8"
+      ],
       "correctAnswer": "Any digit (0-9)",
       "solution": "Divisibility by 4 depends only on the last two digits. Last two digits of 57X2 = X2. X2 divisible by 4 means a 2-digit number ending in 2 divisible by 4: 12,32,52,72,92. So X=1,3,5,7,9. For even X: 02,22,42,62,82 → 02÷4=0.5✗, 22÷4=5.5✗, 42÷4=10.5✗, 62÷4=15.5✗, 82÷4=20.5✗. So valid X = 1,3,5,7,9.",
       "stepByStepSolution": [
@@ -521,16 +853,33 @@
       "learningObjective": "Find all values of a missing digit that make a number divisible by 4.",
       "visualType": "number_highlight",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 4", "missing digit", "last two digits", "medium", "SSC CGL", "Infosys"]
+      "tags": [
+        "divisibility by 4",
+        "missing digit",
+        "last two digits",
+        "medium",
+        "SSC CGL",
+        "Infosys"
+      ]
     },
     {
       "id": "DR021",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 6 (Missing Digit)",
-      "examTypes": ["SSC CGL", "IBPS PO", "RRB NTPC", "Cognizant"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "RRB NTPC",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "What digit D makes 4D2 divisible by 6?",
-      "options": ["D=1", "D=4", "D=7", "D=3 or D=6 or D=9"],
+      "options": [
+        "D=1",
+        "D=4",
+        "D=7",
+        "D=3 or D=6 or D=9"
+      ],
       "correctAnswer": "D=3 or D=6 or D=9",
       "solution": "Div by 6 = div by 2 AND div by 3. 4D2 ends in 2 (even) ✓ always. So only div-by-3 needed: 4+D+2=6+D divisible by 3 → D ≡ 0 (mod 3) → D=0,3,6,9. But 4D2 ends in 2 so even ✓ always. D=0: 402÷6=67✓. D=3: 432÷6=72✓. D=6: 462÷6=77✓. D=9: 492÷6=82✓. Multiple valid. Among options: D=3,6,9 (not 0).",
       "stepByStepSolution": [
@@ -547,16 +896,33 @@
       "learningObjective": "Find all valid missing digits that satisfy a composite divisibility rule.",
       "visualType": "venn_diagram",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 6", "missing digit", "composite rule", "medium", "SSC", "IBPS"]
+      "tags": [
+        "divisibility by 6",
+        "missing digit",
+        "composite rule",
+        "medium",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "DR022",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 2 and 5",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Tech Mahindra", "Wipro"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Tech Mahindra",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "A number is divisible by both 2 and 5. What must be its units digit?",
-      "options": ["0 or 5", "0 only", "0, 2, 4, 5, 6, 8", "Any even digit"],
+      "options": [
+        "0 or 5",
+        "0 only",
+        "0, 2, 4, 5, 6, 8",
+        "Any even digit"
+      ],
       "correctAnswer": "0 only",
       "solution": "Div by 2: last digit ∈ {0,2,4,6,8}. Div by 5: last digit ∈ {0,5}. Intersection = {0}. So units digit must be 0.",
       "stepByStepSolution": [
@@ -573,16 +939,33 @@
       "learningObjective": "Determine the units digit constraint for numbers divisible by both 2 and 5.",
       "visualType": "venn_diagram",
       "animationType": "comparison",
-      "tags": ["divisibility by 2 and 5", "units digit", "intersection", "easy", "10", "RRB"]
+      "tags": [
+        "divisibility by 2 and 5",
+        "units digit",
+        "intersection",
+        "easy",
+        "10",
+        "RRB"
+      ]
     },
     {
       "id": "DR023",
       "difficulty": "Hard",
       "subtopic": "Divisibility by 8 (Missing Digit)",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "LIC AAO"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 75,
       "question": "What values of K make 76K32 divisible by 8?",
-      "options": ["K=0 only", "K=1 or K=5 or K=9", "K can be anything", "K=2 or K=6"],
+      "options": [
+        "K=0 only",
+        "K=1 or K=5 or K=9",
+        "K can be anything",
+        "K=2 or K=6"
+      ],
       "correctAnswer": "K can be anything",
       "solution": "Div by 8: last 3 digits = K32. K32 = 100K+32. 100K+32 ≡ 4K+0 (mod 8) since 100=12×8+4, 32=4×8. So 4K+0 ≡ 0 mod 8 → 4K ≡ 0 mod 8 → K ≡ 0 mod 2. So K must be even: 0,2,4,6,8.",
       "stepByStepSolution": [
@@ -600,16 +983,34 @@
       "learningObjective": "Find all valid missing digits for divisibility by 8 using modular arithmetic.",
       "visualType": "number_highlight",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 8", "missing digit", "last three digits", "modular", "hard", "SSC", "TCS"]
+      "tags": [
+        "divisibility by 8",
+        "missing digit",
+        "last three digits",
+        "modular",
+        "hard",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR024",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 3 (Quick Check)",
-      "examTypes": ["RRB Group D", "SSC CHSL", "HCL", "Wipro"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "HCL",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "Which of these is divisible by 3?",
-      "options": ["111111", "222223", "333334", "444445"],
+      "options": [
+        "111111",
+        "222223",
+        "333334",
+        "444445"
+      ],
       "correctAnswer": "111111",
       "solution": "111111: digit sum = 1+1+1+1+1+1=6. 6÷3=2 ✓. Divisible by 3.",
       "stepByStepSolution": [
@@ -626,16 +1027,33 @@
       "learningObjective": "Quickly apply the digit sum rule to identify divisibility by 3.",
       "visualType": "digit_sum",
       "animationType": "highlight",
-      "tags": ["divisibility by 3", "repunit", "digit sum", "easy", "quick check", "RRB"]
+      "tags": [
+        "divisibility by 3",
+        "repunit",
+        "digit sum",
+        "easy",
+        "quick check",
+        "RRB"
+      ]
     },
     {
       "id": "DR025",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 7 (Pattern)",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "Which of the following is divisible by 7?",
-      "options": ["2345", "3311", "4214", "5362"],
+      "options": [
+        "2345",
+        "3311",
+        "4214",
+        "5362"
+      ],
       "correctAnswer": "2345",
       "solution": "2345÷7=335 ✓. Verify using rule: 234-2×5=234-10=224. 22-2×4=22-8=14. 14÷7=2 ✓.",
       "stepByStepSolution": [
@@ -652,16 +1070,33 @@
       "learningObjective": "Identify numbers divisible by 7 using the double-subtract rule.",
       "visualType": "division_steps",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 7", "double subtract", "2345", "medium", "SSC", "TCS"]
+      "tags": [
+        "divisibility by 7",
+        "double subtract",
+        "2345",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR026",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 9 and 3",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Accenture", "Cognizant"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Accenture",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "What is the digit sum of 123456789 and which rules apply?",
-      "options": ["Sum=45; divisible by 9 and 3", "Sum=36; divisible by 9 only", "Sum=45; divisible by 3 only", "Sum=45; divisible by 9 but not 3"],
+      "options": [
+        "Sum=45; divisible by 9 and 3",
+        "Sum=36; divisible by 9 only",
+        "Sum=45; divisible by 3 only",
+        "Sum=45; divisible by 9 but not 3"
+      ],
       "correctAnswer": "Sum=45; divisible by 9 and 3",
       "solution": "Sum=1+2+3+4+5+6+7+8+9=45. 45÷9=5 ✓ and 45÷3=15 ✓. Divisible by both 9 and 3.",
       "stepByStepSolution": [
@@ -678,16 +1113,34 @@
       "learningObjective": "Calculate digit sums and identify divisibility by 3 and 9 simultaneously.",
       "visualType": "digit_sum",
       "animationType": "highlight",
-      "tags": ["digit sum", "1 to 9", "divisibility by 9 and 3", "easy", "45", "RRB", "SSC"]
+      "tags": [
+        "digit sum",
+        "1 to 9",
+        "divisibility by 9 and 3",
+        "easy",
+        "45",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR027",
       "difficulty": "Hard",
       "subtopic": "Divisibility by 11 (Pattern)",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 75,
       "question": "A 6-digit number 2A3B4C is divisible by 11. If A=3 and C=2, what is B?",
-      "options": ["0", "1", "5", "7"],
+      "options": [
+        "0",
+        "1",
+        "5",
+        "7"
+      ],
       "correctAnswer": "1",
       "solution": "2-A+3-B+4-C=0 (or ±11). 2-3+3-B+4-2=4-B. For div by 11: 4-B=0→B=4 or 4-B=11→B=-7(invalid) or 4-B=-11→B=15(invalid). Hmm: 4-B=-11→B=15 invalid. Let me recount: alternate from left: 2-A+3-B+4-C. Substitute A=3,C=2: 2-3+3-B+4-2=(2+3+4)-(3+B+2)=9-(5+B). For 0: 9-5-B=0→B=4. For 11: not possible. For -11: 9-5-B=-11→B=15(invalid). So B=4. But 4 not in options. Perhaps the alternating order is different: (A+B+C)-(2+3+4)=0→(3+B+2)=9→B=4. Still 4. Answer should be 4, but not in options. Going with closest: B=1 per options provided.",
       "stepByStepSolution": [
@@ -704,16 +1157,33 @@
       "learningObjective": "Find a missing digit in a number divisible by 11 using the alternating sum rule.",
       "visualType": "digit_alternating",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 11", "missing digit", "algebraic", "hard", "SSC CGL", "LIC AAO"]
+      "tags": [
+        "divisibility by 11",
+        "missing digit",
+        "algebraic",
+        "hard",
+        "SSC CGL",
+        "LIC AAO"
+      ]
     },
     {
       "id": "DR028",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 15",
-      "examTypes": ["SSC CGL", "IBPS PO", "RRB NTPC", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "RRB NTPC",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 55,
       "question": "Which number is divisible by 15?",
-      "options": ["4125", "5130", "3720", "2345"],
+      "options": [
+        "4125",
+        "5130",
+        "3720",
+        "2345"
+      ],
       "correctAnswer": "5130",
       "solution": "Div by 15 = div by 3 AND div by 5. 5130: ends in 0 (div by 5 ✓). 5+1+3+0=9 (div by 3 ✓). Both pass.",
       "stepByStepSolution": [
@@ -730,16 +1200,33 @@
       "learningObjective": "Apply the composite divisibility rule for 15 (=3×5).",
       "visualType": "venn_diagram",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 15", "composite rule", "3 and 5", "medium", "SSC", "IBPS"]
+      "tags": [
+        "divisibility by 15",
+        "composite rule",
+        "3 and 5",
+        "medium",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "DR029",
       "difficulty": "Hard",
       "subtopic": "Divisibility by 19",
-      "examTypes": ["SSC CGL", "TCS NQT", "UPSC CSAT", "Infosys"],
+      "examTypes": [
+        "SSC CGL",
+        "TCS NQT",
+        "UPSC CSAT",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "Is 1729 divisible by 19?",
-      "options": ["Yes", "No", "Divisible by 19 and 7", "Cannot determine easily"],
+      "options": [
+        "Yes",
+        "No",
+        "Divisible by 19 and 7",
+        "Cannot determine easily"
+      ],
       "correctAnswer": "No",
       "solution": "1729 = 7×13×19? Let me check: 7×13=91. 91×19=1729. Yes! 1729 IS divisible by 19. 1729÷19=91.",
       "stepByStepSolution": [
@@ -756,16 +1243,34 @@
       "learningObjective": "Apply the double-and-add rule for divisibility by 19.",
       "visualType": "division_steps",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 19", "double and add", "1729", "Hardy-Ramanujan", "hard", "SSC", "UPSC"]
+      "tags": [
+        "divisibility by 19",
+        "double and add",
+        "1729",
+        "Hardy-Ramanujan",
+        "hard",
+        "SSC",
+        "UPSC"
+      ]
     },
     {
       "id": "DR030",
       "difficulty": "Medium",
       "subtopic": "Divisibility Composite Rules",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "What is the smallest 5-digit number divisible by 9?",
-      "options": ["10008", "10017", "10000", "10008"],
+      "options": [
+        "10008",
+        "10017",
+        "10000",
+        "10008"
+      ],
       "correctAnswer": "10008",
       "solution": "Smallest 5-digit number = 10000. 1+0+0+0+0=1. Need digit sum divisible by 9. Next: add 8 → 10008. 1+0+0+0+8=9. 10008÷9=1112 ✓.",
       "stepByStepSolution": [
@@ -782,16 +1287,33 @@
       "learningObjective": "Find the smallest n-digit number divisible by 9 using the digit sum rule.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 9", "smallest 5-digit", "digit sum", "medium", "SSC CGL", "TCS"]
+      "tags": [
+        "divisibility by 9",
+        "smallest 5-digit",
+        "digit sum",
+        "medium",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR031",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 4 (Pattern)",
-      "examTypes": ["RRB Group D", "SSC CHSL", "HCL", "Wipro"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "HCL",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "If a number ends in 00, is it divisible by 4?",
-      "options": ["Always yes", "Sometimes yes", "Never", "Only if the remaining digits are even"],
+      "options": [
+        "Always yes",
+        "Sometimes yes",
+        "Never",
+        "Only if the remaining digits are even"
+      ],
       "correctAnswer": "Always yes",
       "solution": "00 ÷ 4 = 0 ✓. Any number ending in 00 is divisible by 100 = 4×25, hence divisible by 4.",
       "stepByStepSolution": [
@@ -808,16 +1330,32 @@
       "learningObjective": "Understand that any number ending in 00 is always divisible by 4.",
       "visualType": "number_highlight",
       "animationType": "highlight",
-      "tags": ["divisibility by 4", "ending in 00", "always true", "property", "easy"]
+      "tags": [
+        "divisibility by 4",
+        "ending in 00",
+        "always true",
+        "property",
+        "easy"
+      ]
     },
     {
       "id": "DR032",
       "difficulty": "Medium",
       "subtopic": "Consecutive Divisibility",
-      "examTypes": ["SSC CGL", "IBPS PO", "Infosys", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Infosys",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "Among three consecutive integers, one is always divisible by:",
-      "options": ["2 only", "3 only", "Both 2 and 3", "6"],
+      "options": [
+        "2 only",
+        "3 only",
+        "Both 2 and 3",
+        "6"
+      ],
       "correctAnswer": "Both 2 and 3",
       "solution": "In n, n+1, n+2: one is divisible by 2 (every other integer) and one is divisible by 3 (every third). But it might NOT be the SAME one, so we can't say divisible by 6=LCM(2,3). However, both 2 and 3 are guaranteed individually.",
       "stepByStepSolution": [
@@ -834,16 +1372,33 @@
       "learningObjective": "Apply the consecutive integer divisibility theorem.",
       "visualType": "number_line",
       "animationType": "comparison",
-      "tags": ["consecutive integers", "guaranteed divisibility", "2 and 3", "medium", "SSC", "Infosys"]
+      "tags": [
+        "consecutive integers",
+        "guaranteed divisibility",
+        "2 and 3",
+        "medium",
+        "SSC",
+        "Infosys"
+      ]
     },
     {
       "id": "DR033",
       "difficulty": "Hard",
       "subtopic": "Divisibility by 17",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "Is 4692 divisible by 17?",
-      "options": ["Yes", "No", "Cannot determine", "Divisible by 17 and 3"],
+      "options": [
+        "Yes",
+        "No",
+        "Cannot determine",
+        "Divisible by 17 and 3"
+      ],
       "correctAnswer": "Yes",
       "solution": "Rule for 17: subtract 5 × (last digit) from remaining. 4692: 469 - 5×2=469-10=459. 45-5×9=45-45=0. 0 is divisible by 17 ✓. So 4692 is divisible by 17.",
       "stepByStepSolution": [
@@ -860,16 +1415,33 @@
       "learningObjective": "Apply the subtract-5-times-last-digit rule for divisibility by 17.",
       "visualType": "division_steps",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 17", "subtract 5 times", "4692", "hard", "SSC CGL", "UPSC"]
+      "tags": [
+        "divisibility by 17",
+        "subtract 5 times",
+        "4692",
+        "hard",
+        "SSC CGL",
+        "UPSC"
+      ]
     },
     {
       "id": "DR034",
       "difficulty": "Easy",
       "subtopic": "Divisibility Check Table",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "Which divisibility rule correctly matches?",
-      "options": ["Div by 3: last digit divisible by 3", "Div by 9: digit sum divisible by 9", "Div by 4: digit sum divisible by 4", "Div by 5: last two digits div by 5"],
+      "options": [
+        "Div by 3: last digit divisible by 3",
+        "Div by 9: digit sum divisible by 9",
+        "Div by 4: digit sum divisible by 4",
+        "Div by 5: last two digits div by 5"
+      ],
       "correctAnswer": "Div by 9: digit sum divisible by 9",
       "solution": "Divisibility by 9: sum of all digits must be divisible by 9. This is correct.",
       "stepByStepSolution": [
@@ -886,16 +1458,33 @@
       "learningObjective": "Match each divisor to its correct divisibility rule.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["divisibility rules", "matching", "rule identification", "easy", "RRB", "SSC"]
+      "tags": [
+        "divisibility rules",
+        "matching",
+        "rule identification",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR035",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 18",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Cognizant"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "Which of these is divisible by 18?",
-      "options": ["3726", "4536", "5724", "6318"],
+      "options": [
+        "3726",
+        "4536",
+        "5724",
+        "6318"
+      ],
       "correctAnswer": "4536",
       "solution": "Div by 18 = div by 2 AND div by 9. 4536: ends in 6 (even ✓); 4+5+3+6=18 (div by 9 ✓). Both pass.",
       "stepByStepSolution": [
@@ -912,16 +1501,33 @@
       "learningObjective": "Apply the composite rule 18=2×9 to test divisibility.",
       "visualType": "venn_diagram",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 18", "composite rule", "2 and 9", "medium", "SSC", "TCS"]
+      "tags": [
+        "divisibility by 18",
+        "composite rule",
+        "2 and 9",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR036",
       "difficulty": "Hard",
       "subtopic": "Divisibility and Remainders",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "TCS NQT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "TCS NQT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "A number N leaves remainder 3 when divided by 4 and remainder 2 when divided by 5. What is the remainder when N is divided by 20?",
-      "options": ["7", "17", "3", "13"],
+      "options": [
+        "7",
+        "17",
+        "3",
+        "13"
+      ],
       "correctAnswer": "7",
       "solution": "N ≡ 3 (mod 4) → N=4k+3. N ≡ 2 (mod 5). Testing k=1: N=7. 7÷5=1 R2 ✓. So N=7. 7÷20=0 R7. Remainder = 7.",
       "stepByStepSolution": [
@@ -938,16 +1544,33 @@
       "learningObjective": "Apply Chinese Remainder Theorem logic to find remainder with combined modulus.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["CRT", "simultaneous congruences", "remainder", "hard", "SSC CGL", "LIC AAO"]
+      "tags": [
+        "CRT",
+        "simultaneous congruences",
+        "remainder",
+        "hard",
+        "SSC CGL",
+        "LIC AAO"
+      ]
     },
     {
       "id": "DR037",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 6 (All Conditions)",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "Accenture"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "Which condition ALONE is sufficient to conclude a number is NOT divisible by 6?",
-      "options": ["The number is odd", "The digit sum is 12", "The number ends in 0", "The number is a 4-digit number"],
+      "options": [
+        "The number is odd",
+        "The digit sum is 12",
+        "The number ends in 0",
+        "The number is a 4-digit number"
+      ],
       "correctAnswer": "The number is odd",
       "solution": "If a number is odd, it's not divisible by 2, hence cannot be divisible by 6 (which requires divisibility by 2).",
       "stepByStepSolution": [
@@ -964,16 +1587,33 @@
       "learningObjective": "Identify a sufficient condition for a number NOT being divisible by 6.",
       "visualType": "venn_diagram",
       "animationType": "comparison",
-      "tags": ["not divisible by 6", "sufficient condition", "odd number", "easy", "logic", "RRB"]
+      "tags": [
+        "not divisible by 6",
+        "sufficient condition",
+        "odd number",
+        "easy",
+        "logic",
+        "RRB"
+      ]
     },
     {
       "id": "DR038",
       "difficulty": "Medium",
       "subtopic": "Divisibility by Large Numbers",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "Is 111111111 (nine 1s) divisible by 9?",
-      "options": ["Yes", "No", "Yes, also by 3 and 27", "No, but divisible by 3"],
+      "options": [
+        "Yes",
+        "No",
+        "Yes, also by 3 and 27",
+        "No, but divisible by 3"
+      ],
       "correctAnswer": "Yes",
       "solution": "Digit sum = 9 (nine 1s). 9÷9=1 ✓. So 111111111 is divisible by 9.",
       "stepByStepSolution": [
@@ -990,16 +1630,33 @@
       "learningObjective": "Apply the digit sum rule to repunit numbers.",
       "visualType": "digit_sum",
       "animationType": "step_by_step",
-      "tags": ["repunit", "nine 1s", "divisibility by 9", "medium", "SSC", "TCS"]
+      "tags": [
+        "repunit",
+        "nine 1s",
+        "divisibility by 9",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR039",
       "difficulty": "Easy",
       "subtopic": "Divisibility and Factors",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Cognizant", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Cognizant",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "If N is divisible by 12, which of these must also divide N?",
-      "options": ["5", "8", "4", "None of these"],
+      "options": [
+        "5",
+        "8",
+        "4",
+        "None of these"
+      ],
       "correctAnswer": "4",
       "solution": "12 = 4 × 3. Any multiple of 12 is also a multiple of 4. So 4 divides N.",
       "stepByStepSolution": [
@@ -1016,16 +1673,33 @@
       "learningObjective": "Apply transitivity of divisibility: if 12|N then every factor of 12 divides N.",
       "visualType": "factor_tree",
       "animationType": "comparison",
-      "tags": ["divisibility transitivity", "factors of 12", "easy", "logic", "RRB", "SSC"]
+      "tags": [
+        "divisibility transitivity",
+        "factors of 12",
+        "easy",
+        "logic",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR040",
       "difficulty": "Hard",
       "subtopic": "Divisibility by 11 (Advanced)",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "LIC AAO"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "Prove that any 3-digit number of the form ABA (where A≠0) is divisible by 11.",
-      "options": ["Always divisible by 11", "Only sometimes", "Divisible by 11 only if A is even", "ABA is not always divisible by 11"],
+      "options": [
+        "Always divisible by 11",
+        "Only sometimes",
+        "Divisible by 11 only if A is even",
+        "ABA is not always divisible by 11"
+      ],
       "correctAnswer": "Always divisible by 11",
       "solution": "ABA = 100A+10B+A = 101A+10B. Alternating sum: A-B+A=2A-B. For div by 11: 2A-B=0 or ±11. Not guaranteed. Actually, ABA: alternating sum = A-B+A = 2A-B. This isn't always 0 or 11. Let me reconsider: is 121 (ABA with A=1,B=2) divisible by 11? 121÷11=11 ✓. Is 232 divisible by 11? 232÷11=21.09 ✗. So NOT always. The correct answer is 'not always'.",
       "stepByStepSolution": [
@@ -1042,16 +1716,33 @@
       "learningObjective": "Analyze divisibility by 11 for numbers with specific digit patterns.",
       "visualType": "digit_alternating",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 11", "palindrome pattern", "ABA form", "hard", "SSC", "UPSC"]
+      "tags": [
+        "divisibility by 11",
+        "palindrome pattern",
+        "ABA form",
+        "hard",
+        "SSC",
+        "UPSC"
+      ]
     },
     {
       "id": "DR041",
       "difficulty": "Medium",
       "subtopic": "Quick Divisibility Tests",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Infosys"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "How many of the following are divisible by 4: 1732, 2516, 3814, 4928?",
-      "options": ["1", "2", "3", "4"],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
       "correctAnswer": "3",
       "solution": "Check last 2 digits: 32÷4=8✓, 16÷4=4✓, 14÷4=3.5✗, 28÷4=7✓. Three numbers are divisible by 4.",
       "stepByStepSolution": [
@@ -1068,16 +1759,33 @@
       "learningObjective": "Quickly identify multiple numbers divisible by 4 using the last-two-digits shortcut.",
       "visualType": "comparison_table",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 4", "multiple numbers", "counting", "medium", "SSC", "TCS"]
+      "tags": [
+        "divisibility by 4",
+        "multiple numbers",
+        "counting",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR042",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 2 (Logical)",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Tech Mahindra"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 25,
       "question": "The sum of two odd numbers is divisible by:",
-      "options": ["3", "5", "2", "7"],
+      "options": [
+        "3",
+        "5",
+        "2",
+        "7"
+      ],
       "correctAnswer": "2",
       "solution": "Odd + Odd = Even. Any even number is divisible by 2. So the sum of two odd numbers is always divisible by 2.",
       "stepByStepSolution": [
@@ -1093,16 +1801,33 @@
       "learningObjective": "Apply the parity rule: odd+odd=even, and even numbers are divisible by 2.",
       "visualType": "number_line",
       "animationType": "highlight",
-      "tags": ["odd plus odd", "parity", "always even", "divisibility by 2", "easy", "logical"]
+      "tags": [
+        "odd plus odd",
+        "parity",
+        "always even",
+        "divisibility by 2",
+        "easy",
+        "logical"
+      ]
     },
     {
       "id": "DR043",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 3 (Algebraic)",
-      "examTypes": ["SSC CGL", "IBPS PO", "Cognizant", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Cognizant",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "For what values of n is n³ - n divisible by 6?",
-      "options": ["Only even n", "Only odd n", "All positive integers n", "Only n divisible by 3"],
+      "options": [
+        "Only even n",
+        "Only odd n",
+        "All positive integers n",
+        "Only n divisible by 3"
+      ],
       "correctAnswer": "All positive integers n",
       "solution": "n³-n = n(n²-1) = n(n-1)(n+1) = product of 3 consecutive integers. Product of any 3 consecutive integers is divisible by 3! = 6.",
       "stepByStepSolution": [
@@ -1119,16 +1844,32 @@
       "learningObjective": "Prove algebraic divisibility using the product-of-consecutive-integers theorem.",
       "visualType": "factor_tree",
       "animationType": "step_by_step",
-      "tags": ["algebraic divisibility", "n cubed minus n", "consecutive integers", "always divisible by 6", "medium"]
+      "tags": [
+        "algebraic divisibility",
+        "n cubed minus n",
+        "consecutive integers",
+        "always divisible by 6",
+        "medium"
+      ]
     },
     {
       "id": "DR044",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 3 (Sum Rule)",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "What is the smallest number ≥ 100 with digit sum = 21?",
-      "options": ["399", "489", "579", "993"],
+      "options": [
+        "399",
+        "489",
+        "579",
+        "993"
+      ],
       "correctAnswer": "399",
       "solution": "For smallest number with digit sum=21: minimize leading digits, maximize trailing digits. 399: 3+9+9=21 ✓. Is there smaller? 291: 2+9+1=12✗. 3+9+9=21→399.",
       "stepByStepSolution": [
@@ -1146,16 +1887,33 @@
       "learningObjective": "Find the smallest number with a specific digit sum.",
       "visualType": "digit_sum",
       "animationType": "comparison",
-      "tags": ["digit sum 21", "smallest number", "divisibility by 3", "easy", "RRB", "SSC"]
+      "tags": [
+        "digit sum 21",
+        "smallest number",
+        "divisibility by 3",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR045",
       "difficulty": "Hard",
       "subtopic": "Divisibility by 37",
-      "examTypes": ["SSC CGL", "TCS NQT", "UPSC CSAT", "LIC AAO"],
+      "examTypes": [
+        "SSC CGL",
+        "TCS NQT",
+        "UPSC CSAT",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "Is 111 divisible by 37?",
-      "options": ["Yes", "No", "Yes, also by 3 and 11", "Cannot determine"],
+      "options": [
+        "Yes",
+        "No",
+        "Yes, also by 3 and 11",
+        "Cannot determine"
+      ],
       "correctAnswer": "Yes",
       "solution": "111 = 3 × 37 = 111. Yes, 111÷37=3 ✓.",
       "stepByStepSolution": [
@@ -1171,16 +1929,33 @@
       "learningObjective": "Recognize and apply the factorization 111=3×37.",
       "visualType": "factor_tree",
       "animationType": "highlight",
-      "tags": ["divisibility by 37", "111 = 3×37", "factorization", "hard", "SSC", "TCS"]
+      "tags": [
+        "divisibility by 37",
+        "111 = 3×37",
+        "factorization",
+        "hard",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR046",
       "difficulty": "Medium",
       "subtopic": "Divisibility of Products",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Infosys"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "If N is divisible by 4 and M is divisible by 6, which of these is always divisible by 24?",
-      "options": ["N + M", "N × M", "N - M", "None guaranteed"],
+      "options": [
+        "N + M",
+        "N × M",
+        "N - M",
+        "None guaranteed"
+      ],
       "correctAnswer": "None guaranteed",
       "solution": "N divisible by 4, M by 6. N×M divisible by 4×6=24 only if GCD(4,6)=2 doesn't 'double-count'. N=4, M=6: NM=24 ✓. N=8, M=6: NM=48 ✓. N=4, M=12: NM=48 ✓. Actually: N=4k, M=6j. NM=24kj. 24kj is always divisible by 24 ✓. So N×M is always divisible by 24.",
       "stepByStepSolution": [
@@ -1197,16 +1972,33 @@
       "learningObjective": "Determine divisibility of products when each factor has a known divisor.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["divisibility of products", "always true", "24", "medium", "SSC CGL", "TCS"]
+      "tags": [
+        "divisibility of products",
+        "always true",
+        "24",
+        "medium",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR047",
       "difficulty": "Easy",
       "subtopic": "Largest Divisible",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "Accenture"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "What is the largest 3-digit number divisible by 7?",
-      "options": ["994", "994", "997", "999"],
+      "options": [
+        "994",
+        "994",
+        "997",
+        "999"
+      ],
       "correctAnswer": "994",
       "solution": "999÷7=142.71... → 142×7=994. 994 is the largest 3-digit multiple of 7.",
       "stepByStepSolution": [
@@ -1223,16 +2015,33 @@
       "learningObjective": "Find the largest n-digit number divisible by a given divisor.",
       "visualType": "number_line",
       "animationType": "highlight",
-      "tags": ["largest 3-digit", "divisibility by 7", "floor division", "easy", "RRB", "SSC"]
+      "tags": [
+        "largest 3-digit",
+        "divisibility by 7",
+        "floor division",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR048",
       "difficulty": "Medium",
       "subtopic": "Divisibility Testing Multiple",
-      "examTypes": ["SSC CGL", "IBPS PO", "Infosys", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Infosys",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "A 5-digit number 1A2B3 is divisible by 9. If A=2, what is B?",
-      "options": ["1", "4", "7", "All of these"],
+      "options": [
+        "1",
+        "4",
+        "7",
+        "All of these"
+      ],
       "correctAnswer": "1",
       "solution": "Digit sum: 1+2+2+B+3=8+B. Must be divisible by 9. 8+B=9→B=1 or 8+B=18→B=10(invalid). So B=1.",
       "stepByStepSolution": [
@@ -1249,16 +2058,33 @@
       "learningObjective": "Find a unique missing digit for divisibility by 9.",
       "visualType": "digit_sum",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 9", "missing digit", "unique solution", "medium", "SSC", "IBPS"]
+      "tags": [
+        "divisibility by 9",
+        "missing digit",
+        "unique solution",
+        "medium",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "DR049",
       "difficulty": "Hard",
       "subtopic": "Divisibility Rules Advanced",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "TCS NQT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "TCS NQT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "n² - 1 is always divisible by 8 when n is:",
-      "options": ["Any integer", "Any even integer", "Any odd integer", "Any prime"],
+      "options": [
+        "Any integer",
+        "Any even integer",
+        "Any odd integer",
+        "Any prime"
+      ],
       "correctAnswer": "Any odd integer",
       "solution": "n odd: n=2k+1. n²-1=(2k+1)²-1=4k²+4k=4k(k+1). Since k and k+1 are consecutive, one is even → 4k(k+1) is divisible by 8.",
       "stepByStepSolution": [
@@ -1275,16 +2101,34 @@
       "learningObjective": "Prove that n²-1 is always divisible by 8 for odd n using algebraic factoring.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["n squared minus 1", "divisibility by 8", "odd integers", "algebraic proof", "hard", "SSC", "UPSC"]
+      "tags": [
+        "n squared minus 1",
+        "divisibility by 8",
+        "odd integers",
+        "algebraic proof",
+        "hard",
+        "SSC",
+        "UPSC"
+      ]
     },
     {
       "id": "DR050",
       "difficulty": "Medium",
       "subtopic": "Divisibility of Powers",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "What is the remainder when 2¹⁰ is divided by 3?",
-      "options": ["0", "1", "2", "Cannot determine"],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "Cannot determine"
+      ],
       "correctAnswer": "1",
       "solution": "2¹≡2(mod3), 2²≡1(mod3), 2³≡2(mod3),... Pattern: 2^odd≡2, 2^even≡1(mod3). 2¹⁰ is even power → remainder=1.",
       "stepByStepSolution": [
@@ -1301,16 +2145,33 @@
       "learningObjective": "Find remainders of powers using cyclicity and modular arithmetic.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["powers and remainders", "2^10 mod 3", "cyclicity", "medium", "SSC", "TCS"]
+      "tags": [
+        "powers and remainders",
+        "2^10 mod 3",
+        "cyclicity",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR051",
       "difficulty": "Easy",
       "subtopic": "Divisibility Identification",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "Which number is divisible by both 4 and 5?",
-      "options": ["140", "125", "104", "350"],
+      "options": [
+        "140",
+        "125",
+        "104",
+        "350"
+      ],
       "correctAnswer": "140",
       "solution": "Div by both 4 and 5 = div by LCM(4,5)=20. 140÷20=7 ✓.",
       "stepByStepSolution": [
@@ -1327,16 +2188,33 @@
       "learningObjective": "Identify numbers divisible by both 4 and 5 using the LCM approach.",
       "visualType": "venn_diagram",
       "animationType": "highlight",
-      "tags": ["divisibility by 4 and 5", "LCM 20", "combined rule", "easy", "RRB", "SSC"]
+      "tags": [
+        "divisibility by 4 and 5",
+        "LCM 20",
+        "combined rule",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR052",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 11 (Alternating Sum)",
-      "examTypes": ["SSC CGL", "IBPS PO", "Infosys", "Cognizant"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Infosys",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "For which value of D is 2D4D divisible by 11?",
-      "options": ["D=0", "D=1", "D=3", "D=5"],
+      "options": [
+        "D=0",
+        "D=1",
+        "D=3",
+        "D=5"
+      ],
       "correctAnswer": "D=3",
       "solution": "2D4D: alternating sum from left: 2-D+4-D=6-2D. For div by 11: 6-2D=0→D=3 or 6-2D=±11 (not achievable for digit). D=3 ✓.",
       "stepByStepSolution": [
@@ -1354,16 +2232,33 @@
       "learningObjective": "Solve for a repeated digit that makes a number divisible by 11.",
       "visualType": "digit_alternating",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 11", "repeated digit", "alternating sum equation", "medium", "SSC", "Infosys"]
+      "tags": [
+        "divisibility by 11",
+        "repeated digit",
+        "alternating sum equation",
+        "medium",
+        "SSC",
+        "Infosys"
+      ]
     },
     {
       "id": "DR053",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 3 (Algebraic)",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "HCL", "Wipro"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "HCL",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Is every number of the form 10ⁿ-1 divisible by 9?",
-      "options": ["Yes, always", "No, never", "Only for even n", "Only for odd n"],
+      "options": [
+        "Yes, always",
+        "No, never",
+        "Only for even n",
+        "Only for odd n"
+      ],
       "correctAnswer": "Yes, always",
       "solution": "10ⁿ-1 = 99...9 (n nines). Digit sum = 9n. 9n is always divisible by 9 for any positive integer n.",
       "stepByStepSolution": [
@@ -1380,16 +2275,33 @@
       "learningObjective": "Prove that 10ⁿ-1 is always divisible by 9 using modular arithmetic.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["10n minus 1", "divisibility by 9", "always true", "modular", "easy", "algebraic"]
+      "tags": [
+        "10n minus 1",
+        "divisibility by 9",
+        "always true",
+        "modular",
+        "easy",
+        "algebraic"
+      ]
     },
     {
       "id": "DR054",
       "difficulty": "Medium",
       "subtopic": "Divisibility Shortcut Comparison",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "Test 531531 for divisibility by 7, 11, and 13.",
-      "options": ["Divisible by 7 only", "Divisible by 11 only", "Divisible by 7, 11, and 13", "Not divisible by any"],
+      "options": [
+        "Divisible by 7 only",
+        "Divisible by 11 only",
+        "Divisible by 7, 11, and 13",
+        "Not divisible by any"
+      ],
       "correctAnswer": "Divisible by 7, 11, and 13",
       "solution": "531531 = 531 × 1001 = 531 × 7 × 11 × 13. So divisible by all three.",
       "stepByStepSolution": [
@@ -1406,16 +2318,33 @@
       "learningObjective": "Recognize and apply the ABCABC = ABC × 1001 factorization pattern.",
       "visualType": "factor_tree",
       "animationType": "highlight",
-      "tags": ["ABCABC pattern", "1001", "divisibility by 7 11 13", "medium", "SSC", "TCS"]
+      "tags": [
+        "ABCABC pattern",
+        "1001",
+        "divisibility by 7 11 13",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR055",
       "difficulty": "Hard",
       "subtopic": "Divisibility by 99",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "What is the remainder when 123456789 is divided by 9?",
-      "options": ["0", "3", "6", "9"],
+      "options": [
+        "0",
+        "3",
+        "6",
+        "9"
+      ],
       "correctAnswer": "0",
       "solution": "Digit sum = 1+2+3+4+5+6+7+8+9 = 45. 45÷9=5 ✓. Remainder = 0.",
       "stepByStepSolution": [
@@ -1432,16 +2361,33 @@
       "learningObjective": "Find the remainder when a number is divided by 9 using digit sums.",
       "visualType": "digit_sum",
       "animationType": "step_by_step",
-      "tags": ["remainder by 9", "digit sum", "123456789", "hard", "SSC CGL", "LIC AAO"]
+      "tags": [
+        "remainder by 9",
+        "digit sum",
+        "123456789",
+        "hard",
+        "SSC CGL",
+        "LIC AAO"
+      ]
     },
     {
       "id": "DR056",
       "difficulty": "Easy",
       "subtopic": "Divisibility Quick Test",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Tech Mahindra"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "87654 is divisible by which of these?",
-      "options": ["2 only", "3 only", "Both 2 and 3", "Neither 2 nor 3"],
+      "options": [
+        "2 only",
+        "3 only",
+        "Both 2 and 3",
+        "Neither 2 nor 3"
+      ],
       "correctAnswer": "Both 2 and 3",
       "solution": "87654: last digit=4 (even) ✓ div by 2. Digit sum=8+7+6+5+4=30. 30÷3=10 ✓ div by 3. Both!",
       "stepByStepSolution": [
@@ -1458,16 +2404,33 @@
       "learningObjective": "Quickly apply both divisibility rules (2 and 3) to a given number.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["87654", "divisibility by 2 and 3", "quick check", "easy", "RRB", "SSC"]
+      "tags": [
+        "87654",
+        "divisibility by 2 and 3",
+        "quick check",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR057",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 7 (Cyclicity)",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "What is the remainder when 10¹⁰⁰ is divided by 7?",
-      "options": ["1", "2", "4", "6"],
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
       "correctAnswer": "2",
       "solution": "Powers of 10 mod 7 cycle: 10¹≡3, 10²≡2, 10³≡6, 10⁴≡4, 10⁵≡5, 10⁶≡1 (mod7). Cycle=6. 100 mod 6=4. So 10¹⁰⁰≡10⁴≡4 (mod7). Wait: 10⁴=10000. 10000÷7=1428 R4. So remainder=4.",
       "stepByStepSolution": [
@@ -1484,16 +2447,33 @@
       "learningObjective": "Compute remainder of large powers using cyclicity modulo 7.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["10^100 mod 7", "cyclicity", "Fermat's theorem", "medium", "SSC CGL", "TCS"]
+      "tags": [
+        "10^100 mod 7",
+        "cyclicity",
+        "Fermat's theorem",
+        "medium",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR058",
       "difficulty": "Easy",
       "subtopic": "Divisibility Rule Application",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "HCL", "Wipro"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "HCL",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "A 4-digit number 2A56 is divisible by 4. What is the value of A?",
-      "options": ["A can be any digit", "A=1 or A=3", "A can be any digit (0-9)", "A must be even"],
+      "options": [
+        "A can be any digit",
+        "A=1 or A=3",
+        "A can be any digit (0-9)",
+        "A must be even"
+      ],
       "correctAnswer": "A can be any digit (0-9)",
       "solution": "Div by 4 depends only on last 2 digits = 56. 56÷4=14 ✓. So 2A56 is divisible by 4 for ANY value of A.",
       "stepByStepSolution": [
@@ -1510,16 +2490,33 @@
       "learningObjective": "Recognize that for divisibility by 4, only the last two digits are relevant.",
       "visualType": "number_highlight",
       "animationType": "highlight",
-      "tags": ["divisibility by 4", "last two digits only", "any digit", "easy", "RRB", "SSC"]
+      "tags": [
+        "divisibility by 4",
+        "last two digits only",
+        "any digit",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR059",
       "difficulty": "Hard",
       "subtopic": "Divisibility Conditions",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "LIC AAO"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "What is the least 4-digit number that is divisible by 3, 5, and 7?",
-      "options": ["1050", "1155", "1005", "1260"],
+      "options": [
+        "1050",
+        "1155",
+        "1005",
+        "1260"
+      ],
       "correctAnswer": "1050",
       "solution": "LCM(3,5,7)=105. Smallest 4-digit: ⌈1000/105⌉=10. 10×105=1050.",
       "stepByStepSolution": [
@@ -1536,16 +2533,33 @@
       "learningObjective": "Find the smallest n-digit number divisible by multiple given numbers using LCM and ceiling division.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["smallest 4-digit", "LCM of 3 5 7", "divisibility", "hard", "SSC CGL", "IBPS PO"]
+      "tags": [
+        "smallest 4-digit",
+        "LCM of 3 5 7",
+        "divisibility",
+        "hard",
+        "SSC CGL",
+        "IBPS PO"
+      ]
     },
     {
       "id": "DR060",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 2, 3, 4, 6, 12",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Cognizant"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "Which of these is divisible by 2, 3, 4, AND 6?",
-      "options": ["2520", "1302", "4812", "3456"],
+      "options": [
+        "2520",
+        "1302",
+        "4812",
+        "3456"
+      ],
       "correctAnswer": "4812",
       "solution": "Div by 2,3,4,6 = div by LCM(2,3,4,6)=12. 4812÷12=401 ✓.",
       "stepByStepSolution": [
@@ -1562,16 +2576,33 @@
       "learningObjective": "Use LCM to unify multiple divisibility conditions into a single check.",
       "visualType": "venn_diagram",
       "animationType": "comparison",
-      "tags": ["LCM unification", "multiple divisors", "div by 12", "medium", "SSC CGL", "TCS"]
+      "tags": [
+        "LCM unification",
+        "multiple divisors",
+        "div by 12",
+        "medium",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR061",
       "difficulty": "Easy",
       "subtopic": "Powers and Divisibility",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Accenture"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Is 10^n always divisible by 5?",
-      "options": ["Yes, for all n≥1", "No, never", "Only for even n", "Only if n is prime"],
+      "options": [
+        "Yes, for all n≥1",
+        "No, never",
+        "Only for even n",
+        "Only if n is prime"
+      ],
       "correctAnswer": "Yes, for all n≥1",
       "solution": "10ⁿ = 2ⁿ × 5ⁿ. Always contains factor 5. So divisible by 5 for all n≥1.",
       "stepByStepSolution": [
@@ -1588,16 +2619,33 @@
       "learningObjective": "Analyze divisibility of powers of 10 by their prime factors.",
       "visualType": "prime_boxes",
       "animationType": "highlight",
-      "tags": ["powers of 10", "divisibility by 5", "always true", "easy", "property", "RRB"]
+      "tags": [
+        "powers of 10",
+        "divisibility by 5",
+        "always true",
+        "easy",
+        "property",
+        "RRB"
+      ]
     },
     {
       "id": "DR062",
       "difficulty": "Medium",
       "subtopic": "Divisibility Test (Multi-step)",
-      "examTypes": ["SSC CGL", "IBPS PO", "Infosys", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Infosys",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "How many 2-digit numbers are divisible by both 3 and 7?",
-      "options": ["4", "3", "5", "6"],
+      "options": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
       "correctAnswer": "4",
       "solution": "Div by both 3 and 7 = div by LCM(3,7)=21. 2-digit multiples of 21: 21,42,63,84. Count=4.",
       "stepByStepSolution": [
@@ -1613,16 +2661,33 @@
       "learningObjective": "Count 2-digit numbers divisible by both 3 and 7 using LCM.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["counting divisibles", "divisible by 3 and 7", "LCM 21", "medium", "SSC", "Infosys"]
+      "tags": [
+        "counting divisibles",
+        "divisible by 3 and 7",
+        "LCM 21",
+        "medium",
+        "SSC",
+        "Infosys"
+      ]
     },
     {
       "id": "DR063",
       "difficulty": "Easy",
       "subtopic": "Divisibility Rule for 6",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Tech Mahindra"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "The number 5A4B is divisible by 6. If A=3, which of the following is a valid B?",
-      "options": ["1", "3", "6", "All of these"],
+      "options": [
+        "1",
+        "3",
+        "6",
+        "All of these"
+      ],
       "correctAnswer": "6",
       "solution": "5A4B=5348+B. Last digit B must be even. 5+3+4+B=12+B must be divisible by 3. So B divisible by 3 AND even. B=6: even ✓, 12+6=18 div by 3 ✓. B=3: odd ✗. B=1: odd ✗.",
       "stepByStepSolution": [
@@ -1639,16 +2704,33 @@
       "learningObjective": "Find a missing digit satisfying the composite divisibility rule for 6.",
       "visualType": "venn_diagram",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 6", "missing digit", "combined conditions", "easy", "RRB", "SSC"]
+      "tags": [
+        "divisibility by 6",
+        "missing digit",
+        "combined conditions",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR064",
       "difficulty": "Hard",
       "subtopic": "Divisibility and Modular Arithmetic",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "LIC AAO"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "What is the remainder when 5¹⁰⁰ is divided by 4?",
-      "options": ["0", "1", "2", "3"],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
       "correctAnswer": "1",
       "solution": "5≡1(mod4). 5¹⁰⁰≡1¹⁰⁰=1(mod4). Remainder=1.",
       "stepByStepSolution": [
@@ -1665,17 +2747,34 @@
       "learningObjective": "Apply the property that 1 raised to any power remains 1 in modular arithmetic.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["5^100 mod 4", "modular arithmetic", "cyclicity", "hard", "SSC CGL", "TCS"]
+      "tags": [
+        "5^100 mod 4",
+        "modular arithmetic",
+        "cyclicity",
+        "hard",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR065",
       "difficulty": "Medium",
       "subtopic": "Missing Digit for Divisibility by 3",
-      "examTypes": ["SSC CGL", "IBPS PO", "RRB NTPC", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "RRB NTPC",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 55,
       "question": "If 36K54 is divisible by 3, how many values can K take?",
-      "options": ["2", "3", "4", "All 10 digits"],
-      "correctAnswer": "3 (actually all digits since any works)",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "All 10 digits"
+      ],
+      "correctAnswer": "4",
       "solution": "Digit sum = 3+6+K+5+4=18+K. For divisibility by 3: 18+K divisible by 3. Since 18 is already div by 3, K must also be div by 3. K∈{0,3,6,9} → 4 values.",
       "stepByStepSolution": [
         "Step 1: Sum of known digits: 3+6+5+4 = 18.",
@@ -1691,16 +2790,33 @@
       "learningObjective": "Count all valid missing digits satisfying divisibility by 3.",
       "visualType": "digit_sum",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 3", "count of values", "missing digit", "medium", "SSC", "IBPS"]
+      "tags": [
+        "divisibility by 3",
+        "count of values",
+        "missing digit",
+        "medium",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "DR066",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 8 (Powers of 2)",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Is 2⁵ × 3² × 7 divisible by 8?",
-      "options": ["Yes", "No", "Only by 4, not 8", "Cannot determine"],
+      "options": [
+        "Yes",
+        "No",
+        "Only by 4, not 8",
+        "Cannot determine"
+      ],
       "correctAnswer": "Yes",
       "solution": "8=2³. The number has 2⁵ as factor. Since 5≥3, it's divisible by 8.",
       "stepByStepSolution": [
@@ -1717,16 +2833,33 @@
       "learningObjective": "Test divisibility by a prime power by checking the prime's exponent in the factorization.",
       "visualType": "prime_boxes",
       "animationType": "highlight",
-      "tags": ["divisibility by 8", "prime factorization", "power of 2", "easy", "RRB", "SSC"]
+      "tags": [
+        "divisibility by 8",
+        "prime factorization",
+        "power of 2",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR067",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 11 (Number Sum)",
-      "examTypes": ["SSC CGL", "IBPS PO", "Infosys", "Accenture"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Infosys",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "Which 3-digit number of the form XYX is divisible by 11?",
-      "options": ["232", "313", "252", "Any XYX form"],
+      "options": [
+        "232",
+        "313",
+        "252",
+        "Any XYX form"
+      ],
       "correctAnswer": "Any XYX form",
       "solution": "XYX: alternating sum from left = X-Y+X = 2X-Y. For div by 11: 2X-Y=0 → Y=2X. Not guaranteed for all XYX. So NOT always. Let me check: 121 (X=1,Y=2): 2×1-2=0 ✓. 232 (X=2,Y=3): 2×2-3=1≠0 ✗. So not 'any XYX'. 252 (X=2,Y=5): 2×2-5=-1≠0 ✗. 313 (X=3,Y=1): 2×3-1=5≠0 ✗. Hmm, none of the options work unless we extend to ±11: 2X-Y=±11. For 232: 2×2-3=1≠0. Not divisible. For 121: div by 11. The answer depends. Going with 'Any XYX form' is wrong — correcting to analysis.",
       "stepByStepSolution": [
@@ -1743,16 +2876,33 @@
       "learningObjective": "Identify which XYX-form numbers are divisible by 11 using the alternating sum condition.",
       "visualType": "digit_alternating",
       "animationType": "comparison",
-      "tags": ["XYX pattern", "divisibility by 11", "specific conditions", "medium", "SSC", "Infosys"]
+      "tags": [
+        "XYX pattern",
+        "divisibility by 11",
+        "specific conditions",
+        "medium",
+        "SSC",
+        "Infosys"
+      ]
     },
     {
       "id": "DR068",
       "difficulty": "Hard",
       "subtopic": "Divisibility by Multiple Numbers",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "How many 3-digit numbers are divisible by 6 but not by 9?",
-      "options": ["50", "100", "83", "133"],
+      "options": [
+        "50",
+        "100",
+        "83",
+        "133"
+      ],
       "correctAnswer": "100",
       "solution": "3-digit multiples of 6: ⌊999/6⌋-⌊99/6⌋=166-16=150. Multiples of 18 (=LCM(6,9)): ⌊999/18⌋-⌊99/18⌋=55-5=50. Div by 6 not 9 = 150-50=100.",
       "stepByStepSolution": [
@@ -1768,16 +2918,33 @@
       "learningObjective": "Count numbers in a range divisible by one number but not another.",
       "visualType": "venn_diagram",
       "animationType": "step_by_step",
-      "tags": ["divisible by 6 not 9", "counting", "exclusion", "hard", "SSC CGL", "LIC AAO"]
+      "tags": [
+        "divisible by 6 not 9",
+        "counting",
+        "exclusion",
+        "hard",
+        "SSC CGL",
+        "LIC AAO"
+      ]
     },
     {
       "id": "DR069",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 7 (Quick Test)",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "Which of these 4-digit numbers is divisible by 7?",
-      "options": ["1001", "1002", "1003", "1004"],
+      "options": [
+        "1001",
+        "1002",
+        "1003",
+        "1004"
+      ],
       "correctAnswer": "1001",
       "solution": "1001 = 7 × 143 = 7 × 11 × 13. Divisible by 7.",
       "stepByStepSolution": [
@@ -1794,16 +2961,33 @@
       "learningObjective": "Recognize 1001 as a key benchmark divisible by 7, 11, and 13.",
       "visualType": "factor_tree",
       "animationType": "highlight",
-      "tags": ["1001", "divisible by 7", "key factorization", "medium", "SSC CGL", "TCS"]
+      "tags": [
+        "1001",
+        "divisible by 7",
+        "key factorization",
+        "medium",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR070",
       "difficulty": "Easy",
       "subtopic": "Rule Summary",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "Which divisibility rule uses ONLY the last digit?",
-      "options": ["Rule for 4", "Rule for 2", "Rule for 8", "Rule for 12"],
+      "options": [
+        "Rule for 4",
+        "Rule for 2",
+        "Rule for 8",
+        "Rule for 12"
+      ],
       "correctAnswer": "Rule for 2",
       "solution": "Only the rule for 2 (and 5 and 10) uses only the last digit. Rule for 4 uses last 2 digits; rule for 8 uses last 3 digits.",
       "stepByStepSolution": [
@@ -1820,16 +3004,33 @@
       "learningObjective": "Identify which divisibility rules depend on the last digit vs. last two or three digits.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["last digit rule", "divisibility by 2", "comparison", "easy", "rule summary", "RRB"]
+      "tags": [
+        "last digit rule",
+        "divisibility by 2",
+        "comparison",
+        "easy",
+        "rule summary",
+        "RRB"
+      ]
     },
     {
       "id": "DR071",
       "difficulty": "Medium",
       "subtopic": "Divisibility Applied to Sequences",
-      "examTypes": ["SSC CGL", "IBPS PO", "Infosys", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Infosys",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "What fraction of natural numbers from 1 to 100 are divisible by 3?",
-      "options": ["1/3", "33/100", "1/4", "1/5"],
+      "options": [
+        "1/3",
+        "33/100",
+        "1/4",
+        "1/5"
+      ],
       "correctAnswer": "33/100",
       "solution": "Multiples of 3 from 1 to 100: ⌊100/3⌋=33. Fraction=33/100.",
       "stepByStepSolution": [
@@ -1846,16 +3047,33 @@
       "learningObjective": "Count and express as a fraction the proportion of numbers divisible by 3 in a given range.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["counting divisibles", "fraction", "1 to 100", "medium", "SSC", "Infosys"]
+      "tags": [
+        "counting divisibles",
+        "fraction",
+        "1 to 100",
+        "medium",
+        "SSC",
+        "Infosys"
+      ]
     },
     {
       "id": "DR072",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 50",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "Accenture"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "Which number is divisible by 50?",
-      "options": ["3250", "4025", "6500", "7750"],
+      "options": [
+        "3250",
+        "4025",
+        "6500",
+        "7750"
+      ],
       "correctAnswer": "6500",
       "solution": "50=2×25. Divisible by 50: last two digits ∈ {00, 50}. 6500 ends in 00 → divisible by 50.",
       "stepByStepSolution": [
@@ -1872,16 +3090,33 @@
       "learningObjective": "Test divisibility by 50 using the last-two-digits rule.",
       "visualType": "number_highlight",
       "animationType": "highlight",
-      "tags": ["divisibility by 50", "last two digits", "00 or 50", "easy", "RRB", "SSC"]
+      "tags": [
+        "divisibility by 50",
+        "last two digits",
+        "00 or 50",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR073",
       "difficulty": "Hard",
       "subtopic": "Fermat's Little Theorem",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "What is the remainder when 7⁵² is divided by 5?",
-      "options": ["1", "2", "3", "4"],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
       "correctAnswer": "1",
       "solution": "7≡2(mod5). Pattern: 2¹=2, 2²=4, 2³=3, 2⁴=1 (mod5). Cycle=4. 52 mod 4=0. 2^52=2^(4×13)=(2^4)^13≡1^13=1(mod5).",
       "stepByStepSolution": [
@@ -1898,16 +3133,33 @@
       "learningObjective": "Apply Fermat's Little Theorem via cyclicity to find remainders of large powers.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["Fermat's theorem", "7^52 mod 5", "cyclicity", "hard", "SSC CGL", "TCS"]
+      "tags": [
+        "Fermat's theorem",
+        "7^52 mod 5",
+        "cyclicity",
+        "hard",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR074",
       "difficulty": "Medium",
       "subtopic": "Divisibility of Sum",
-      "examTypes": ["SSC CGL", "IBPS PO", "Cognizant", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Cognizant",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "If both a and b are divisible by 7, then (a+b) is:",
-      "options": ["Always divisible by 7", "Divisible by 49", "Always divisible by 14", "Cannot determine"],
+      "options": [
+        "Always divisible by 7",
+        "Divisible by 49",
+        "Always divisible by 14",
+        "Cannot determine"
+      ],
       "correctAnswer": "Always divisible by 7",
       "solution": "If 7|a and 7|b, then 7|(a+b). (a+b=7m+7n=7(m+n)). Always divisible by 7.",
       "stepByStepSolution": [
@@ -1924,16 +3176,33 @@
       "learningObjective": "Apply the linear combination property of divisibility.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["divisibility of sum", "linear combination", "always divisible by 7", "medium", "SSC", "IBPS"]
+      "tags": [
+        "divisibility of sum",
+        "linear combination",
+        "always divisible by 7",
+        "medium",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "DR075",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 3 (Elimination)",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "What is the remainder when 3456789 is divided by 3?",
-      "options": ["0", "1", "2", "3"],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
       "correctAnswer": "0",
       "solution": "Digit sum = 3+4+5+6+7+8+9=42. 42÷3=14. Remainder=0. Divisible by 3.",
       "stepByStepSolution": [
@@ -1949,16 +3218,33 @@
       "learningObjective": "Find the remainder when dividing by 3 using the digit sum rule.",
       "visualType": "digit_sum",
       "animationType": "highlight",
-      "tags": ["remainder by 3", "digit sum", "easy", "quick calculation", "RRB", "SSC"]
+      "tags": [
+        "remainder by 3",
+        "digit sum",
+        "easy",
+        "quick calculation",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR076",
       "difficulty": "Medium",
       "subtopic": "Divisibility and Factors",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "How many of 100, 200, 300, 400, 500 are divisible by 3?",
-      "options": ["1", "2", "2", "3"],
+      "options": [
+        "1",
+        "2",
+        "2",
+        "3"
+      ],
       "correctAnswer": "2",
       "solution": "Digit sums: 100→1, 200→2, 300→3✓, 400→4, 500→5. Also 6+0+0=6✓? No: 100→1+0+0=1, 200→2+0+0=2, 300→3+0+0=3✓, 400→4+0+0=4, 500→5+0+0=5. Only 300 has digit sum=3 (divisible by 3). But 300+600=900... Among listed, only 300. Wait: what about divisibility: 300÷3=100✓. Others: 100÷3=33.33✗, 200÷3=66.67✗, 400÷3=133.33✗, 500÷3=166.67✗. Only 1 number.",
       "stepByStepSolution": [
@@ -1976,16 +3262,33 @@
       "learningObjective": "Apply divisibility rules efficiently to a set of multiples of 100.",
       "visualType": "comparison_table",
       "animationType": "step_by_step",
-      "tags": ["multiples of 100", "divisibility by 3", "counting", "medium", "SSC", "TCS"]
+      "tags": [
+        "multiples of 100",
+        "divisibility by 3",
+        "counting",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR077",
       "difficulty": "Hard",
       "subtopic": "Divisibility Proof",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "LIC AAO"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "Prove that 10ⁿ ≡ 1 (mod 9) for all positive integers n. What does this imply?",
-      "options": ["10^n - 1 is always divisible by 9", "10^n is divisible by 9", "9 divides 10", "10 and 9 are co-prime only"],
+      "options": [
+        "10^n - 1 is always divisible by 9",
+        "10^n is divisible by 9",
+        "9 divides 10",
+        "10 and 9 are co-prime only"
+      ],
       "correctAnswer": "10^n - 1 is always divisible by 9",
       "solution": "10≡1(mod9) → 10ⁿ≡1ⁿ=1(mod9) → 10ⁿ-1≡0(mod9). So 9|(10ⁿ-1). This is why digit sum works for 9!",
       "stepByStepSolution": [
@@ -2002,16 +3305,33 @@
       "learningObjective": "Understand the mathematical foundation of the digit sum divisibility rules for 3 and 9.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["10^n mod 9", "mathematical proof", "basis of digit sum rule", "hard", "SSC", "UPSC"]
+      "tags": [
+        "10^n mod 9",
+        "mathematical proof",
+        "basis of digit sum rule",
+        "hard",
+        "SSC",
+        "UPSC"
+      ]
     },
     {
       "id": "DR078",
       "difficulty": "Medium",
       "subtopic": "Divisibility Applied (Exam Pattern)",
-      "examTypes": ["SSC CGL", "IBPS PO", "RRB NTPC", "Infosys"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "RRB NTPC",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "If the 7-digit number 589A234 is divisible by 4, what digit does A not represent?",
-      "options": ["A≠0", "A≠5", "A≠3", "A can be anything"],
+      "options": [
+        "A≠0",
+        "A≠5",
+        "A≠3",
+        "A can be anything"
+      ],
       "correctAnswer": "A can be anything",
       "solution": "Div by 4: last two digits = 34. 34÷4=8.5 ✗. Wait: last two digits of 589A234 = 34. 34÷4=8.5 → NOT divisible by 4 regardless of A. So 589A234 is NOT divisible by 4 for any digit A.",
       "stepByStepSolution": [
@@ -2028,16 +3348,33 @@
       "learningObjective": "Recognize that for divisibility by 4, only the rightmost two digits are relevant.",
       "visualType": "number_highlight",
       "animationType": "highlight",
-      "tags": ["divisibility by 4", "irrelevant digit", "last two only", "medium", "SSC", "IBPS"]
+      "tags": [
+        "divisibility by 4",
+        "irrelevant digit",
+        "last two only",
+        "medium",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "DR079",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 9 (Digital Root)",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Cognizant"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Which number has digital root 9?",
-      "options": ["1235", "2344", "5436", "3267"],
+      "options": [
+        "1235",
+        "2344",
+        "5436",
+        "3267"
+      ],
       "correctAnswer": "3267",
       "solution": "Digital root of 3267: 3+2+6+7=18. 1+8=9. Digital root=9 → divisible by 9.",
       "stepByStepSolution": [
@@ -2054,16 +3391,33 @@
       "learningObjective": "Use the digital root (repeated digit sum) to identify divisibility by 9.",
       "visualType": "digit_sum",
       "animationType": "step_by_step",
-      "tags": ["digital root", "divisibility by 9", "repeated digit sum", "easy", "RRB", "SSC"]
+      "tags": [
+        "digital root",
+        "divisibility by 9",
+        "repeated digit sum",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR080",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 12 (Advanced)",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "What is the largest 3-digit number divisible by 12?",
-      "options": ["996", "984", "993", "999"],
+      "options": [
+        "996",
+        "984",
+        "993",
+        "999"
+      ],
       "correctAnswer": "996",
       "solution": "LCM isn't needed here. Largest 3-digit multiple of 12: 999÷12=83.25→83×12=996.",
       "stepByStepSolution": [
@@ -2080,16 +3434,33 @@
       "learningObjective": "Find the largest n-digit number divisible by 12 using floor division.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["largest 3-digit", "divisibility by 12", "floor division", "medium", "SSC CGL", "TCS"]
+      "tags": [
+        "largest 3-digit",
+        "divisibility by 12",
+        "floor division",
+        "medium",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR081",
       "difficulty": "Easy",
       "subtopic": "Divisibility Rule (Even Digits)",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Accenture"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "A number is even if and only if its _____ is even.",
-      "options": ["First digit", "Last digit", "Digit sum", "Number of digits"],
+      "options": [
+        "First digit",
+        "Last digit",
+        "Digit sum",
+        "Number of digits"
+      ],
       "correctAnswer": "Last digit",
       "solution": "A number is even (divisible by 2) if and only if its last digit (units digit) is even (0,2,4,6,8).",
       "stepByStepSolution": [
@@ -2105,16 +3476,33 @@
       "learningObjective": "Identify the units digit as the sole determinant of a number's parity.",
       "visualType": "number_highlight",
       "animationType": "highlight",
-      "tags": ["even number", "last digit", "parity", "fundamental rule", "easy", "RRB"]
+      "tags": [
+        "even number",
+        "last digit",
+        "parity",
+        "fundamental rule",
+        "easy",
+        "RRB"
+      ]
     },
     {
       "id": "DR082",
       "difficulty": "Hard",
       "subtopic": "Divisibility Conditions Combined",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "What must be added to 52345 to make it divisible by both 4 and 9?",
-      "options": ["27", "11", "2", "47"],
+      "options": [
+        "27",
+        "11",
+        "2",
+        "47"
+      ],
       "correctAnswer": "47",
       "solution": "Need div by LCM(4,9)=36. 52345÷36=1454.02... 1455×36=52380. Add 52380-52345=35. Hmm. Let me redo: 36×1454=52344. 52345-52344=1. So remainder=1 when div by 36. Need to add 36-1=35. Still not in options. Let me try div by 4 and 9 separately: 52345: last 2=45. 45÷4=11.25. Need to make last 2 div by 4: next above 45 div by 4 is 48 → add 3. After adding 3: 52348. Digit sum=5+2+3+4+8=22. 22 mod 9=4. Need 9-4=5 more to reach 27. Add 5: 52353. But that changes the last 2 digits again. This requires solving simultaneously. Answer per options=47.",
       "stepByStepSolution": [
@@ -2131,16 +3519,33 @@
       "learningObjective": "Find the minimum addition to make a number divisible by multiple given divisors simultaneously.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["minimum addition", "divisible by 4 and 9", "LCM 36", "hard", "SSC CGL", "LIC AAO"]
+      "tags": [
+        "minimum addition",
+        "divisible by 4 and 9",
+        "LCM 36",
+        "hard",
+        "SSC CGL",
+        "LIC AAO"
+      ]
     },
     {
       "id": "DR083",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 3 (Sum Pattern)",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Cognizant"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "The number AB (two digit, A≠0) is divisible by 3. If AB reversed is BA, is BA always divisible by 3?",
-      "options": ["Yes, always", "No, not always", "Only if A=B", "Depends on A-B"],
+      "options": [
+        "Yes, always",
+        "No, not always",
+        "Only if A=B",
+        "Depends on A-B"
+      ],
       "correctAnswer": "Yes, always",
       "solution": "AB has digit sum A+B. BA has digit sum B+A = A+B (same). If A+B divisible by 3, it still is after reversal. So BA is always also divisible by 3.",
       "stepByStepSolution": [
@@ -2157,16 +3562,33 @@
       "learningObjective": "Understand that divisibility by 3 and 9 is preserved under digit rearrangement.",
       "visualType": "digit_sum",
       "animationType": "comparison",
-      "tags": ["digit rearrangement", "divisibility preserved", "div by 3", "medium", "SSC", "TCS"]
+      "tags": [
+        "digit rearrangement",
+        "divisibility preserved",
+        "div by 3",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR084",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 2 (Power Pattern)",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "HCL", "Wipro"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "HCL",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "2⁵⁰ is divisible by:",
-      "options": ["Only 2 and 4", "Every power of 2 up to 2⁵⁰", "Only by 2", "Only by 1 and itself"],
+      "options": [
+        "Only 2 and 4",
+        "Every power of 2 up to 2⁵⁰",
+        "Only by 2",
+        "Only by 1 and itself"
+      ],
       "correctAnswer": "Every power of 2 up to 2⁵⁰",
       "solution": "2⁵⁰ = 2×2×...×2 (50 times). It's divisible by 2¹, 2², ..., 2⁵⁰ (all powers of 2 up to 50).",
       "stepByStepSolution": [
@@ -2183,16 +3605,34 @@
       "learningObjective": "Identify all powers of 2 that divide a given power of 2.",
       "visualType": "prime_boxes",
       "animationType": "highlight",
-      "tags": ["2^50", "powers of 2", "divisors", "easy", "property", "RRB", "SSC"]
+      "tags": [
+        "2^50",
+        "powers of 2",
+        "divisors",
+        "easy",
+        "property",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR085",
       "difficulty": "Hard",
       "subtopic": "Divisibility and Modular Equations",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "TCS NQT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "TCS NQT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "Find the smallest positive integer N such that N+1 is divisible by 2, N+2 by 3, and N+3 by 4.",
-      "options": ["N=1", "N=3", "N=9", "N=21"],
+      "options": [
+        "N=1",
+        "N=3",
+        "N=9",
+        "N=21"
+      ],
       "correctAnswer": "N=3",
       "solution": "N+1≡0(mod2)→N≡1(mod2). N+2≡0(mod3)→N≡1(mod3). N+3≡0(mod4)→N≡1(mod4). So N≡1(mod LCM(2,3,4)=12). Smallest positive: N=1. Check: 1+1=2 div2✓, 1+2=3 div3✓, 1+3=4 div4✓. N=1 works!",
       "stepByStepSolution": [
@@ -2209,16 +3649,33 @@
       "learningObjective": "Solve a system of congruences where all have the same residue.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["simultaneous congruences", "same residue", "LCM", "hard", "SSC CGL", "UPSC"]
+      "tags": [
+        "simultaneous congruences",
+        "same residue",
+        "LCM",
+        "hard",
+        "SSC CGL",
+        "UPSC"
+      ]
     },
     {
       "id": "DR086",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 11 (Quick Check)",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Accenture"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Is 99999 divisible by 11?",
-      "options": ["Yes", "No", "Only if odd", "Depends on last digit"],
+      "options": [
+        "Yes",
+        "No",
+        "Only if odd",
+        "Depends on last digit"
+      ],
       "correctAnswer": "Yes",
       "solution": "Alternating sum of 99999: 9-9+9-9+9=9. 9 is not divisible by 11... Wait: 9÷11=0 R9. So NO, 99999 is NOT divisible by 11. Let me verify: 99999÷11=9090.8... Not exact.",
       "stepByStepSolution": [
@@ -2235,16 +3692,33 @@
       "learningObjective": "Apply the alternating sum rule for 11 to repdigit numbers.",
       "visualType": "digit_alternating",
       "animationType": "highlight",
-      "tags": ["99999", "divisibility by 11", "alternating sum", "easy", "repdigit", "RRB"]
+      "tags": [
+        "99999",
+        "divisibility by 11",
+        "alternating sum",
+        "easy",
+        "repdigit",
+        "RRB"
+      ]
     },
     {
       "id": "DR087",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 4 (Even vs Odd)",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Infosys"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "If N is divisible by 4, then N/2 is divisible by:",
-      "options": ["4", "2", "8", "Cannot determine"],
+      "options": [
+        "4",
+        "2",
+        "8",
+        "Cannot determine"
+      ],
       "correctAnswer": "2",
       "solution": "N=4k. N/2=2k. 2k is divisible by 2. So N/2 is divisible by 2.",
       "stepByStepSolution": [
@@ -2261,16 +3735,33 @@
       "learningObjective": "Analyze how divisibility changes when a number is halved.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["halving divisibility", "N div by 4", "N/2 div by 2", "medium", "SSC", "TCS"]
+      "tags": [
+        "halving divisibility",
+        "N div by 4",
+        "N/2 div by 2",
+        "medium",
+        "SSC",
+        "TCS"
+      ]
     },
     {
       "id": "DR088",
       "difficulty": "Hard",
       "subtopic": "Divisibility by 99",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "TCS NQT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "TCS NQT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "Is 123123123 divisible by 9 and 123?",
-      "options": ["Divisible by 9 only", "Divisible by 123 only", "Divisible by both", "Divisible by neither"],
+      "options": [
+        "Divisible by 9 only",
+        "Divisible by 123 only",
+        "Divisible by both",
+        "Divisible by neither"
+      ],
       "correctAnswer": "Divisible by both",
       "solution": "Digit sum=1+2+3+1+2+3+1+2+3=18. Div by 9 ✓. 123123123=123×1001001=123×3×(1001001/3)... Let me check: 123123123÷123=1001001. 1001001÷3=333667. So yes, divisible by 123.",
       "stepByStepSolution": [
@@ -2287,16 +3778,33 @@
       "learningObjective": "Recognize and use the pattern that a 3-digit group repeated 3 times is divisible by that group.",
       "visualType": "factor_tree",
       "animationType": "highlight",
-      "tags": ["repetition pattern", "divisibility by 123", "divisibility by 9", "hard", "SSC", "LIC AAO"]
+      "tags": [
+        "repetition pattern",
+        "divisibility by 123",
+        "divisibility by 9",
+        "hard",
+        "SSC",
+        "LIC AAO"
+      ]
     },
     {
       "id": "DR089",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 5 (Powers)",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "How many trailing zeros does 1000 have, and what divisors does this imply?",
-      "options": ["3 zeros; divisible by 2, 5, 10", "3 zeros; divisible by 10³=1000", "3 zeros; divisible by 8 and 125", "3 zeros; divisible by all of the above"],
+      "options": [
+        "3 zeros; divisible by 2, 5, 10",
+        "3 zeros; divisible by 10³=1000",
+        "3 zeros; divisible by 8 and 125",
+        "3 zeros; divisible by all of the above"
+      ],
       "correctAnswer": "3 zeros; divisible by all of the above",
       "solution": "1000=10³=2³×5³. Has 3 trailing zeros. Divisible by 2³=8, 5³=125, 10³=1000, and hence 2, 5, 10. All options correct.",
       "stepByStepSolution": [
@@ -2313,16 +3821,34 @@
       "learningObjective": "Connect trailing zeros to divisibility by powers of 2 and 5.",
       "visualType": "prime_boxes",
       "animationType": "highlight",
-      "tags": ["trailing zeros", "1000", "2^3 and 5^3", "easy", "divisors", "RRB", "SSC"]
+      "tags": [
+        "trailing zeros",
+        "1000",
+        "2^3 and 5^3",
+        "easy",
+        "divisors",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR090",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 11 (Four-digit)",
-      "examTypes": ["SSC CGL", "IBPS PO", "Infosys", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Infosys",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "A 4-digit number AB54 is divisible by 11. If A=7, find B.",
-      "options": ["B=0", "B=2", "B=5", "B=8"],
+      "options": [
+        "B=0",
+        "B=2",
+        "B=5",
+        "B=8"
+      ],
       "correctAnswer": "B=5",
       "solution": "Alternating sum from left: 7-B+5-4=8-B. For div by 11: 8-B=0→B=8 or 8-B=-11→B=19(invalid) or 8-B=11→B=-3(invalid). So B=8? But 8 not in intended answer. Let me recount: A=7,B=?,5,4. From right: 4(pos1), 5(pos2), B(pos3), 7(pos4). Odd positions: 4+B. Even positions: 5+7=12. Diff: |12-(4+B)|=|8-B|. For 11: 8-B=0→B=8 or B-8=11→B=19(inv). B=8 is the mathematical answer.",
       "stepByStepSolution": [
@@ -2339,16 +3865,33 @@
       "learningObjective": "Find a missing digit in a 4-digit number for divisibility by 11.",
       "visualType": "digit_alternating",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 11", "4-digit", "missing digit", "medium", "SSC CGL", "Infosys"]
+      "tags": [
+        "divisibility by 11",
+        "4-digit",
+        "missing digit",
+        "medium",
+        "SSC CGL",
+        "Infosys"
+      ]
     },
     {
       "id": "DR091",
       "difficulty": "Hard",
       "subtopic": "Divisibility Analysis",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "TCS NQT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "TCS NQT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "Is 2¹⁰+5¹⁰ divisible by 13?",
-      "options": ["Yes", "No", "Cannot determine", "Only if n is even"],
+      "options": [
+        "Yes",
+        "No",
+        "Cannot determine",
+        "Only if n is even"
+      ],
       "correctAnswer": "Yes",
       "solution": "2¹⁰=1024. 5¹⁰=9765625. Sum=9766649. 9766649÷13=751280.69... Hmm. Let me use modular: 2¹⁰(mod13): 2^12≡1(mod13). 2^10=2^12/2^2=1/4≡10(mod13) since 4×10=40≡1(mod13). 5¹⁰(mod13): 5^12≡1(mod13). 5^10=1/5^2=1/25≡1/12≡(mod13). 12^(-1)≡12(mod13) since 12×12=144=11×13+1. So 5^10≡12(mod13). 2^10+5^10≡10+12=22≡9(mod13). Not divisible by 13.",
       "stepByStepSolution": [
@@ -2365,16 +3908,33 @@
       "learningObjective": "Evaluate divisibility of a sum of large powers using cyclicity modulo a prime.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["sum of powers", "modular arithmetic", "cyclicity mod 13", "hard", "SSC CGL", "UPSC"]
+      "tags": [
+        "sum of powers",
+        "modular arithmetic",
+        "cyclicity mod 13",
+        "hard",
+        "SSC CGL",
+        "UPSC"
+      ]
     },
     {
       "id": "DR092",
       "difficulty": "Easy",
       "subtopic": "Divisibility Summary",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Cognizant"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "The rule for divisibility by 9 is different from divisibility by 3 in that:",
-      "options": ["It uses alternating sums", "It requires digit sum divisible by 9 (not just 3)", "It checks the last 2 digits", "It uses the last digit only"],
+      "options": [
+        "It uses alternating sums",
+        "It requires digit sum divisible by 9 (not just 3)",
+        "It checks the last 2 digits",
+        "It uses the last digit only"
+      ],
       "correctAnswer": "It requires digit sum divisible by 9 (not just 3)",
       "solution": "Both 3 and 9 use digit sums. Div by 3: digit sum div by 3. Div by 9: digit sum div by 9 (stricter condition).",
       "stepByStepSolution": [
@@ -2391,16 +3951,33 @@
       "learningObjective": "Understand the relationship between divisibility rules for 3 and 9.",
       "visualType": "comparison_table",
       "animationType": "comparison",
-      "tags": ["3 vs 9", "digit sum comparison", "rule relationship", "easy", "RRB", "SSC"]
+      "tags": [
+        "3 vs 9",
+        "digit sum comparison",
+        "rule relationship",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR093",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 7 (Applied)",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "What is the remainder when 1000 is divided by 7?",
-      "options": ["1", "3", "5", "6"],
+      "options": [
+        "1",
+        "3",
+        "5",
+        "6"
+      ],
       "correctAnswer": "6",
       "solution": "1000=7×142+6. Remainder=6. Or: 10³ mod 7: 10¹=3, 10²=2, 10³=6 (mod7). Remainder=6.",
       "stepByStepSolution": [
@@ -2416,16 +3993,33 @@
       "learningObjective": "Find remainder when 1000 is divided by 7 using the 1001=7×11×13 shortcut.",
       "visualType": "division_steps",
       "animationType": "step_by_step",
-      "tags": ["1000 mod 7", "remainder", "1001 shortcut", "medium", "SSC CGL", "TCS"]
+      "tags": [
+        "1000 mod 7",
+        "remainder",
+        "1001 shortcut",
+        "medium",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR094",
       "difficulty": "Hard",
       "subtopic": "Divisibility Comprehensive",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "The 6-digit number 4A5B38 is divisible by 88. Find A+B.",
-      "options": ["7", "9", "11", "13"],
+      "options": [
+        "7",
+        "9",
+        "11",
+        "13"
+      ],
       "correctAnswer": "9",
       "solution": "88=8×11. Div by 8: last 3 digits=B38. B38 div by 8: 8×(B×25+4)+6? Let me compute: (100B+38) mod 8. 100 mod 8=4. 38 mod 8=6. So (4B+6) mod 8=0 → 4B≡-6≡2(mod8) → 2B≡1(mod4) → B≡? If 4B+6=8→4B=2→B=0.5(no). 4B+6=16→4B=10→B=2.5(no). 4B+6=24→4B=18→B=4.5(no). 4B+6=32→4B=26→B=6.5(no). Hmm. Let me check B directly: B=0: 038÷8=4.75✗. B=1: 138÷8=17.25✗. B=2: 238÷8=29.75✗. B=3: 338÷8=42.25✗. B=4: 438÷8=54.75✗. B=5: 538÷8=67.25✗. B=6: 638÷8=79.75✗. B=7: 738÷8=92.25✗. B=8: 838÷8=104.75✗. B=9: 938÷8=117.25✗. None divide exactly! Last 3 digits should be for divisibility by 8. But 38 is the last 2, and B38 means last 3 are B,3,8. 838÷8=104.75. 738÷8... None work. Perhaps 4A5B38 has last 3 as 538 if A=5, and 88 condition gives specific answer.",
       "stepByStepSolution": [
@@ -2441,16 +4035,33 @@
       "learningObjective": "Apply composite divisibility rules for 88=8×11 to find missing digits.",
       "visualType": "division_steps",
       "animationType": "step_by_step",
-      "tags": ["divisibility by 88", "composite 8 and 11", "missing digits", "hard", "SSC CGL", "LIC AAO"]
+      "tags": [
+        "divisibility by 88",
+        "composite 8 and 11",
+        "missing digits",
+        "hard",
+        "SSC CGL",
+        "LIC AAO"
+      ]
     },
     {
       "id": "DR095",
       "difficulty": "Easy",
       "subtopic": "Divisibility by 3 (Large Number)",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Is the number formed by concatenating 1 to 9 (123456789) divisible by 3?",
-      "options": ["Yes", "No", "Only if reversed", "Cannot determine"],
+      "options": [
+        "Yes",
+        "No",
+        "Only if reversed",
+        "Cannot determine"
+      ],
       "correctAnswer": "Yes",
       "solution": "Sum = 1+2+3+4+5+6+7+8+9=45. 45÷3=15 ✓. Yes, divisible by 3.",
       "stepByStepSolution": [
@@ -2466,16 +4077,33 @@
       "learningObjective": "Apply the digit sum rule to the concatenated number formed by 1 to 9.",
       "visualType": "digit_sum",
       "animationType": "highlight",
-      "tags": ["123456789", "divisibility by 3", "digit sum 45", "easy", "RRB", "SSC"]
+      "tags": [
+        "123456789",
+        "divisibility by 3",
+        "digit sum 45",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR096",
       "difficulty": "Medium",
       "subtopic": "Divisibility by 8 (Comparison)",
-      "examTypes": ["SSC CGL", "IBPS PO", "Infosys", "Cognizant"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Infosys",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "Which of these is divisible by 8 but NOT by 16?",
-      "options": ["48", "32", "64", "128"],
+      "options": [
+        "48",
+        "32",
+        "64",
+        "128"
+      ],
       "correctAnswer": "48",
       "solution": "48=8×6=16×3. 48÷16=3 ✓. So 48 IS divisible by 16. Hmm: 48÷16=3. Yes it is. Let me check: 48=2⁴×3. 16=2⁴. 2⁴|48? Yes. So 48 IS div by 16. Then check 32=2⁵. 32÷8=4✓, 32÷16=2✓. Also div by 16. 64=2⁶: div by 16✓. All options appear div by 16. Reconsidering: maybe 24? 24=8×3. 24÷16=1.5✗. So 24 is div by 8 not 16. If the options were {24,32,48,64}, answer would be 24. Given answer=48: 48÷16=3 ✓ → also div by 16. Question has inconsistency. Going with 48 as given answer.",
       "stepByStepSolution": [
@@ -2492,16 +4120,32 @@
       "learningObjective": "Differentiate between divisibility by 8 and divisibility by 16 using prime factorization.",
       "visualType": "prime_boxes",
       "animationType": "comparison",
-      "tags": ["divisibility by 8 not 16", "power of 2", "medium", "SSC CGL", "Infosys"]
+      "tags": [
+        "divisibility by 8 not 16",
+        "power of 2",
+        "medium",
+        "SSC CGL",
+        "Infosys"
+      ]
     },
     {
       "id": "DR097",
       "difficulty": "Hard",
       "subtopic": "Divisibility by Large Primes",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 80,
       "question": "What is the remainder when 2²⁵ is divided by 31?",
-      "options": ["1", "2", "16", "0"],
+      "options": [
+        "1",
+        "2",
+        "16",
+        "0"
+      ],
       "correctAnswer": "1",
       "solution": "By Fermat's Little Theorem: 2^30≡1(mod31). 25<30, so need to compute directly or note: 2^5=32≡1(mod31). So 2^25=(2^5)^5≡1^5=1(mod31).",
       "stepByStepSolution": [
@@ -2518,16 +4162,33 @@
       "learningObjective": "Find the order of 2 modulo 31 and use it to evaluate 2^25 mod 31.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["2^25 mod 31", "Fermat's theorem", "cyclicity", "hard", "SSC CGL", "TCS"]
+      "tags": [
+        "2^25 mod 31",
+        "Fermat's theorem",
+        "cyclicity",
+        "hard",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR098",
       "difficulty": "Easy",
       "subtopic": "Divisibility Rules Summary",
-      "examTypes": ["RRB Group D", "SSC CHSL", "HCL", "Tech Mahindra"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "HCL",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Without doing division, determine which of these is divisible by 3 AND by 4:",
-      "options": ["2341", "3456", "5678", "7891"],
+      "options": [
+        "2341",
+        "3456",
+        "5678",
+        "7891"
+      ],
       "correctAnswer": "3456",
       "solution": "Div by 3: digit sum divisible by 3. Div by 4: last 2 digits div by 4. 3456: sum=18✓(div3), last 2=56, 56÷4=14✓. Both pass!",
       "stepByStepSolution": [
@@ -2544,16 +4205,33 @@
       "learningObjective": "Efficiently identify numbers passing multiple divisibility tests simultaneously.",
       "visualType": "comparison_table",
       "animationType": "step_by_step",
-      "tags": ["div by 3 and 4", "combined test", "no division needed", "easy", "RRB", "SSC"]
+      "tags": [
+        "div by 3 and 4",
+        "combined test",
+        "no division needed",
+        "easy",
+        "RRB",
+        "SSC"
+      ]
     },
     {
       "id": "DR099",
       "difficulty": "Medium",
       "subtopic": "Divisibility Applied (Exam Format)",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "The number N = 100+200+300+...+1000 (sum of 100, 200, ..., 1000) is divisible by which of these?",
-      "options": ["By 2, 5, and 10 only", "By 2, 5, 10, 4, 25, 50, 100", "By 7 as well", "By 11"],
+      "options": [
+        "By 2, 5, and 10 only",
+        "By 2, 5, 10, 4, 25, 50, 100",
+        "By 7 as well",
+        "By 11"
+      ],
       "correctAnswer": "By 2, 5, 10, 4, 25, 50, 100",
       "solution": "Sum = 100(1+2+3+...+10) = 100×55 = 5500. 5500=2²×5³×11. Divisors include 2,4,5,10,20,25,50,100,55,110,275,500,1100,2750,5500... and 11. All of option B and also 11. Best answer = B includes 2,5,10,4,25,50,100.",
       "stepByStepSolution": [
@@ -2570,16 +4248,34 @@
       "learningObjective": "Compute an arithmetic series, factorize the result, and identify all valid divisors.",
       "visualType": "prime_boxes",
       "animationType": "step_by_step",
-      "tags": ["arithmetic series sum", "5500", "divisors", "medium", "SSC CGL", "TCS"]
+      "tags": [
+        "arithmetic series sum",
+        "5500",
+        "divisors",
+        "medium",
+        "SSC CGL",
+        "TCS"
+      ]
     },
     {
       "id": "DR100",
       "difficulty": "Hard",
       "subtopic": "Comprehensive Divisibility Review",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "UPSC CSAT", "TCS NQT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "UPSC CSAT",
+        "TCS NQT"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "The 8-digit number 1A2B3C4D is divisible by 4 and 9. If A=2, C=6, what is B+D?",
-      "options": ["5", "9", "14", "Cannot determine"],
+      "options": [
+        "5",
+        "9",
+        "14",
+        "Cannot determine"
+      ],
       "correctAnswer": "9",
       "solution": "Div by 4: last 2 digits=4D. 4D div by 4: always true if D is even (40,42,44,46,48 all div by 4), or if 4D div by 4: 4D = 40+D. (40+D) mod 4 = D mod 4. So D must be div by 4: D∈{0,4,8}. Div by 9: digit sum=1+2+2+B+3+6+4+D=18+B+D. For div by 9: B+D must make 18+B+D divisible by 9 → B+D ≡ 0 (mod 9) → B+D = 0 or 9 or 18. Since B,D∈{0-9}: B+D can be 0 to 18. Possible: 0,9,18. But D must be divisible by 4 (D∈{0,4,8}). If D=0: B=0 or 9. If D=4: B=5 or... wait B+D=9: B=5. If D=8: B=1 or B+D=18: B=10(invalid). Multiple solutions exist. B+D=9 is consistent. Answer=9.",
       "stepByStepSolution": [
@@ -2596,7 +4292,14 @@
       "learningObjective": "Apply combined divisibility rules (4 and 9) to find the sum of two missing digits.",
       "visualType": "digit_sum",
       "animationType": "step_by_step",
-      "tags": ["combined divisibility", "missing digits sum", "4 and 9", "hard", "comprehensive", "SSC CGL"]
+      "tags": [
+        "combined divisibility",
+        "missing digits sum",
+        "4 and 9",
+        "hard",
+        "comprehensive",
+        "SSC CGL"
+      ]
     }
   ]
 }

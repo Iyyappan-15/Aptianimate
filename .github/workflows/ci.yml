@@ -27,6 +27,9 @@ jobs:
       - name: Run ESLint
         run: npm run lint -- --no-cache
 
+      - name: Validate question banks
+        run: npm run validate:questions
+
       - name: Run tests
         run: npm test
 

@@ -64,7 +64,7 @@ const PROXY_API_URL = '/api/interview';
  * If the proxy is unavailable (e.g. running in standard local Vite dev), falls back to direct client call if clientApiKey is provided.
  */
 async function executeGroqRequest({ model, messages, temperature = 0.7, max_tokens = 150, clientApiKey }) {
-  // 1. Try secure serverless proxy (Zero key exposure in browser)
+  // 1. Try secure serverless proxy (Zero key exposure in browser + server rate limiting)
   try {
     const proxyRes = await fetch(PROXY_API_URL, {
       method: 'POST',
@@ -75,12 +75,20 @@ async function executeGroqRequest({ model, messages, temperature = 0.7, max_toke
       const data = await proxyRes.json();
       return data;
     }
-  } catch {
-    // Serverless proxy not accessible in current environment
+    // Enforce server-side rate-limit / validation rejections instead of bypassing them
+    if (proxyRes.status === 429 || proxyRes.status === 400 || proxyRes.status === 403) {
+      const errJson = await proxyRes.json().catch(() => ({}));
+      throw new Error(errJson.error || `Request rejected (${proxyRes.status}).`);
+    }
+  } catch (err) {
+    if (err?.message && /Too many requests|Forbidden|Invalid|too large/i.test(err.message)) {
+      throw err;
+    }
+    // Serverless proxy not accessible in current environment (e.g. local Vite dev)
   }
 
-  // 2. Direct fallback if a client key is configured in localStorage or .env
-  if (clientApiKey) {
+  // 2. Direct fallback ONLY in local dev or if the user explicitly supplied a custom key
+  if (clientApiKey && (import.meta.env.DEV || localStorage.getItem('aptianimate_groq_interview_key') || localStorage.getItem('aptianimate_groq_key'))) {
     const directRes = await fetch(GROQ_API_URL, {
       method: 'POST',
       headers: {

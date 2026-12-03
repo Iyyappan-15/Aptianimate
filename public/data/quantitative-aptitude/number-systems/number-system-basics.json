@@ -6,10 +6,20 @@
       "id": "NSB001",
       "difficulty": "Easy",
       "subtopic": "Natural and Whole Numbers",
-      "examTypes": ["SSC CGL", "IBPS Clerk", "RRB NTPC", "TCS NQT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS Clerk",
+        "RRB NTPC",
+        "TCS NQT"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "Which of the following sets correctly represents Whole Numbers?",
-      "options": ["{ 1, 2, 3, 4, ... }", "{ 0, 1, 2, 3, 4, ... }", "{ ..., -2, -1, 0, 1, 2, ... }", "{ 0, 1, 2, 3, ... } excluding fractions and decimals only"],
+      "options": [
+        "{ 1, 2, 3, 4, ... }",
+        "{ 0, 1, 2, 3, 4, ... }",
+        "{ ..., -2, -1, 0, 1, 2, ... }",
+        "{ 0, 1, 2, 3, ... } excluding fractions and decimals only"
+      ],
       "correctAnswer": "{ 0, 1, 2, 3, 4, ... }",
       "solution": "Whole numbers are all non-negative integers including zero: {0, 1, 2, 3, ...}. Natural numbers start from 1, not 0. Integers include negatives.",
       "stepByStepSolution": [
@@ -25,16 +35,32 @@
       "learningObjective": "Distinguish between Natural Numbers, Whole Numbers, and Integers.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["classification", "whole numbers", "natural numbers", "integers", "basic"]
+      "tags": [
+        "classification",
+        "whole numbers",
+        "natural numbers",
+        "integers",
+        "basic"
+      ]
     },
     {
       "id": "NSB002",
       "difficulty": "Easy",
       "subtopic": "Even and Odd Numbers",
-      "examTypes": ["SSC CHSL", "RRB Group D", "Infosys", "Wipro"],
+      "examTypes": [
+        "SSC CHSL",
+        "RRB Group D",
+        "Infosys",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "The sum of the first 10 odd natural numbers is:",
-      "options": ["90", "100", "110", "120"],
+      "options": [
+        "90",
+        "100",
+        "110",
+        "120"
+      ],
       "correctAnswer": "100",
       "solution": "The first 10 odd natural numbers are 1, 3, 5, 7, 9, 11, 13, 15, 17, 19. Their sum = 10² = 100.",
       "stepByStepSolution": [
@@ -50,16 +76,31 @@
       "learningObjective": "Apply the formula for sum of first n odd natural numbers.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["odd numbers", "sum formula", "pattern", "squares"]
+      "tags": [
+        "odd numbers",
+        "sum formula",
+        "pattern",
+        "squares"
+      ]
     },
     {
       "id": "NSB003",
       "difficulty": "Easy",
       "subtopic": "Place Value",
-      "examTypes": ["RRB Group D", "SSC CHSL", "IBPS Clerk", "Accenture"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "IBPS Clerk",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "In the number 8,47,356, what is the difference between the place value and face value of 7?",
-      "options": ["69,993", "70,000", "63,000", "69,300"],
+      "options": [
+        "69,993",
+        "70,000",
+        "63,000",
+        "69,300"
+      ],
       "correctAnswer": "69,993",
       "solution": "Face value of 7 = 7. Place value of 7 = 7 × 10,000 = 70,000. Difference = 70,000 - 7 = 69,993.",
       "stepByStepSolution": [
@@ -78,16 +119,31 @@
       "learningObjective": "Understand and compute place value versus face value for any digit in a number.",
       "visualType": "place_value_blocks",
       "animationType": "highlight",
-      "tags": ["place value", "face value", "Indian number system", "digits"]
+      "tags": [
+        "place value",
+        "face value",
+        "Indian number system",
+        "digits"
+      ]
     },
     {
       "id": "NSB004",
       "difficulty": "Easy",
       "subtopic": "Types of Numbers",
-      "examTypes": ["UPSC CSAT", "SSC CGL", "TCS NQT", "Cognizant"],
+      "examTypes": [
+        "UPSC CSAT",
+        "SSC CGL",
+        "TCS NQT",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Which of the following is NOT a rational number?",
-      "options": ["√9", "√16", "√7", "22/7"],
+      "options": [
+        "√9",
+        "√16",
+        "√7",
+        "22/7"
+      ],
       "correctAnswer": "√7",
       "solution": "√7 ≈ 2.6457... is a non-terminating, non-repeating decimal, making it irrational. √9=3, √16=4 are integers. 22/7 is a ratio of integers, so it is rational.",
       "stepByStepSolution": [
@@ -104,16 +160,32 @@
       "learningObjective": "Classify numbers as rational or irrational based on their decimal representation.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["rational", "irrational", "square root", "classification", "UPSC"]
+      "tags": [
+        "rational",
+        "irrational",
+        "square root",
+        "classification",
+        "UPSC"
+      ]
     },
     {
       "id": "NSB005",
       "difficulty": "Easy",
       "subtopic": "Integers",
-      "examTypes": ["IBPS Clerk", "RRB NTPC", "Wipro", "HCL"],
+      "examTypes": [
+        "IBPS Clerk",
+        "RRB NTPC",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "If the product of two integers is positive and their sum is negative, then both integers must be:",
-      "options": ["Both positive", "Both negative", "One positive, one negative", "Cannot be determined"],
+      "options": [
+        "Both positive",
+        "Both negative",
+        "One positive, one negative",
+        "Cannot be determined"
+      ],
       "correctAnswer": "Both negative",
       "solution": "Product positive means same sign (both positive OR both negative). Sum negative means they add up to a negative → both must be negative.",
       "stepByStepSolution": [
@@ -130,16 +202,32 @@
       "learningObjective": "Apply properties of integer multiplication and addition to determine sign of unknowns.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["integers", "sign rules", "product", "sum", "logical"]
+      "tags": [
+        "integers",
+        "sign rules",
+        "product",
+        "sum",
+        "logical"
+      ]
     },
     {
       "id": "NSB006",
       "difficulty": "Easy",
       "subtopic": "Number Series Patterns",
-      "examTypes": ["TCS NQT", "Infosys", "Accenture", "SSC CHSL"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "Accenture",
+        "SSC CHSL"
+      ],
       "estimatedTimeSeconds": 45,
       "question": "What is the sum of all natural numbers from 1 to 50?",
-      "options": ["1225", "1275", "1250", "1300"],
+      "options": [
+        "1225",
+        "1275",
+        "1250",
+        "1300"
+      ],
       "correctAnswer": "1275",
       "solution": "Sum = n(n+1)/2 = 50 × 51 / 2 = 2550 / 2 = 1275.",
       "stepByStepSolution": [
@@ -156,16 +244,32 @@
       "learningObjective": "Apply Gauss's summation formula for consecutive natural numbers.",
       "visualType": "bar_model",
       "animationType": "step_by_step",
-      "tags": ["series", "sum formula", "Gauss", "natural numbers", "arithmetic"]
+      "tags": [
+        "series",
+        "sum formula",
+        "Gauss",
+        "natural numbers",
+        "arithmetic"
+      ]
     },
     {
       "id": "NSB007",
       "difficulty": "Medium",
       "subtopic": "Number Classification",
-      "examTypes": ["UPSC CSAT", "SSC CGL", "IBPS PO", "Deloitte"],
+      "examTypes": [
+        "UPSC CSAT",
+        "SSC CGL",
+        "IBPS PO",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "A number when divided by 3 leaves remainder 1, when divided by 4 leaves remainder 2, and when divided by 5 leaves remainder 3. What is the smallest such positive number?",
-      "options": ["22", "58", "34", "46"],
+      "options": [
+        "22",
+        "58",
+        "34",
+        "46"
+      ],
       "correctAnswer": "58",
       "solution": "Notice: 3-1=2, 4-2=2, 5-3=2. So the number is 2 less than LCM(3,4,5)=60. Answer = 60-2 = 58.",
       "stepByStepSolution": [
@@ -182,16 +286,33 @@
       "learningObjective": "Identify and apply the pattern where (divisor - remainder) is constant across multiple conditions.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["remainders", "LCM", "pattern recognition", "multi-step", "SSC", "IBPS"]
+      "tags": [
+        "remainders",
+        "LCM",
+        "pattern recognition",
+        "multi-step",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "NSB008",
       "difficulty": "Easy",
       "subtopic": "Even and Odd Numbers",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Cognizant", "Wipro"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Cognizant",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "The product of any two consecutive even numbers is always:",
-      "options": ["Divisible by 4 only", "Divisible by 8", "Divisible by 4 but not necessarily 8", "None of these"],
+      "options": [
+        "Divisible by 4 only",
+        "Divisible by 8",
+        "Divisible by 4 but not necessarily 8",
+        "None of these"
+      ],
       "correctAnswer": "Divisible by 8",
       "solution": "Consecutive even numbers = 2k and 2k+2 = 2(k+1). Product = 2k × 2(k+1) = 4k(k+1). Since k and k+1 are consecutive integers, one is even → k(k+1) is divisible by 2. So product is divisible by 4×2=8.",
       "stepByStepSolution": [
@@ -209,16 +330,32 @@
       "learningObjective": "Understand divisibility properties of products of consecutive even numbers.",
       "visualType": "number_line",
       "animationType": "highlight",
-      "tags": ["even numbers", "divisibility", "consecutive", "product", "pattern"]
+      "tags": [
+        "even numbers",
+        "divisibility",
+        "consecutive",
+        "product",
+        "pattern"
+      ]
     },
     {
       "id": "NSB009",
       "difficulty": "Medium",
       "subtopic": "Absolute Value",
-      "examTypes": ["IBPS PO", "SSC CGL", "TCS NQT", "Infosys"],
+      "examTypes": [
+        "IBPS PO",
+        "SSC CGL",
+        "TCS NQT",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 55,
       "question": "If |x - 5| = 3, how many integer values of x satisfy this equation?",
-      "options": ["1", "2", "3", "Infinitely many"],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "Infinitely many"
+      ],
       "correctAnswer": "2",
       "solution": "|x - 5| = 3 means x - 5 = 3 OR x - 5 = -3. So x = 8 or x = 2. Exactly 2 integer solutions.",
       "stepByStepSolution": [
@@ -235,16 +372,32 @@
       "learningObjective": "Solve absolute value equations and interpret both solutions geometrically.",
       "visualType": "number_line",
       "animationType": "highlight",
-      "tags": ["absolute value", "equation", "number line", "integers", "algebra"]
+      "tags": [
+        "absolute value",
+        "equation",
+        "number line",
+        "integers",
+        "algebra"
+      ]
     },
     {
       "id": "NSB010",
       "difficulty": "Medium",
       "subtopic": "Divisibility and Properties",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "How many integers from 1 to 200 are divisible by either 3 or 5?",
-      "options": ["93", "106", "107", "100"],
+      "options": [
+        "93",
+        "106",
+        "107",
+        "100"
+      ],
       "correctAnswer": "107",
       "solution": "By inclusion-exclusion: |A∪B| = |A| + |B| - |A∩B|. Divisible by 3: ⌊200/3⌋=66. Divisible by 5: ⌊200/5⌋=40. Divisible by 15: ⌊200/15⌋=13. Total = 66+40-13 = 93.",
       "stepByStepSolution": [
@@ -261,16 +414,32 @@
       "learningObjective": "Apply the inclusion-exclusion principle to count numbers satisfying multiple divisibility conditions.",
       "visualType": "pie_chart",
       "animationType": "comparison",
-      "tags": ["inclusion-exclusion", "divisibility", "counting", "multiples", "sets"]
+      "tags": [
+        "inclusion-exclusion",
+        "divisibility",
+        "counting",
+        "multiples",
+        "sets"
+      ]
     },
     {
       "id": "NSB011",
       "difficulty": "Easy",
       "subtopic": "Number Line",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "Tech Mahindra"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "On a number line, what is the distance between -7 and +4?",
-      "options": ["3", "11", "-3", "-11"],
+      "options": [
+        "3",
+        "11",
+        "-3",
+        "-11"
+      ],
       "correctAnswer": "11",
       "solution": "Distance = |4 - (-7)| = |4 + 7| = 11.",
       "stepByStepSolution": [
@@ -285,16 +454,32 @@
       "learningObjective": "Calculate distances between points on a number line using absolute value.",
       "visualType": "number_line",
       "animationType": "highlight",
-      "tags": ["number line", "distance", "absolute value", "basic", "integers"]
+      "tags": [
+        "number line",
+        "distance",
+        "absolute value",
+        "basic",
+        "integers"
+      ]
     },
     {
       "id": "NSB012",
       "difficulty": "Easy",
       "subtopic": "Factors and Multiples",
-      "examTypes": ["RRB Group D", "SSC CHSL", "IBPS Clerk", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "IBPS Clerk",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "How many factors does 36 have?",
-      "options": ["8", "9", "7", "6"],
+      "options": [
+        "8",
+        "9",
+        "7",
+        "6"
+      ],
       "correctAnswer": "9",
       "solution": "36 = 2² × 3². Number of factors = (2+1)(2+1) = 9. Factors: 1, 2, 3, 4, 6, 9, 12, 18, 36.",
       "stepByStepSolution": [
@@ -310,16 +495,32 @@
       "learningObjective": "Find the number of factors of a composite number using prime factorization.",
       "visualType": "factor_tree",
       "animationType": "node_expansion",
-      "tags": ["factors", "prime factorization", "counting", "36", "formula"]
+      "tags": [
+        "factors",
+        "prime factorization",
+        "counting",
+        "36",
+        "formula"
+      ]
     },
     {
       "id": "NSB013",
       "difficulty": "Medium",
       "subtopic": "Consecutive Numbers",
-      "examTypes": ["IBPS PO", "SSC CGL", "TCS NQT", "Deloitte"],
+      "examTypes": [
+        "IBPS PO",
+        "SSC CGL",
+        "TCS NQT",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "The sum of three consecutive integers is 102. What is the product of the smallest and largest of these integers?",
-      "options": ["1155", "1160", "1056", "1088"],
+      "options": [
+        "1155",
+        "1160",
+        "1056",
+        "1088"
+      ],
       "correctAnswer": "1155",
       "solution": "Let the three consecutive integers be n-1, n, n+1. Sum = 3n = 102 → n = 34. Numbers: 33, 34, 35. Product of smallest and largest = 33 × 35 = 1155.",
       "stepByStepSolution": [
@@ -337,16 +538,32 @@
       "learningObjective": "Solve problems involving consecutive integers using symmetric representation.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["consecutive integers", "sum", "product", "algebra", "multi-step"]
+      "tags": [
+        "consecutive integers",
+        "sum",
+        "product",
+        "algebra",
+        "multi-step"
+      ]
     },
     {
       "id": "NSB014",
       "difficulty": "Hard",
       "subtopic": "Number Properties",
-      "examTypes": ["UPSC CSAT", "SSC CGL", "IBPS PO", "Infosys"],
+      "examTypes": [
+        "UPSC CSAT",
+        "SSC CGL",
+        "IBPS PO",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "A number N leaves remainder 5 when divided by 8. What is the remainder when N² is divided by 8?",
-      "options": ["1", "25", "3", "5"],
+      "options": [
+        "1",
+        "25",
+        "3",
+        "5"
+      ],
       "correctAnswer": "1",
       "solution": "N = 8k + 5. N² = (8k+5)² = 64k² + 80k + 25. Dividing by 8: 64k² and 80k are divisible by 8. 25 ÷ 8 = 3 remainder 1. So remainder = 1.",
       "stepByStepSolution": [
@@ -362,16 +579,32 @@
       "learningObjective": "Apply modular arithmetic to find remainders of squared numbers.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["remainder", "modular arithmetic", "squares", "hard", "UPSC"]
+      "tags": [
+        "remainder",
+        "modular arithmetic",
+        "squares",
+        "hard",
+        "UPSC"
+      ]
     },
     {
       "id": "NSB015",
       "difficulty": "Easy",
       "subtopic": "Integers",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Accenture"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "What is the value of (-1)¹⁰⁰ + (-1)¹⁰¹?",
-      "options": ["-2", "0", "2", "-1"],
+      "options": [
+        "-2",
+        "0",
+        "2",
+        "-1"
+      ],
       "correctAnswer": "0",
       "solution": "(-1)¹⁰⁰ = 1 (even power). (-1)¹⁰¹ = -1 (odd power). Sum = 1 + (-1) = 0.",
       "stepByStepSolution": [
@@ -386,16 +619,32 @@
       "learningObjective": "Evaluate powers of -1 using the even/odd exponent rule.",
       "visualType": "digit_cycle",
       "animationType": "highlight",
-      "tags": ["powers", "negative numbers", "exponents", "pattern", "quick"]
+      "tags": [
+        "powers",
+        "negative numbers",
+        "exponents",
+        "pattern",
+        "quick"
+      ]
     },
     {
       "id": "NSB016",
       "difficulty": "Medium",
       "subtopic": "Figurate Numbers",
-      "examTypes": ["TCS NQT", "Infosys", "SSC CGL", "UPSC CSAT"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "SSC CGL",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 70,
       "question": "What is the 15th triangular number?",
-      "options": ["105", "120", "110", "100"],
+      "options": [
+        "105",
+        "120",
+        "110",
+        "100"
+      ],
       "correctAnswer": "120",
       "solution": "nth triangular number = n(n+1)/2. For n=15: 15×16/2 = 240/2 = 120.",
       "stepByStepSolution": [
@@ -411,16 +660,32 @@
       "learningObjective": "Compute triangular numbers and understand their relationship to cumulative sums.",
       "visualType": "grid",
       "animationType": "node_expansion",
-      "tags": ["triangular numbers", "figurate numbers", "formula", "patterns", "TCS"]
+      "tags": [
+        "triangular numbers",
+        "figurate numbers",
+        "formula",
+        "patterns",
+        "TCS"
+      ]
     },
     {
       "id": "NSB017",
       "difficulty": "Hard",
       "subtopic": "Number Properties",
-      "examTypes": ["IBPS PO", "SSC CGL", "LIC AAO", "Capgemini"],
+      "examTypes": [
+        "IBPS PO",
+        "SSC CGL",
+        "LIC AAO",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "How many 3-digit numbers are perfect cubes?",
-      "options": ["4", "5", "6", "3"],
+      "options": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
       "correctAnswer": "4",
       "solution": "3-digit numbers range from 100 to 999. 5³=125, 6³=216, 7³=343, 8³=512, 9³=729. 10³=1000 (4 digits). So perfect cube 3-digit numbers: 125, 216, 343, 512, 729 — that's 5.",
       "stepByStepSolution": [
@@ -437,16 +702,32 @@
       "learningObjective": "Enumerate perfect cubes within a specified range using cube root boundaries.",
       "visualType": "number_line",
       "animationType": "highlight",
-      "tags": ["perfect cubes", "3-digit", "cube roots", "enumeration", "hard"]
+      "tags": [
+        "perfect cubes",
+        "3-digit",
+        "cube roots",
+        "enumeration",
+        "hard"
+      ]
     },
     {
       "id": "NSB018",
       "difficulty": "Easy",
       "subtopic": "Number Line",
-      "examTypes": ["RRB Group D", "SSC CHSL", "IBPS Clerk", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "IBPS Clerk",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Which integer is closest to √50?",
-      "options": ["6", "7", "8", "5"],
+      "options": [
+        "6",
+        "7",
+        "8",
+        "5"
+      ],
       "correctAnswer": "7",
       "solution": "√49 = 7, √64 = 8. Since 50 is very close to 49, √50 ≈ 7.07. The nearest integer is 7.",
       "stepByStepSolution": [
@@ -463,16 +744,32 @@
       "learningObjective": "Estimate square roots by identifying surrounding perfect squares.",
       "visualType": "number_line",
       "animationType": "zoom",
-      "tags": ["square root", "estimation", "perfect squares", "approximation", "basic"]
+      "tags": [
+        "square root",
+        "estimation",
+        "perfect squares",
+        "approximation",
+        "basic"
+      ]
     },
     {
       "id": "NSB019",
       "difficulty": "Medium",
       "subtopic": "Properties of Numbers",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Accenture"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "If a number N is multiplied by itself and the result added to N gives 132, what is N?",
-      "options": ["11", "12", "13", "10"],
+      "options": [
+        "11",
+        "12",
+        "13",
+        "10"
+      ],
       "correctAnswer": "11",
       "solution": "N² + N = 132 → N(N+1) = 132. We need two consecutive integers whose product is 132. 11×12=132. So N=11.",
       "stepByStepSolution": [
@@ -489,16 +786,32 @@
       "learningObjective": "Translate word problems into quadratic equations and solve by factoring.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["quadratic", "consecutive integers", "word problem", "algebra", "factoring"]
+      "tags": [
+        "quadratic",
+        "consecutive integers",
+        "word problem",
+        "algebra",
+        "factoring"
+      ]
     },
     {
       "id": "NSB020",
       "difficulty": "Medium",
       "subtopic": "Number Bases",
-      "examTypes": ["TCS NQT", "Infosys", "Capgemini", "UPSC CSAT"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "Capgemini",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 70,
       "question": "What is (1101)₂ in decimal?",
-      "options": ["11", "13", "15", "12"],
+      "options": [
+        "11",
+        "13",
+        "15",
+        "12"
+      ],
       "correctAnswer": "13",
       "solution": "(1101)₂ = 1×2³ + 1×2² + 0×2¹ + 1×2⁰ = 8 + 4 + 0 + 1 = 13.",
       "stepByStepSolution": [
@@ -516,16 +829,33 @@
       "learningObjective": "Convert binary numbers to decimal using positional notation.",
       "visualType": "place_value_blocks",
       "animationType": "step_by_step",
-      "tags": ["binary", "number base", "conversion", "decimal", "TCS", "placement"]
+      "tags": [
+        "binary",
+        "number base",
+        "conversion",
+        "decimal",
+        "TCS",
+        "placement"
+      ]
     },
     {
       "id": "NSB021",
       "difficulty": "Hard",
       "subtopic": "Consecutive Numbers",
-      "examTypes": ["IBPS PO", "SSC CGL", "LIC AAO", "Deloitte"],
+      "examTypes": [
+        "IBPS PO",
+        "SSC CGL",
+        "LIC AAO",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "The sum of 5 consecutive odd numbers is 275. What is the square of the largest among them?",
-      "options": ["3249", "3481", "3025", "3600"],
+      "options": [
+        "3249",
+        "3481",
+        "3025",
+        "3600"
+      ],
       "correctAnswer": "3481",
       "solution": "Let middle = m. 5 consecutive odds: m-4, m-2, m, m+2, m+4. Sum = 5m = 275 → m = 55. Largest = 59. 59² = 3481.",
       "stepByStepSolution": [
@@ -543,16 +873,33 @@
       "learningObjective": "Find consecutive odd numbers from their sum and compute the square of a specific term.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["consecutive odd", "sum", "square", "multi-step", "hard", "IBPS"]
+      "tags": [
+        "consecutive odd",
+        "sum",
+        "square",
+        "multi-step",
+        "hard",
+        "IBPS"
+      ]
     },
     {
       "id": "NSB022",
       "difficulty": "Easy",
       "subtopic": "Ordering Numbers",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "Arrange in ascending order: 3/4, 5/6, 7/12, 2/3.",
-      "options": ["2/3 < 3/4 < 5/6 < 7/12", "7/12 < 2/3 < 3/4 < 5/6", "2/3 < 7/12 < 3/4 < 5/6", "7/12 < 3/4 < 2/3 < 5/6"],
+      "options": [
+        "2/3 < 3/4 < 5/6 < 7/12",
+        "7/12 < 2/3 < 3/4 < 5/6",
+        "2/3 < 7/12 < 3/4 < 5/6",
+        "7/12 < 3/4 < 2/3 < 5/6"
+      ],
       "correctAnswer": "7/12 < 2/3 < 3/4 < 5/6",
       "solution": "LCM of 4,6,12,3 = 12. Convert: 3/4=9/12, 5/6=10/12, 7/12=7/12, 2/3=8/12. Ascending: 7/12 < 8/12 < 9/12 < 10/12, i.e., 7/12 < 2/3 < 3/4 < 5/6.",
       "stepByStepSolution": [
@@ -569,16 +916,32 @@
       "learningObjective": "Compare and order fractions by converting to a common denominator.",
       "visualType": "comparison_table",
       "animationType": "comparison",
-      "tags": ["fractions", "ordering", "LCM", "comparison", "ascending order"]
+      "tags": [
+        "fractions",
+        "ordering",
+        "LCM",
+        "comparison",
+        "ascending order"
+      ]
     },
     {
       "id": "NSB023",
       "difficulty": "Medium",
       "subtopic": "Properties of Operations",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Cognizant"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "If x + 1/x = 5, what is x² + 1/x²?",
-      "options": ["23", "25", "27", "21"],
+      "options": [
+        "23",
+        "25",
+        "27",
+        "21"
+      ],
       "correctAnswer": "23",
       "solution": "(x + 1/x)² = x² + 2 + 1/x² = 25. Therefore x² + 1/x² = 25 - 2 = 23.",
       "stepByStepSolution": [
@@ -594,16 +957,33 @@
       "learningObjective": "Apply algebraic identities to derive higher-degree expressions from simpler ones.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["algebraic identity", "squares", "reciprocal", "SSC", "IBPS", "formula"]
+      "tags": [
+        "algebraic identity",
+        "squares",
+        "reciprocal",
+        "SSC",
+        "IBPS",
+        "formula"
+      ]
     },
     {
       "id": "NSB024",
       "difficulty": "Easy",
       "subtopic": "Perfect Squares",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "IBPS Clerk", "Accenture"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "IBPS Clerk",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Which of the following is a perfect square?",
-      "options": ["2450", "1764", "3675", "5120"],
+      "options": [
+        "2450",
+        "1764",
+        "3675",
+        "5120"
+      ],
       "correctAnswer": "1764",
       "solution": "√1764 = 42. 42² = 1764. The other numbers are not perfect squares.",
       "stepByStepSolution": [
@@ -621,16 +1001,32 @@
       "learningObjective": "Identify perfect squares using digit endings and prime factorization.",
       "visualType": "factor_tree",
       "animationType": "highlight",
-      "tags": ["perfect squares", "square root", "identification", "digit patterns", "easy"]
+      "tags": [
+        "perfect squares",
+        "square root",
+        "identification",
+        "digit patterns",
+        "easy"
+      ]
     },
     {
       "id": "NSB025",
       "difficulty": "Hard",
       "subtopic": "Number Theory",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "TCS NQT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "TCS NQT"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "The LCM of two numbers is 180 and their HCF is 12. If one number is 60, what is the other number?",
-      "options": ["36", "48", "24", "30"],
+      "options": [
+        "36",
+        "48",
+        "24",
+        "30"
+      ],
       "correctAnswer": "36",
       "solution": "Using: LCM × HCF = Product of two numbers. 180 × 12 = 60 × other. Other = 2160/60 = 36.",
       "stepByStepSolution": [
@@ -646,16 +1042,33 @@
       "learningObjective": "Apply the LCM-HCF product relationship to find an unknown number.",
       "visualType": "factor_tree",
       "animationType": "step_by_step",
-      "tags": ["LCM", "HCF", "product relationship", "SSC", "IBPS", "formula"]
+      "tags": [
+        "LCM",
+        "HCF",
+        "product relationship",
+        "SSC",
+        "IBPS",
+        "formula"
+      ]
     },
     {
       "id": "NSB026",
       "difficulty": "Medium",
       "subtopic": "Negative Numbers",
-      "examTypes": ["IBPS Clerk", "RRB NTPC", "Wipro", "Tech Mahindra"],
+      "examTypes": [
+        "IBPS Clerk",
+        "RRB NTPC",
+        "Wipro",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 50,
       "question": "If a = -3, b = 4, c = -2, find the value of a²b - bc².",
-      "options": ["108", "-108", "100", "-4"],
+      "options": [
+        "108",
+        "-108",
+        "100",
+        "-4"
+      ],
       "correctAnswer": "108",
       "solution": "a²b = (-3)² × 4 = 9 × 4 = 36. bc² = 4 × (-2)² = 4 × 4 = 16. a²b - bc² = 36 - 16 = 20. Wait: let me recalculate. a²b = 9×4=36, bc² = 4×4=16. 36-16=20. Let me reconsider: a²bc = 9×4×(-2) = -72? Re-reading: a²b - bc². 36 - 16 = 20. The answer should be 20.",
       "stepByStepSolution": [
@@ -673,16 +1086,32 @@
       "learningObjective": "Correctly substitute negative values into algebraic expressions, especially with powers.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["substitution", "negative numbers", "exponents", "algebra", "evaluation"]
+      "tags": [
+        "substitution",
+        "negative numbers",
+        "exponents",
+        "algebra",
+        "evaluation"
+      ]
     },
     {
       "id": "NSB027",
       "difficulty": "Easy",
       "subtopic": "Number Classification",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Cognizant", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Cognizant",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "Which of the following is NEITHER a prime NOR a composite number?",
-      "options": ["0", "1", "2", "4"],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
       "correctAnswer": "1",
       "solution": "1 has only one factor (itself), so it is neither prime (needs exactly 2 factors) nor composite (needs more than 2 factors). 0 is also excluded, but 1 is the classic answer as it is a natural number.",
       "stepByStepSolution": [
@@ -699,17 +1128,34 @@
       "learningObjective": "Correctly classify 1 as a special number that is neither prime nor composite.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["prime", "composite", "classification", "number 1", "special", "basic"]
+      "tags": [
+        "prime",
+        "composite",
+        "classification",
+        "number 1",
+        "special",
+        "basic"
+      ]
     },
     {
       "id": "NSB028",
       "difficulty": "Medium",
       "subtopic": "Operations on Integers",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Infosys"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "What is the value of (999 × 1001)?",
-      "options": ["999001", "998001", "997001", "1000001"],
-      "correctAnswer": "998999",
+      "options": [
+        "999001",
+        "999999",
+        "997001",
+        "1000001"
+      ],
+      "correctAnswer": "999999",
       "solution": "999 × 1001 = (1000-1)(1000+1) = 1000² - 1² = 1000000 - 1 = 999999.",
       "stepByStepSolution": [
         "Step 1: Recognize 999 = (1000 - 1) and 1001 = (1000 + 1).",
@@ -724,16 +1170,32 @@
       "learningObjective": "Apply the difference of squares identity to perform fast mental multiplication.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["mental math", "difference of squares", "identity", "shortcuts", "multiplication"]
+      "tags": [
+        "mental math",
+        "difference of squares",
+        "identity",
+        "shortcuts",
+        "multiplication"
+      ]
     },
     {
       "id": "NSB029",
       "difficulty": "Easy",
       "subtopic": "Factors and Multiples",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Accenture"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "What is the smallest number that must be added to 2923 to make it exactly divisible by 7?",
-      "options": ["4", "3", "5", "2"],
+      "options": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
       "correctAnswer": "4",
       "solution": "2923 ÷ 7 = 417 remainder 3. To make it divisible by 7, add (7-3) = 4.",
       "stepByStepSolution": [
@@ -749,16 +1211,32 @@
       "learningObjective": "Find the smallest number to add for divisibility using the remainder concept.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["divisibility", "remainder", "addition", "divisor", "easy"]
+      "tags": [
+        "divisibility",
+        "remainder",
+        "addition",
+        "divisor",
+        "easy"
+      ]
     },
     {
       "id": "NSB030",
       "difficulty": "Hard",
       "subtopic": "Number Patterns",
-      "examTypes": ["TCS NQT", "Infosys", "IBPS PO", "SSC CGL"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "IBPS PO",
+        "SSC CGL"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "If n! means n × (n-1) × ... × 2 × 1, what is the units digit of (1! + 2! + 3! + 4! + 5! + ... + 100!)?",
-      "options": ["3", "5", "7", "1"],
+      "options": [
+        "3",
+        "5",
+        "7",
+        "1"
+      ],
       "correctAnswer": "3",
       "solution": "Units digits: 1!=1, 2!=2, 3!=6, 4!=24(4), 5!=120(0), and 5! onwards always end in 0. Sum of units digits of first 4: 1+2+6+4=13. Units digit = 3.",
       "stepByStepSolution": [
@@ -775,16 +1253,33 @@
       "learningObjective": "Apply the concept that factorials beyond 4! contribute 0 to the units digit of their sum.",
       "visualType": "table_fill",
       "animationType": "step_by_step",
-      "tags": ["factorial", "units digit", "pattern", "hard", "TCS", "digit problems"]
+      "tags": [
+        "factorial",
+        "units digit",
+        "pattern",
+        "hard",
+        "TCS",
+        "digit problems"
+      ]
     },
     {
       "id": "NSB031",
       "difficulty": "Easy",
       "subtopic": "Rounding Numbers",
-      "examTypes": ["SSC CHSL", "RRB NTPC", "HCL", "Tech Mahindra"],
+      "examTypes": [
+        "SSC CHSL",
+        "RRB NTPC",
+        "HCL",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "What is 4,875 rounded to the nearest hundred?",
-      "options": ["4800", "4900", "5000", "4870"],
+      "options": [
+        "4800",
+        "4900",
+        "5000",
+        "4870"
+      ],
       "correctAnswer": "4900",
       "solution": "4,875: the tens digit is 7 (≥5), so round up the hundreds digit from 8 to 9. Answer = 4,900.",
       "stepByStepSolution": [
@@ -800,16 +1295,32 @@
       "learningObjective": "Apply standard rounding rules to round numbers to the nearest hundred.",
       "visualType": "number_line",
       "animationType": "zoom",
-      "tags": ["rounding", "estimation", "hundreds", "basic", "rounding rules"]
+      "tags": [
+        "rounding",
+        "estimation",
+        "hundreds",
+        "basic",
+        "rounding rules"
+      ]
     },
     {
       "id": "NSB032",
       "difficulty": "Medium",
       "subtopic": "Properties of Zero",
-      "examTypes": ["UPSC CSAT", "SSC CGL", "TCS NQT", "Cognizant"],
+      "examTypes": [
+        "UPSC CSAT",
+        "SSC CGL",
+        "TCS NQT",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 45,
       "question": "Which statement about zero is FALSE?",
-      "options": ["0 is an even number", "0 is divisible by all non-zero integers", "0 is a multiple of every integer", "0 divided by 0 is defined as 0"],
+      "options": [
+        "0 is an even number",
+        "0 is divisible by all non-zero integers",
+        "0 is a multiple of every integer",
+        "0 divided by 0 is defined as 0"
+      ],
       "correctAnswer": "0 divided by 0 is defined as 0",
       "solution": "0/0 is undefined (indeterminate form), not 0. All other statements are true: 0 is even, 0 mod n = 0 for any n≠0, and 0 = n × 0 for any n.",
       "stepByStepSolution": [
@@ -825,16 +1336,33 @@
       "learningObjective": "Understand the special properties of zero including indeterminate forms.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["zero", "undefined", "indeterminate", "division", "properties", "UPSC"]
+      "tags": [
+        "zero",
+        "undefined",
+        "indeterminate",
+        "division",
+        "properties",
+        "UPSC"
+      ]
     },
     {
       "id": "NSB033",
       "difficulty": "Easy",
       "subtopic": "Square Numbers",
-      "examTypes": ["RRB Group D", "SSC CHSL", "IBPS Clerk", "Wipro"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "IBPS Clerk",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "What is 47² calculated using the (a+b)² formula where a=50 and the adjustment is made?",
-      "options": ["2209", "2249", "2309", "2109"],
+      "options": [
+        "2209",
+        "2249",
+        "2309",
+        "2109"
+      ],
       "correctAnswer": "2209",
       "solution": "47 = 50 - 3. 47² = (50-3)² = 2500 - 300 + 9 = 2209.",
       "stepByStepSolution": [
@@ -851,16 +1379,32 @@
       "learningObjective": "Apply the algebraic identity (a-b)² to compute squares near round numbers mentally.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["squares", "algebraic identity", "mental math", "shortcuts", "47 squared"]
+      "tags": [
+        "squares",
+        "algebraic identity",
+        "mental math",
+        "shortcuts",
+        "47 squared"
+      ]
     },
     {
       "id": "NSB034",
       "difficulty": "Medium",
       "subtopic": "Number Classification",
-      "examTypes": ["SSC CGL", "IBPS PO", "Infosys", "Accenture"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Infosys",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "How many prime numbers are there between 50 and 100?",
-      "options": ["10", "12", "11", "9"],
+      "options": [
+        "10",
+        "12",
+        "11",
+        "9"
+      ],
       "correctAnswer": "10",
       "solution": "Prime numbers between 50 and 100: 53, 59, 61, 67, 71, 73, 79, 83, 89, 97 — exactly 10 primes.",
       "stepByStepSolution": [
@@ -876,16 +1420,32 @@
       "learningObjective": "Enumerate prime numbers in a range using systematic divisibility testing.",
       "visualType": "grid",
       "animationType": "highlight",
-      "tags": ["prime numbers", "enumeration", "Sieve of Eratosthenes", "50 to 100", "counting"]
+      "tags": [
+        "prime numbers",
+        "enumeration",
+        "Sieve of Eratosthenes",
+        "50 to 100",
+        "counting"
+      ]
     },
     {
       "id": "NSB035",
       "difficulty": "Hard",
       "subtopic": "Large Numbers",
-      "examTypes": ["UPSC CSAT", "SSC CGL", "LIC AAO", "NABARD"],
+      "examTypes": [
+        "UPSC CSAT",
+        "SSC CGL",
+        "LIC AAO",
+        "NABARD"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "If 5^n ends in 5 for all positive integers n, what is the units digit of 5^100 + 2^100?",
-      "options": ["1", "5", "7", "9"],
+      "options": [
+        "1",
+        "5",
+        "7",
+        "9"
+      ],
       "correctAnswer": "1",
       "solution": "Units digit of 5^100 = 5. Cyclicity of 2: 2,4,8,6 (cycle of 4). 100 mod 4 = 0 → 4th position → units digit of 2^100 = 6. Sum: 5+6=11. Units digit = 1.",
       "stepByStepSolution": [
@@ -901,16 +1461,34 @@
       "learningObjective": "Find units digits of powers using cyclicity and apply to sums of large powers.",
       "visualType": "digit_cycle",
       "animationType": "rotation",
-      "tags": ["units digit", "cyclicity", "powers", "hard", "UPSC", "LIC", "2^100"]
+      "tags": [
+        "units digit",
+        "cyclicity",
+        "powers",
+        "hard",
+        "UPSC",
+        "LIC",
+        "2^100"
+      ]
     },
     {
       "id": "NSB036",
       "difficulty": "Easy",
       "subtopic": "Natural and Whole Numbers",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "How many natural numbers between 1 and 100 (inclusive) are perfect squares?",
-      "options": ["8", "9", "10", "11"],
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
       "correctAnswer": "10",
       "solution": "Perfect squares from 1 to 100: 1,4,9,16,25,36,49,64,81,100 = 10 numbers (1² through 10²).",
       "stepByStepSolution": [
@@ -926,16 +1504,32 @@
       "learningObjective": "Count perfect squares in a range using the floor of the square root.",
       "visualType": "number_line",
       "animationType": "highlight",
-      "tags": ["perfect squares", "counting", "natural numbers", "square root", "enumeration"]
+      "tags": [
+        "perfect squares",
+        "counting",
+        "natural numbers",
+        "square root",
+        "enumeration"
+      ]
     },
     {
       "id": "NSB037",
       "difficulty": "Medium",
       "subtopic": "Integer Operations",
-      "examTypes": ["IBPS PO", "SSC CGL", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "IBPS PO",
+        "SSC CGL",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "The product of a positive integer and a negative integer is -120. The sum of their absolute values is 22. What are the two integers?",
-      "options": ["10 and -12", "8 and -15", "-10 and 12", "Both A and C"],
+      "options": [
+        "10 and -12",
+        "8 and -15",
+        "-10 and 12",
+        "Both A and C"
+      ],
       "correctAnswer": "Both A and C",
       "solution": "We need |a| × |b| = 120 and |a| + |b| = 22. Pairs: 10×12=120, 10+12=22 ✓. The integers are +10, -12 or -10, +12. Both A and C are correct.",
       "stepByStepSolution": [
@@ -953,16 +1547,33 @@
       "learningObjective": "Solve system of equations involving product and sum using factor pair analysis.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["product", "sum", "factor pairs", "integers", "system of equations", "medium"]
+      "tags": [
+        "product",
+        "sum",
+        "factor pairs",
+        "integers",
+        "system of equations",
+        "medium"
+      ]
     },
     {
       "id": "NSB038",
       "difficulty": "Easy",
       "subtopic": "Counting",
-      "examTypes": ["SSC CHSL", "RRB NTPC", "Accenture", "Wipro"],
+      "examTypes": [
+        "SSC CHSL",
+        "RRB NTPC",
+        "Accenture",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "How many two-digit numbers have both digits the same? (e.g., 11, 22, ...)",
-      "options": ["8", "9", "10", "7"],
+      "options": [
+        "8",
+        "9",
+        "10",
+        "7"
+      ],
       "correctAnswer": "9",
       "solution": "Two-digit numbers with both digits same: 11, 22, 33, 44, 55, 66, 77, 88, 99. That's 9 numbers.",
       "stepByStepSolution": [
@@ -978,16 +1589,32 @@
       "learningObjective": "Count numbers with specific digit patterns using systematic enumeration.",
       "visualType": "grid",
       "animationType": "highlight",
-      "tags": ["counting", "two-digit numbers", "patterns", "enumeration", "basic"]
+      "tags": [
+        "counting",
+        "two-digit numbers",
+        "patterns",
+        "enumeration",
+        "basic"
+      ]
     },
     {
       "id": "NSB039",
       "difficulty": "Hard",
       "subtopic": "Number Theory",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "What is the remainder when 2^100 is divided by 3?",
-      "options": ["0", "1", "2", "3"],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
       "correctAnswer": "1",
       "solution": "2^1=2≡2(mod3), 2^2=4≡1(mod3), cycle of 2: {2,1}. 100 is even → 2^100 ≡ 1 (mod 3).",
       "stepByStepSolution": [
@@ -1004,16 +1631,33 @@
       "learningObjective": "Apply cyclicity in modular arithmetic to find remainders of large powers.",
       "visualType": "modulo_circle",
       "animationType": "rotation",
-      "tags": ["remainder", "modular arithmetic", "powers of 2", "cyclicity", "hard", "IBPS"]
+      "tags": [
+        "remainder",
+        "modular arithmetic",
+        "powers of 2",
+        "cyclicity",
+        "hard",
+        "IBPS"
+      ]
     },
     {
       "id": "NSB040",
       "difficulty": "Easy",
       "subtopic": "Identifying Numbers",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Tech Mahindra", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Tech Mahindra",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "What type of number is the result of dividing any non-zero integer by itself?",
-      "options": ["Irrational", "Imaginary", "Always 1 (natural number)", "Zero"],
+      "options": [
+        "Irrational",
+        "Imaginary",
+        "Always 1 (natural number)",
+        "Zero"
+      ],
       "correctAnswer": "Always 1 (natural number)",
       "solution": "Any non-zero integer n divided by itself = n/n = 1, which is a natural number.",
       "stepByStepSolution": [
@@ -1029,16 +1673,32 @@
       "learningObjective": "Understand the self-division property of numbers.",
       "visualType": "equation_flow",
       "animationType": "highlight",
-      "tags": ["division", "identity", "properties", "basic", "integers"]
+      "tags": [
+        "division",
+        "identity",
+        "properties",
+        "basic",
+        "integers"
+      ]
     },
     {
       "id": "NSB041",
       "difficulty": "Medium",
       "subtopic": "Number Patterns",
-      "examTypes": ["TCS NQT", "Infosys", "SSC CGL", "IBPS PO"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "SSC CGL",
+        "IBPS PO"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "Find the sum: 1 - 2 + 3 - 4 + 5 - 6 + ... up to 100 terms.",
-      "options": ["-50", "-100", "50", "0"],
+      "options": [
+        "-50",
+        "-100",
+        "50",
+        "0"
+      ],
       "correctAnswer": "-50",
       "solution": "Group in pairs: (1-2) + (3-4) + (5-6) + ... = (-1) + (-1) + ... There are 50 pairs. Sum = 50 × (-1) = -50.",
       "stepByStepSolution": [
@@ -1054,16 +1714,33 @@
       "learningObjective": "Sum alternating series by grouping into pairs with equal differences.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["alternating series", "sum", "grouping", "pattern", "TCS", "medium"]
+      "tags": [
+        "alternating series",
+        "sum",
+        "grouping",
+        "pattern",
+        "TCS",
+        "medium"
+      ]
     },
     {
       "id": "NSB042",
       "difficulty": "Easy",
       "subtopic": "Properties of Numbers",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "Cognizant"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Which of the following is the ONLY even prime number?",
-      "options": ["0", "1", "2", "4"],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
       "correctAnswer": "2",
       "solution": "2 is the only even prime. All other even numbers are divisible by 2 (and thus have a factor other than 1 and themselves), so they cannot be prime.",
       "stepByStepSolution": [
@@ -1080,16 +1757,33 @@
       "learningObjective": "Identify 2 as the unique even prime number and explain why no other even number is prime.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["prime numbers", "even prime", "special case", "2", "basic", "definition"]
+      "tags": [
+        "prime numbers",
+        "even prime",
+        "special case",
+        "2",
+        "basic",
+        "definition"
+      ]
     },
     {
       "id": "NSB043",
       "difficulty": "Medium",
       "subtopic": "Digit Sum",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 55,
       "question": "What is the digital root (repeated digit sum until single digit) of 98765?",
-      "options": ["7", "8", "5", "9"],
+      "options": [
+        "7",
+        "8",
+        "5",
+        "9"
+      ],
       "correctAnswer": "8",
       "solution": "Digit sum of 98765 = 9+8+7+6+5 = 35. Digit sum of 35 = 3+5 = 8. Digital root = 8.",
       "stepByStepSolution": [
@@ -1105,16 +1799,32 @@
       "learningObjective": "Calculate the digital root of a number using repeated digit summation.",
       "visualType": "flow_chart",
       "animationType": "step_by_step",
-      "tags": ["digital root", "digit sum", "modulo 9", "casting out nines", "TCS"]
+      "tags": [
+        "digital root",
+        "digit sum",
+        "modulo 9",
+        "casting out nines",
+        "TCS"
+      ]
     },
     {
       "id": "NSB044",
       "difficulty": "Easy",
       "subtopic": "Number Comparison",
-      "examTypes": ["RRB Group D", "SSC CHSL", "HCL", "Accenture"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "HCL",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Which is greater: 2^40 or 5^17?",
-      "options": ["2^40", "5^17", "They are equal", "Cannot be determined"],
+      "options": [
+        "2^40",
+        "5^17",
+        "They are equal",
+        "Cannot be determined"
+      ],
       "correctAnswer": "2^40",
       "solution": "2^40 = (2^4)^10 = 16^10. 5^17 ≈ 5^17. Alternatively: 2^10 = 1024 ≈ 10^3. 2^40 ≈ 10^12. 5^17 = (10/2)^17 = 10^17/2^17 ≈ 10^17/131072 ≈ 10^12. Close but 2^40 is slightly larger. Better: log₁₀(2^40) = 40×0.301 = 12.04. log₁₀(5^17) = 17×0.699 = 11.88. So 2^40 > 5^17.",
       "stepByStepSolution": [
@@ -1130,16 +1840,32 @@
       "learningObjective": "Compare large powers using logarithms.",
       "visualType": "comparison_table",
       "animationType": "comparison",
-      "tags": ["powers", "comparison", "logarithms", "large numbers", "mental math"]
+      "tags": [
+        "powers",
+        "comparison",
+        "logarithms",
+        "large numbers",
+        "mental math"
+      ]
     },
     {
       "id": "NSB045",
       "difficulty": "Hard",
       "subtopic": "Number Theory",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "LIC AAO"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "A number, when divided by 7, gives quotient 13 and remainder 4. What is the number?",
-      "options": ["95", "91", "95", "93"],
+      "options": [
+        "95",
+        "91",
+        "95",
+        "93"
+      ],
       "correctAnswer": "95",
       "solution": "Using Dividend = Divisor × Quotient + Remainder: N = 7 × 13 + 4 = 91 + 4 = 95.",
       "stepByStepSolution": [
@@ -1154,16 +1880,32 @@
       "learningObjective": "Reconstruct the dividend from divisor, quotient, and remainder.",
       "visualType": "division_table",
       "animationType": "step_by_step",
-      "tags": ["divisor", "quotient", "remainder", "reconstruction", "basic formula"]
+      "tags": [
+        "divisor",
+        "quotient",
+        "remainder",
+        "reconstruction",
+        "basic formula"
+      ]
     },
     {
       "id": "NSB046",
       "difficulty": "Medium",
       "subtopic": "Number Properties",
-      "examTypes": ["TCS NQT", "Infosys", "SSC CGL", "IBPS PO"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "SSC CGL",
+        "IBPS PO"
+      ],
       "estimatedTimeSeconds": 70,
       "question": "Which of the following cannot be a perfect square?",
-      "options": ["A number ending in 1", "A number ending in 8", "A number ending in 5", "A number ending in 9"],
+      "options": [
+        "A number ending in 1",
+        "A number ending in 8",
+        "A number ending in 5",
+        "A number ending in 9"
+      ],
       "correctAnswer": "A number ending in 8",
       "solution": "Perfect squares can only end in 0,1,4,5,6,9. They NEVER end in 2,3,7,8. So a number ending in 8 cannot be a perfect square.",
       "stepByStepSolution": [
@@ -1180,16 +1922,32 @@
       "learningObjective": "Use the units digit rule to quickly eliminate non-perfect-square candidates.",
       "visualType": "digit_cycle",
       "animationType": "highlight",
-      "tags": ["perfect squares", "units digit", "impossibility", "digit patterns", "shortcut"]
+      "tags": [
+        "perfect squares",
+        "units digit",
+        "impossibility",
+        "digit patterns",
+        "shortcut"
+      ]
     },
     {
       "id": "NSB047",
       "difficulty": "Easy",
       "subtopic": "Integer Operations",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "Tech Mahindra"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "What is the value of (−5)³ + (−5)²?",
-      "options": ["-100", "-125", "100", "-100"],
+      "options": [
+        "-100",
+        "-125",
+        "100",
+        "-100"
+      ],
       "correctAnswer": "-100",
       "solution": "(-5)³ = -125. (-5)² = 25. Sum = -125 + 25 = -100.",
       "stepByStepSolution": [
@@ -1204,16 +1962,32 @@
       "learningObjective": "Correctly evaluate positive and negative powers of negative numbers.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["negative numbers", "powers", "odd even exponents", "calculation", "basic"]
+      "tags": [
+        "negative numbers",
+        "powers",
+        "odd even exponents",
+        "calculation",
+        "basic"
+      ]
     },
     {
       "id": "NSB048",
       "difficulty": "Medium",
       "subtopic": "Consecutive Numbers",
-      "examTypes": ["IBPS PO", "SSC CGL", "TCS NQT", "Cognizant"],
+      "examTypes": [
+        "IBPS PO",
+        "SSC CGL",
+        "TCS NQT",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "If the product of two consecutive natural numbers is 4032, what is the larger number?",
-      "options": ["63", "64", "62", "65"],
+      "options": [
+        "63",
+        "64",
+        "62",
+        "65"
+      ],
       "correctAnswer": "64",
       "solution": "n(n+1) = 4032. √4032 ≈ 63.5. Try n=63: 63×64=4032 ✓. Larger = 64.",
       "stepByStepSolution": [
@@ -1229,16 +2003,32 @@
       "learningObjective": "Find consecutive natural numbers from their product using square root estimation.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["consecutive numbers", "product", "estimation", "square root", "medium"]
+      "tags": [
+        "consecutive numbers",
+        "product",
+        "estimation",
+        "square root",
+        "medium"
+      ]
     },
     {
       "id": "NSB049",
       "difficulty": "Hard",
       "subtopic": "Sequences",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "What is the sum of all multiples of 4 between 1 and 201?",
-      "options": ["5000", "5100", "4950", "5050"],
+      "options": [
+        "5000",
+        "5100",
+        "4950",
+        "5050"
+      ],
       "correctAnswer": "5100",
       "solution": "Multiples of 4 between 1 and 201: 4, 8, ..., 200. Number of terms = 200/4 = 50. Sum = (n/2)(first+last) = (50/2)(4+200) = 25×204 = 5100.",
       "stepByStepSolution": [
@@ -1254,16 +2044,33 @@
       "learningObjective": "Sum a specific arithmetic progression using both AP formula and factoring methods.",
       "visualType": "bar_model",
       "animationType": "step_by_step",
-      "tags": ["arithmetic progression", "sum", "multiples", "series", "hard", "SSC"]
+      "tags": [
+        "arithmetic progression",
+        "sum",
+        "multiples",
+        "series",
+        "hard",
+        "SSC"
+      ]
     },
     {
       "id": "NSB050",
       "difficulty": "Medium",
       "subtopic": "Number Representation",
-      "examTypes": ["TCS NQT", "Infosys", "SSC CGL", "Accenture"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "SSC CGL",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "The number 1,00,000 in International numbering system is expressed as:",
-      "options": ["1 lakh", "100 thousand", "10 thousand", "1 million"],
+      "options": [
+        "1 lakh",
+        "100 thousand",
+        "10 thousand",
+        "1 million"
+      ],
       "correctAnswer": "100 thousand",
       "solution": "1,00,000 in Indian system = 1 lakh = 100,000 = 100 thousand. It is NOT 1 million (which = 10 lakhs = 10,00,000).",
       "stepByStepSolution": [
@@ -1279,16 +2086,33 @@
       "learningObjective": "Convert between Indian and International number naming systems.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["number systems", "Indian", "International", "lakh", "million", "conversion"]
+      "tags": [
+        "number systems",
+        "Indian",
+        "International",
+        "lakh",
+        "million",
+        "conversion"
+      ]
     },
     {
       "id": "NSB051",
       "difficulty": "Easy",
       "subtopic": "Factors",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "What is the number of factors of 100?",
-      "options": ["8", "9", "10", "11"],
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
       "correctAnswer": "9",
       "solution": "100 = 2² × 5². Number of factors = (2+1)(2+1) = 9. Factors: 1,2,4,5,10,20,25,50,100.",
       "stepByStepSolution": [
@@ -1303,16 +2127,33 @@
       "learningObjective": "Use prime factorization to count the number of divisors of a composite number.",
       "visualType": "factor_tree",
       "animationType": "node_expansion",
-      "tags": ["factors", "divisors", "100", "prime factorization", "formula", "easy"]
+      "tags": [
+        "factors",
+        "divisors",
+        "100",
+        "prime factorization",
+        "formula",
+        "easy"
+      ]
     },
     {
       "id": "NSB052",
       "difficulty": "Medium",
       "subtopic": "Digit Problems",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "A two-digit number is such that the sum of its digits is 12 and the difference between the number and the number formed by reversing its digits is 36. Find the number.",
-      "options": ["48", "84", "39", "93"],
+      "options": [
+        "48",
+        "84",
+        "39",
+        "93"
+      ],
       "correctAnswer": "84",
       "solution": "Let digits be a and b. a+b=12. Number = 10a+b. Reversed = 10b+a. Difference = (10a+b)-(10b+a) = 9(a-b) = 36 → a-b=4. So a=8, b=4. Number = 84.",
       "stepByStepSolution": [
@@ -1330,16 +2171,33 @@
       "learningObjective": "Solve digit problems using systems of equations and the 9×(digit difference) property.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["digit problems", "two-digit number", "reverse", "system of equations", "SSC", "IBPS"]
+      "tags": [
+        "digit problems",
+        "two-digit number",
+        "reverse",
+        "system of equations",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "NSB053",
       "difficulty": "Easy",
       "subtopic": "Number Line",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Accenture", "Wipro"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Accenture",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "If you start at 15 on a number line and move 8 units to the left, then 3 units to the right, where do you end up?",
-      "options": ["10", "26", "20", "4"],
+      "options": [
+        "10",
+        "26",
+        "20",
+        "4"
+      ],
       "correctAnswer": "10",
       "solution": "15 - 8 + 3 = 7 + 3 = 10.",
       "stepByStepSolution": [
@@ -1355,16 +2213,32 @@
       "learningObjective": "Navigate number line movements by translating directions into signed arithmetic.",
       "visualType": "number_line",
       "animationType": "simulation",
-      "tags": ["number line", "movement", "directed numbers", "basic", "addition subtraction"]
+      "tags": [
+        "number line",
+        "movement",
+        "directed numbers",
+        "basic",
+        "addition subtraction"
+      ]
     },
     {
       "id": "NSB054",
       "difficulty": "Hard",
       "subtopic": "Number Theory",
-      "examTypes": ["SSC CGL", "LIC AAO", "IBPS PO", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "LIC AAO",
+        "IBPS PO",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "How many 4-digit numbers are divisible by 11?",
-      "options": ["818", "819", "820", "816"],
+      "options": [
+        "818",
+        "819",
+        "820",
+        "816"
+      ],
       "correctAnswer": "819",
       "solution": "First 4-digit multiple of 11: 1001 (11×91). Last: 9999 (11×909). Count = 909-91+1 = 819.",
       "stepByStepSolution": [
@@ -1379,16 +2253,32 @@
       "learningObjective": "Count 4-digit multiples of a number using floor division.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["multiples of 11", "counting", "4-digit numbers", "floor division", "hard"]
+      "tags": [
+        "multiples of 11",
+        "counting",
+        "4-digit numbers",
+        "floor division",
+        "hard"
+      ]
     },
     {
       "id": "NSB055",
       "difficulty": "Medium",
       "subtopic": "Sum of Squares",
-      "examTypes": ["TCS NQT", "Infosys", "SSC CGL", "IBPS PO"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "SSC CGL",
+        "IBPS PO"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "What is 1² + 2² + 3² + ... + 10²?",
-      "options": ["385", "375", "400", "360"],
+      "options": [
+        "385",
+        "375",
+        "400",
+        "360"
+      ],
       "correctAnswer": "385",
       "solution": "Sum of squares of first n naturals = n(n+1)(2n+1)/6. For n=10: 10×11×21/6 = 2310/6 = 385.",
       "stepByStepSolution": [
@@ -1404,16 +2294,33 @@
       "learningObjective": "Apply the formula for the sum of squares of first n natural numbers.",
       "visualType": "bar_model",
       "animationType": "step_by_step",
-      "tags": ["sum of squares", "formula", "10²", "SSC", "TCS", "sequences"]
+      "tags": [
+        "sum of squares",
+        "formula",
+        "10²",
+        "SSC",
+        "TCS",
+        "sequences"
+      ]
     },
     {
       "id": "NSB056",
       "difficulty": "Easy",
       "subtopic": "Properties of Numbers",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Cognizant", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Cognizant",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "The product of first five prime numbers is:",
-      "options": ["2310", "2210", "2420", "2520"],
+      "options": [
+        "2310",
+        "2210",
+        "2420",
+        "2520"
+      ],
       "correctAnswer": "2310",
       "solution": "First five primes: 2, 3, 5, 7, 11. Product = 2×3×5×7×11 = 6×5×7×11 = 30×77 = 2310.",
       "stepByStepSolution": [
@@ -1430,16 +2337,32 @@
       "learningObjective": "Identify and multiply the first five prime numbers.",
       "visualType": "prime_boxes",
       "animationType": "highlight",
-      "tags": ["prime numbers", "product", "first five primes", "2310", "multiplication"]
+      "tags": [
+        "prime numbers",
+        "product",
+        "first five primes",
+        "2310",
+        "multiplication"
+      ]
     },
     {
       "id": "NSB057",
       "difficulty": "Medium",
       "subtopic": "Integer Word Problems",
-      "examTypes": ["SSC CGL", "IBPS PO", "RRB NTPC", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "RRB NTPC",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "A number exceeds its two-thirds by 14. What is the number?",
-      "options": ["42", "35", "56", "28"],
+      "options": [
+        "42",
+        "35",
+        "56",
+        "28"
+      ],
       "correctAnswer": "42",
       "solution": "Let number = N. N - (2/3)N = 14 → (1/3)N = 14 → N = 42.",
       "stepByStepSolution": [
@@ -1456,16 +2379,33 @@
       "learningObjective": "Translate 'exceeds by' word problems into algebraic equations involving fractions.",
       "visualType": "bar_model",
       "animationType": "step_by_step",
-      "tags": ["word problem", "fractions", "algebra", "exceeds", "SSC", "IBPS"]
+      "tags": [
+        "word problem",
+        "fractions",
+        "algebra",
+        "exceeds",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "NSB058",
       "difficulty": "Easy",
       "subtopic": "Types of Numbers",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "Tech Mahindra"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "What is the smallest composite number?",
-      "options": ["1", "2", "4", "6"],
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
       "correctAnswer": "4",
       "solution": "A composite number has more than 2 factors. Smallest composite = 4 (factors: 1, 2, 4). Note: 2 is prime, not composite. 1 is neither prime nor composite.",
       "stepByStepSolution": [
@@ -1482,16 +2422,32 @@
       "learningObjective": "Identify the smallest composite number and explain why 2 and 3 are not composite.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["composite", "smallest", "classification", "prime vs composite", "easy"]
+      "tags": [
+        "composite",
+        "smallest",
+        "classification",
+        "prime vs composite",
+        "easy"
+      ]
     },
     {
       "id": "NSB059",
       "difficulty": "Hard",
       "subtopic": "Modular Arithmetic",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "UPSC CSAT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "What is the remainder when 17^30 is divided by 16?",
-      "options": ["0", "1", "15", "14"],
+      "options": [
+        "0",
+        "1",
+        "15",
+        "14"
+      ],
       "correctAnswer": "1",
       "solution": "17 = 16 + 1 ≡ 1 (mod 16). So 17^30 ≡ 1^30 = 1 (mod 16). Remainder = 1.",
       "stepByStepSolution": [
@@ -1507,16 +2463,34 @@
       "learningObjective": "Apply modular arithmetic shortcut for numbers one more than the divisor.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["remainder", "modular arithmetic", "hard", "powers", "SSC", "TCS", "shortcut"]
+      "tags": [
+        "remainder",
+        "modular arithmetic",
+        "hard",
+        "powers",
+        "SSC",
+        "TCS",
+        "shortcut"
+      ]
     },
     {
       "id": "NSB060",
       "difficulty": "Medium",
       "subtopic": "Number Patterns",
-      "examTypes": ["TCS NQT", "Infosys", "SSC CGL", "Accenture"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "SSC CGL",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "What is the missing number: 4, 9, 25, ?, 121, 169?",
-      "options": ["36", "49", "64", "81"],
+      "options": [
+        "36",
+        "49",
+        "64",
+        "81"
+      ],
       "correctAnswer": "49",
       "solution": "The sequence is squares of primes: 2²=4, 3²=9, 5²=25, 7²=49, 11²=121, 13²=169. Missing = 49.",
       "stepByStepSolution": [
@@ -1533,16 +2507,32 @@
       "learningObjective": "Recognize the pattern of squares of prime numbers in a number series.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["number series", "pattern recognition", "prime squares", "sequence", "TCS"]
+      "tags": [
+        "number series",
+        "pattern recognition",
+        "prime squares",
+        "sequence",
+        "TCS"
+      ]
     },
     {
       "id": "NSB061",
       "difficulty": "Easy",
       "subtopic": "Factors",
-      "examTypes": ["RRB Group D", "SSC CHSL", "HCL", "Wipro"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "HCL",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "What is the sum of all factors of 28?",
-      "options": ["54", "56", "58", "60"],
+      "options": [
+        "54",
+        "56",
+        "58",
+        "60"
+      ],
       "correctAnswer": "56",
       "solution": "Factors of 28: 1, 2, 4, 7, 14, 28. Sum = 1+2+4+7+14+28 = 56. Note: 28 is a perfect number (sum of proper divisors = 28).",
       "stepByStepSolution": [
@@ -1559,16 +2549,32 @@
       "learningObjective": "Find the sum of all divisors using the factor formula and recognize perfect numbers.",
       "visualType": "factor_tree",
       "animationType": "node_expansion",
-      "tags": ["sum of factors", "perfect number", "28", "divisors", "factorization"]
+      "tags": [
+        "sum of factors",
+        "perfect number",
+        "28",
+        "divisors",
+        "factorization"
+      ]
     },
     {
       "id": "NSB062",
       "difficulty": "Medium",
       "subtopic": "BODMAS",
-      "examTypes": ["SSC CGL", "RRB NTPC", "Wipro", "Infosys"],
+      "examTypes": [
+        "SSC CGL",
+        "RRB NTPC",
+        "Wipro",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 55,
       "question": "Evaluate: 48 ÷ 6 × 2 + 3² - 4",
-      "options": ["16", "21", "21", "19"],
+      "options": [
+        "16",
+        "21",
+        "21",
+        "19"
+      ],
       "correctAnswer": "21",
       "solution": "BODMAS: Brackets first, then Orders (powers), Division, Multiplication, Addition, Subtraction. 48÷6×2 + 9 - 4 = 8×2 + 9 - 4 = 16 + 9 - 4 = 21.",
       "stepByStepSolution": [
@@ -1585,16 +2591,33 @@
       "learningObjective": "Apply the BODMAS rule correctly, especially for equal-priority operators from left to right.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["BODMAS", "order of operations", "evaluation", "powers", "SSC", "RRB"]
+      "tags": [
+        "BODMAS",
+        "order of operations",
+        "evaluation",
+        "powers",
+        "SSC",
+        "RRB"
+      ]
     },
     {
       "id": "NSB063",
       "difficulty": "Easy",
       "subtopic": "Multiplication Properties",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Accenture", "Tech Mahindra"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Accenture",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "What is 125 × 32 using the prime factorization shortcut?",
-      "options": ["4000", "3200", "4200", "3600"],
+      "options": [
+        "4000",
+        "3200",
+        "4200",
+        "3600"
+      ],
       "correctAnswer": "4000",
       "solution": "125 = 5³, 32 = 2⁵. 125 × 32 = 5³ × 2⁵ = 5³ × 2³ × 2² = 1000 × 4 = 4000.",
       "stepByStepSolution": [
@@ -1610,16 +2633,32 @@
       "learningObjective": "Use prime factorization to simplify multiplication involving powers of 2 and 5.",
       "visualType": "prime_boxes",
       "animationType": "step_by_step",
-      "tags": ["multiplication", "prime factorization", "powers of 2 and 5", "shortcut", "mental math"]
+      "tags": [
+        "multiplication",
+        "prime factorization",
+        "powers of 2 and 5",
+        "shortcut",
+        "mental math"
+      ]
     },
     {
       "id": "NSB064",
       "difficulty": "Hard",
       "subtopic": "Number Properties",
-      "examTypes": ["SSC CGL", "IBPS PO", "LIC AAO", "TCS NQT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO",
+        "TCS NQT"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "How many integers from 1 to 1000 are divisible by 3 but NOT by 9?",
-      "options": ["222", "111", "333", "222"],
+      "options": [
+        "222",
+        "111",
+        "333",
+        "222"
+      ],
       "correctAnswer": "222",
       "solution": "Divisible by 3: ⌊1000/3⌋=333. Divisible by 9: ⌊1000/9⌋=111. Divisible by 3 but not 9 = 333-111=222.",
       "stepByStepSolution": [
@@ -1635,16 +2674,33 @@
       "learningObjective": "Use set subtraction to count numbers satisfying one divisibility condition but not another.",
       "visualType": "pie_chart",
       "animationType": "comparison",
-      "tags": ["divisibility", "set difference", "multiples of 3", "multiples of 9", "counting", "hard"]
+      "tags": [
+        "divisibility",
+        "set difference",
+        "multiples of 3",
+        "multiples of 9",
+        "counting",
+        "hard"
+      ]
     },
     {
       "id": "NSB065",
       "difficulty": "Medium",
       "subtopic": "Number Naming",
-      "examTypes": ["IBPS Clerk", "RRB NTPC", "Wipro", "HCL"],
+      "examTypes": [
+        "IBPS Clerk",
+        "RRB NTPC",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 50,
       "question": "How is the number 8,53,47,261 read in the Indian number system?",
-      "options": ["Eight crore fifty-three lakh forty-seven thousand two hundred sixty-one", "Eight million five hundred thirty-four thousand seven hundred sixty-one", "Eighty-five million three hundred forty-seven thousand two hundred sixty-one", "Eight hundred fifty-three lakh forty-seven thousand two hundred sixty-one"],
+      "options": [
+        "Eight crore fifty-three lakh forty-seven thousand two hundred sixty-one",
+        "Eight million five hundred thirty-four thousand seven hundred sixty-one",
+        "Eighty-five million three hundred forty-seven thousand two hundred sixty-one",
+        "Eight hundred fifty-three lakh forty-seven thousand two hundred sixty-one"
+      ],
       "correctAnswer": "Eight crore fifty-three lakh forty-seven thousand two hundred sixty-one",
       "solution": "In Indian system: 8,53,47,261 = 8 crore + 53 lakh + 47 thousand + 261. Read as: Eight crore fifty-three lakh forty-seven thousand two hundred sixty-one.",
       "stepByStepSolution": [
@@ -1660,16 +2716,32 @@
       "learningObjective": "Read and interpret large numbers correctly in the Indian number system.",
       "visualType": "place_value_blocks",
       "animationType": "highlight",
-      "tags": ["Indian number system", "reading numbers", "crore", "lakh", "place value"]
+      "tags": [
+        "Indian number system",
+        "reading numbers",
+        "crore",
+        "lakh",
+        "place value"
+      ]
     },
     {
       "id": "NSB066",
       "difficulty": "Easy",
       "subtopic": "Number Line",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Tech Mahindra", "Cognizant"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Tech Mahindra",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "Between which two consecutive integers does √30 lie?",
-      "options": ["4 and 5", "5 and 6", "6 and 7", "3 and 4"],
+      "options": [
+        "4 and 5",
+        "5 and 6",
+        "6 and 7",
+        "3 and 4"
+      ],
       "correctAnswer": "5 and 6",
       "solution": "5² = 25 < 30 < 36 = 6². So 5 < √30 < 6. √30 lies between 5 and 6.",
       "stepByStepSolution": [
@@ -1685,16 +2757,32 @@
       "learningObjective": "Estimate the square root of non-perfect-square numbers using surrounding perfect squares.",
       "visualType": "number_line",
       "animationType": "zoom",
-      "tags": ["square root estimation", "consecutive integers", "number line", "perfect squares", "easy"]
+      "tags": [
+        "square root estimation",
+        "consecutive integers",
+        "number line",
+        "perfect squares",
+        "easy"
+      ]
     },
     {
       "id": "NSB067",
       "difficulty": "Medium",
       "subtopic": "Reverse Operations",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "A student multiplied a number by 3/5 instead of 5/3. What is the percentage error?",
-      "options": ["64%", "66.67%", "55.56%", "44%"],
+      "options": [
+        "64%",
+        "66.67%",
+        "55.56%",
+        "44%"
+      ],
       "correctAnswer": "64%",
       "solution": "Let number = N. Correct result = 5N/3. Wrong result = 3N/5. Error = 5N/3 - 3N/5 = (25N-9N)/15 = 16N/15. % error = (16N/15)/(5N/3) × 100 = (16/15)×(3/5)×100 = 48/75 × 100 = 64%.",
       "stepByStepSolution": [
@@ -1711,16 +2799,33 @@
       "learningObjective": "Calculate percentage error when incorrect fraction is used instead of the correct one.",
       "visualType": "comparison_table",
       "animationType": "comparison",
-      "tags": ["percentage error", "fractions", "wrong operation", "SSC", "TCS", "word problem"]
+      "tags": [
+        "percentage error",
+        "fractions",
+        "wrong operation",
+        "SSC",
+        "TCS",
+        "word problem"
+      ]
     },
     {
       "id": "NSB068",
       "difficulty": "Hard",
       "subtopic": "Modular Arithmetic",
-      "examTypes": ["IBPS PO", "SSC CGL", "UPSC CSAT", "LIC AAO"],
+      "examTypes": [
+        "IBPS PO",
+        "SSC CGL",
+        "UPSC CSAT",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "What is the units digit of 7^101?",
-      "options": ["1", "3", "7", "9"],
+      "options": [
+        "1",
+        "3",
+        "7",
+        "9"
+      ],
       "correctAnswer": "7",
       "solution": "Cyclicity of 7: 7¹=7, 7²=49(9), 7³=343(3), 7⁴=2401(1). Cycle: {7,9,3,1}, length 4. 101 mod 4 = 1 → 1st position → units digit = 7.",
       "stepByStepSolution": [
@@ -1736,16 +2841,33 @@
       "learningObjective": "Determine the units digit of large powers using cyclicity of digit patterns.",
       "visualType": "digit_cycle",
       "animationType": "rotation",
-      "tags": ["units digit", "cyclicity of 7", "powers", "modular arithmetic", "hard", "IBPS"]
+      "tags": [
+        "units digit",
+        "cyclicity of 7",
+        "powers",
+        "modular arithmetic",
+        "hard",
+        "IBPS"
+      ]
     },
     {
       "id": "NSB069",
       "difficulty": "Easy",
       "subtopic": "Number Classification",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "Accenture"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Which of the following numbers has exactly 3 factors?",
-      "options": ["9", "15", "12", "8"],
+      "options": [
+        "9",
+        "15",
+        "12",
+        "8"
+      ],
       "correctAnswer": "9",
       "solution": "A number with exactly 3 factors must be the square of a prime: p². 9 = 3². Factors: 1, 3, 9 — exactly 3.",
       "stepByStepSolution": [
@@ -1763,16 +2885,32 @@
       "learningObjective": "Identify the specific form of numbers with exactly 3 factors.",
       "visualType": "prime_boxes",
       "animationType": "highlight",
-      "tags": ["factors", "exactly 3 factors", "prime square", "classification", "pattern"]
+      "tags": [
+        "factors",
+        "exactly 3 factors",
+        "prime square",
+        "classification",
+        "pattern"
+      ]
     },
     {
       "id": "NSB070",
       "difficulty": "Medium",
       "subtopic": "Operations",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "Simplify: (3 + √5)(3 - √5)",
-      "options": ["4", "√5", "4", "14"],
+      "options": [
+        "4",
+        "√5",
+        "4",
+        "14"
+      ],
       "correctAnswer": "4",
       "solution": "(3+√5)(3-√5) = 3² - (√5)² = 9 - 5 = 4.",
       "stepByStepSolution": [
@@ -1788,16 +2926,32 @@
       "learningObjective": "Apply the difference of squares identity to rationalize and simplify surd expressions.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["surds", "difference of squares", "rationalization", "identity", "simplification"]
+      "tags": [
+        "surds",
+        "difference of squares",
+        "rationalization",
+        "identity",
+        "simplification"
+      ]
     },
     {
       "id": "NSB071",
       "difficulty": "Medium",
       "subtopic": "Divisibility",
-      "examTypes": ["SSC CGL", "IBPS PO", "RRB NTPC", "Infosys"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "RRB NTPC",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "What is the largest 4-digit number that is divisible by 17?",
-      "options": ["9998", "9996", "9979", "9997"],
+      "options": [
+        "9998",
+        "9996",
+        "9979",
+        "9997"
+      ],
       "correctAnswer": "9996",
       "solution": "9999 ÷ 17 = 588.17... → ⌊9999/17⌋ = 588. Largest multiple = 588 × 17 = 9996.",
       "stepByStepSolution": [
@@ -1815,16 +2969,32 @@
       "learningObjective": "Find the largest n-digit number divisible by a given divisor using floor division.",
       "visualType": "number_line",
       "animationType": "step_by_step",
-      "tags": ["largest multiple", "4-digit", "divisibility by 17", "floor division", "medium"]
+      "tags": [
+        "largest multiple",
+        "4-digit",
+        "divisibility by 17",
+        "floor division",
+        "medium"
+      ]
     },
     {
       "id": "NSB072",
       "difficulty": "Easy",
       "subtopic": "Counting Digits",
-      "examTypes": ["TCS NQT", "Infosys", "SSC CHSL", "Wipro"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "SSC CHSL",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 45,
       "question": "How many digits are required to write all page numbers from 1 to 100?",
-      "options": ["190", "192", "193", "195"],
+      "options": [
+        "190",
+        "192",
+        "193",
+        "195"
+      ],
       "correctAnswer": "192",
       "solution": "1-digit pages (1-9): 9 pages × 1 digit = 9 digits. 2-digit pages (10-99): 90 pages × 2 digits = 180 digits. 3-digit page (100): 1 page × 3 digits = 3 digits. Total = 9+180+3 = 192 digits.",
       "stepByStepSolution": [
@@ -1840,16 +3010,33 @@
       "learningObjective": "Count total digits required for page numbering by grouping page numbers by digit count.",
       "visualType": "table_fill",
       "animationType": "step_by_step",
-      "tags": ["digit counting", "page numbers", "grouping", "TCS", "Infosys", "medium"]
+      "tags": [
+        "digit counting",
+        "page numbers",
+        "grouping",
+        "TCS",
+        "Infosys",
+        "medium"
+      ]
     },
     {
       "id": "NSB073",
       "difficulty": "Hard",
       "subtopic": "Number Theory",
-      "examTypes": ["UPSC CSAT", "SSC CGL", "IBPS PO", "LIC AAO"],
+      "examTypes": [
+        "UPSC CSAT",
+        "SSC CGL",
+        "IBPS PO",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "Which of the following is a Harshad number (a number divisible by its digit sum)?",
-      "options": ["21", "19", "17", "23"],
+      "options": [
+        "21",
+        "19",
+        "17",
+        "23"
+      ],
       "correctAnswer": "21",
       "solution": "Digit sum of 21 = 2+1 = 3. 21 ÷ 3 = 7. 21 is divisible by 3 → Harshad number. Others: 19→1+9=10, 19/10 not integer. 17→1+7=8, 17/8 not integer. 23→2+3=5, 23/5 not integer.",
       "stepByStepSolution": [
@@ -1867,16 +3054,32 @@
       "learningObjective": "Identify Harshad numbers by checking divisibility by their digit sum.",
       "visualType": "division_table",
       "animationType": "highlight",
-      "tags": ["Harshad number", "digit sum", "divisibility", "number theory", "special numbers"]
+      "tags": [
+        "Harshad number",
+        "digit sum",
+        "divisibility",
+        "number theory",
+        "special numbers"
+      ]
     },
     {
       "id": "NSB074",
       "difficulty": "Medium",
       "subtopic": "Number Estimation",
-      "examTypes": ["SSC CGL", "IBPS PO", "Accenture", "Wipro"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "Accenture",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "√0.09 = ?",
-      "options": ["0.9", "0.3", "0.03", "3"],
+      "options": [
+        "0.9",
+        "0.3",
+        "0.03",
+        "3"
+      ],
       "correctAnswer": "0.3",
       "solution": "√0.09 = √(9/100) = √9/√100 = 3/10 = 0.3.",
       "stepByStepSolution": [
@@ -1891,16 +3094,32 @@
       "learningObjective": "Compute square roots of decimal numbers by converting to fractions.",
       "visualType": "decimal_grid",
       "animationType": "step_by_step",
-      "tags": ["decimal square root", "fraction", "estimation", "basic arithmetic", "decimal"]
+      "tags": [
+        "decimal square root",
+        "fraction",
+        "estimation",
+        "basic arithmetic",
+        "decimal"
+      ]
     },
     {
       "id": "NSB075",
       "difficulty": "Easy",
       "subtopic": "Properties of Numbers",
-      "examTypes": ["RRB Group D", "SSC CHSL", "HCL", "Cognizant"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "HCL",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "The sum of an odd number of consecutive integers always results in:",
-      "options": ["An odd number", "An even number", "A multiple of the count", "Cannot be determined"],
+      "options": [
+        "An odd number",
+        "An even number",
+        "A multiple of the count",
+        "Cannot be determined"
+      ],
       "correctAnswer": "A multiple of the count",
       "solution": "For any odd count n of consecutive integers centered at m: sum = n×m (always a multiple of n, the count).",
       "stepByStepSolution": [
@@ -1917,16 +3136,32 @@
       "learningObjective": "Understand the divisibility property of sums of odd-count consecutive integer sequences.",
       "visualType": "bar_model",
       "animationType": "comparison",
-      "tags": ["consecutive integers", "sum", "divisibility", "odd count", "property"]
+      "tags": [
+        "consecutive integers",
+        "sum",
+        "divisibility",
+        "odd count",
+        "property"
+      ]
     },
     {
       "id": "NSB076",
       "difficulty": "Hard",
       "subtopic": "Large Number Arithmetic",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "NABARD"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "NABARD"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "What is the last two digits of 81^25?",
-      "options": ["01", "61", "21", "41"],
+      "options": [
+        "01",
+        "61",
+        "21",
+        "41"
+      ],
       "correctAnswer": "01",
       "solution": "81 = 80+1. Using binomial theorem: (80+1)^25 = 1 + 25×80 + terms with 80² and higher. 25×80=2000 ends in 00. Higher terms end in 00. So last two digits = 01.",
       "stepByStepSolution": [
@@ -1943,16 +3178,33 @@
       "learningObjective": "Find the last two digits of large power expressions using pattern recognition or binomial theorem.",
       "visualType": "table_fill",
       "animationType": "step_by_step",
-      "tags": ["last two digits", "large powers", "modular arithmetic", "hard", "binomial", "SSC"]
+      "tags": [
+        "last two digits",
+        "large powers",
+        "modular arithmetic",
+        "hard",
+        "binomial",
+        "SSC"
+      ]
     },
     {
       "id": "NSB077",
       "difficulty": "Easy",
       "subtopic": "Fractions",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "Tech Mahindra"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "What is 3/8 of 400?",
-      "options": ["150", "175", "125", "200"],
+      "options": [
+        "150",
+        "175",
+        "125",
+        "200"
+      ],
       "correctAnswer": "150",
       "solution": "3/8 of 400 = (3/8) × 400 = 3 × 50 = 150.",
       "stepByStepSolution": [
@@ -1968,16 +3220,32 @@
       "learningObjective": "Calculate a fraction of a whole number efficiently.",
       "visualType": "bar_model",
       "animationType": "step_by_step",
-      "tags": ["fractions", "of", "multiplication", "basic arithmetic", "easy"]
+      "tags": [
+        "fractions",
+        "of",
+        "multiplication",
+        "basic arithmetic",
+        "easy"
+      ]
     },
     {
       "id": "NSB078",
       "difficulty": "Medium",
       "subtopic": "BODMAS Application",
-      "examTypes": ["SSC CGL", "IBPS PO", "RRB NTPC", "Infosys"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "RRB NTPC",
+        "Infosys"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "Evaluate: [4 + {3 × (8 - 5)} - 2] × 2",
-      "options": ["22", "24", "20", "18"],
+      "options": [
+        "22",
+        "24",
+        "20",
+        "18"
+      ],
       "correctAnswer": "22",
       "solution": "Innermost: 8-5=3. Then 3×3=9. Then 4+9-2=11. Finally 11×2=22.",
       "stepByStepSolution": [
@@ -1993,16 +3261,33 @@
       "learningObjective": "Apply BODMAS with multiple nested bracket types in the correct order.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["BODMAS", "nested brackets", "evaluation", "order of operations", "SSC", "RRB"]
+      "tags": [
+        "BODMAS",
+        "nested brackets",
+        "evaluation",
+        "order of operations",
+        "SSC",
+        "RRB"
+      ]
     },
     {
       "id": "NSB079",
       "difficulty": "Easy",
       "subtopic": "Number Properties",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Accenture", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Accenture",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "What is the additive identity element for real numbers?",
-      "options": ["1", "0", "-1", "∞"],
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "∞"
+      ],
       "correctAnswer": "0",
       "solution": "The additive identity is 0 because adding 0 to any number leaves it unchanged: a + 0 = a.",
       "stepByStepSolution": [
@@ -2018,16 +3303,33 @@
       "learningObjective": "Identify the additive identity and multiplicative identity elements for real numbers.",
       "visualType": "equation_flow",
       "animationType": "highlight",
-      "tags": ["identity element", "additive identity", "zero", "properties", "basic", "algebra"]
+      "tags": [
+        "identity element",
+        "additive identity",
+        "zero",
+        "properties",
+        "basic",
+        "algebra"
+      ]
     },
     {
       "id": "NSB080",
       "difficulty": "Hard",
       "subtopic": "Palindrome Numbers",
-      "examTypes": ["TCS NQT", "Infosys", "SSC CGL", "UPSC CSAT"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "SSC CGL",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "How many 3-digit palindrome numbers are there?",
-      "options": ["90", "100", "81", "72"],
+      "options": [
+        "90",
+        "100",
+        "81",
+        "72"
+      ],
       "correctAnswer": "90",
       "solution": "A 3-digit palindrome is of the form ABA. A can be 1-9 (9 choices), B can be 0-9 (10 choices). Total = 9 × 10 = 90.",
       "stepByStepSolution": [
@@ -2044,16 +3346,33 @@
       "learningObjective": "Count palindrome numbers of a given length using the independent digit choice method.",
       "visualType": "grid",
       "animationType": "highlight",
-      "tags": ["palindrome", "3-digit", "counting", "combinatorics", "TCS", "hard"]
+      "tags": [
+        "palindrome",
+        "3-digit",
+        "counting",
+        "combinatorics",
+        "TCS",
+        "hard"
+      ]
     },
     {
       "id": "NSB081",
       "difficulty": "Easy",
       "subtopic": "Number Conversion",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "Cognizant"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "Cognizant"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "Convert 0.625 to a fraction in its simplest form.",
-      "options": ["5/8", "6/10", "625/1000", "3/4"],
+      "options": [
+        "5/8",
+        "6/10",
+        "625/1000",
+        "3/4"
+      ],
       "correctAnswer": "5/8",
       "solution": "0.625 = 625/1000. GCD(625,1000)=125. 625/125=5, 1000/125=8. Simplified: 5/8.",
       "stepByStepSolution": [
@@ -2070,16 +3389,33 @@
       "learningObjective": "Convert decimal numbers to simplified fractions using GCD reduction.",
       "visualType": "decimal_grid",
       "animationType": "step_by_step",
-      "tags": ["decimal to fraction", "simplification", "GCD", "0.625", "conversion", "easy"]
+      "tags": [
+        "decimal to fraction",
+        "simplification",
+        "GCD",
+        "0.625",
+        "conversion",
+        "easy"
+      ]
     },
     {
       "id": "NSB082",
       "difficulty": "Medium",
       "subtopic": "Squares and Cubes",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "Deloitte"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "Which of the following is both a perfect square and a perfect cube simultaneously?",
-      "options": ["16", "27", "64", "36"],
+      "options": [
+        "16",
+        "27",
+        "64",
+        "36"
+      ],
       "correctAnswer": "64",
       "solution": "64 = 8² (perfect square) = 4³ (perfect cube). A number is both if it is a perfect 6th power. 64 = 2⁶ = (2²)³ = (2³)².",
       "stepByStepSolution": [
@@ -2097,16 +3433,33 @@
       "learningObjective": "Identify numbers that are simultaneously perfect squares and perfect cubes.",
       "visualType": "factor_tree",
       "animationType": "node_expansion",
-      "tags": ["perfect square", "perfect cube", "6th power", "64", "number theory", "medium"]
+      "tags": [
+        "perfect square",
+        "perfect cube",
+        "6th power",
+        "64",
+        "number theory",
+        "medium"
+      ]
     },
     {
       "id": "NSB083",
       "difficulty": "Easy",
       "subtopic": "Order of Operations",
-      "examTypes": ["RRB Group D", "SSC CHSL", "HCL", "Tech Mahindra"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "HCL",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 40,
       "question": "What is the value of: 15 + 5 × 2 - 10 ÷ 5?",
-      "options": ["21", "10", "23", "6"],
+      "options": [
+        "21",
+        "10",
+        "23",
+        "6"
+      ],
       "correctAnswer": "23",
       "solution": "BODMAS: 5×2=10, 10÷5=2. Then: 15+10-2=23.",
       "stepByStepSolution": [
@@ -2122,16 +3475,33 @@
       "learningObjective": "Apply BODMAS correctly to evaluate a mixed arithmetic expression.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["BODMAS", "order of operations", "arithmetic", "evaluation", "basic", "RRB"]
+      "tags": [
+        "BODMAS",
+        "order of operations",
+        "arithmetic",
+        "evaluation",
+        "basic",
+        "RRB"
+      ]
     },
     {
       "id": "NSB084",
       "difficulty": "Hard",
       "subtopic": "Number Theory",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "LIC AAO"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "What is the number of zeros at the end of 50!?",
-      "options": ["10", "12", "13", "15"],
+      "options": [
+        "10",
+        "12",
+        "13",
+        "15"
+      ],
       "correctAnswer": "12",
       "solution": "Count factors of 5 in 50!: ⌊50/5⌋ + ⌊50/25⌋ = 10 + 2 = 12. (Factor of 2 is always sufficient.)",
       "stepByStepSolution": [
@@ -2148,16 +3518,34 @@
       "learningObjective": "Apply Legendre's formula to count trailing zeros in a factorial.",
       "visualType": "division_table",
       "animationType": "step_by_step",
-      "tags": ["trailing zeros", "factorial", "Legendre formula", "50!", "hard", "SSC", "IBPS"]
+      "tags": [
+        "trailing zeros",
+        "factorial",
+        "Legendre formula",
+        "50!",
+        "hard",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "NSB085",
       "difficulty": "Medium",
       "subtopic": "Word Problems",
-      "examTypes": ["IBPS PO", "SSC CGL", "TCS NQT", "Capgemini"],
+      "examTypes": [
+        "IBPS PO",
+        "SSC CGL",
+        "TCS NQT",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 70,
       "question": "When a number is divided by 56, the remainder is 29. What will be the remainder when the same number is divided by 8?",
-      "options": ["5", "6", "7", "4"],
+      "options": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
       "correctAnswer": "5",
       "solution": "N = 56k + 29. 56 = 8×7, so 56k is divisible by 8. 29 = 8×3 + 5. Remainder when N is divided by 8 = remainder of 29÷8 = 5.",
       "stepByStepSolution": [
@@ -2173,16 +3561,32 @@
       "learningObjective": "Apply the property that if d₂|d, then N mod d₂ = (N mod d) mod d₂.",
       "visualType": "modulo_circle",
       "animationType": "step_by_step",
-      "tags": ["remainder", "divisor change", "modular arithmetic", "56 divisible by 8", "medium"]
+      "tags": [
+        "remainder",
+        "divisor change",
+        "modular arithmetic",
+        "56 divisible by 8",
+        "medium"
+      ]
     },
     {
       "id": "NSB086",
       "difficulty": "Easy",
       "subtopic": "Integer Properties",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "Accenture"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "Accenture"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "The multiplicative inverse (reciprocal) of -2/5 is:",
-      "options": ["5/2", "-5/2", "2/5", "-2/5"],
+      "options": [
+        "5/2",
+        "-5/2",
+        "2/5",
+        "-2/5"
+      ],
       "correctAnswer": "-5/2",
       "solution": "The multiplicative inverse of a/b is b/a. For -2/5, the inverse is 5/(-2) = -5/2. Check: (-2/5) × (-5/2) = 1 ✓.",
       "stepByStepSolution": [
@@ -2198,16 +3602,32 @@
       "learningObjective": "Find the multiplicative inverse of a given fraction, including negative fractions.",
       "visualType": "equation_flow",
       "animationType": "highlight",
-      "tags": ["reciprocal", "multiplicative inverse", "fractions", "negative", "basic"]
+      "tags": [
+        "reciprocal",
+        "multiplicative inverse",
+        "fractions",
+        "negative",
+        "basic"
+      ]
     },
     {
       "id": "NSB087",
       "difficulty": "Medium",
       "subtopic": "Special Numbers",
-      "examTypes": ["TCS NQT", "Infosys", "SSC CGL", "UPSC CSAT"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "SSC CGL",
+        "UPSC CSAT"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "An Armstrong number (narcissistic number) of 3 digits satisfies a³ + b³ + c³ = abc. Which is NOT a 3-digit Armstrong number?",
-      "options": ["153", "370", "371", "222"],
+      "options": [
+        "153",
+        "370",
+        "371",
+        "222"
+      ],
       "correctAnswer": "222",
       "solution": "Three-digit Armstrong numbers: 153=1³+5³+3³=1+125+27=153 ✓. 370=3³+7³+0³=27+343+0=370 ✓. 371=3³+7³+1³=27+343+1=371 ✓. 222=2³+2³+2³=8+8+8=24≠222 ✗.",
       "stepByStepSolution": [
@@ -2224,16 +3644,33 @@
       "learningObjective": "Verify Armstrong numbers by checking the sum of cubes of digits.",
       "visualType": "equation_flow",
       "animationType": "highlight",
-      "tags": ["Armstrong number", "narcissistic", "cubes", "special numbers", "TCS", "Infosys"]
+      "tags": [
+        "Armstrong number",
+        "narcissistic",
+        "cubes",
+        "special numbers",
+        "TCS",
+        "Infosys"
+      ]
     },
     {
       "id": "NSB088",
       "difficulty": "Hard",
       "subtopic": "Number Theory",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "LIC AAO"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "N = 2^a × 3^b × 5^c has 48 factors. If a=3 and b=1, what is c?",
-      "options": ["2", "3", "1", "4"],
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
       "correctAnswer": "2",
       "solution": "Number of factors = (a+1)(b+1)(c+1) = 4×2×(c+1) = 8(c+1) = 48. So c+1=6, c=5. Wait: 4×2=8, 8×(c+1)=48, c+1=6, c=5. Rechecking: if answer is 2, then (3+1)(1+1)(2+1)=4×2×3=24≠48. If a=3,b=2,c=1: (4)(3)(2)=24. Try a=3,b=1,c=5: (4)(2)(6)=48 ✓. Answer: c=5.",
       "stepByStepSolution": [
@@ -2249,16 +3686,33 @@
       "learningObjective": "Find an unknown exponent in a prime factorization given the total number of factors.",
       "visualType": "factor_tree",
       "animationType": "step_by_step",
-      "tags": ["number of factors", "prime factorization", "reverse problem", "hard", "SSC", "IBPS"]
+      "tags": [
+        "number of factors",
+        "prime factorization",
+        "reverse problem",
+        "hard",
+        "SSC",
+        "IBPS"
+      ]
     },
     {
       "id": "NSB089",
       "difficulty": "Easy",
       "subtopic": "Basic Number Operations",
-      "examTypes": ["RRB Group D", "SSC CHSL", "HCL", "Wipro"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "HCL",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "What is 17 × 18 using the shortcut (17 × 20 - 17 × 2)?",
-      "options": ["306", "302", "316", "290"],
+      "options": [
+        "306",
+        "302",
+        "316",
+        "290"
+      ],
       "correctAnswer": "306",
       "solution": "17 × 18 = 17 × (20-2) = 17×20 - 17×2 = 340 - 34 = 306.",
       "stepByStepSolution": [
@@ -2274,16 +3728,32 @@
       "learningObjective": "Apply the distributive property to perform fast mental multiplication.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["mental multiplication", "distributive law", "shortcut", "17×18", "basic arithmetic"]
+      "tags": [
+        "mental multiplication",
+        "distributive law",
+        "shortcut",
+        "17×18",
+        "basic arithmetic"
+      ]
     },
     {
       "id": "NSB090",
       "difficulty": "Medium",
       "subtopic": "Number Series",
-      "examTypes": ["IBPS PO", "SSC CGL", "Accenture", "Deloitte"],
+      "examTypes": [
+        "IBPS PO",
+        "SSC CGL",
+        "Accenture",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 65,
       "question": "Find the sum: 2 + 4 + 8 + 16 + ... + 2^10",
-      "options": ["2046", "2044", "2048", "1024"],
+      "options": [
+        "2046",
+        "2044",
+        "2048",
+        "1024"
+      ],
       "correctAnswer": "2046",
       "solution": "Geometric series: first term a=2, ratio r=2, n=10 terms. Sum = a(r^n - 1)/(r-1) = 2(2^10-1)/(2-1) = 2(1024-1) = 2×1023 = 2046.",
       "stepByStepSolution": [
@@ -2299,16 +3769,33 @@
       "learningObjective": "Sum a geometric series using the GP formula or the power-of-2 shortcut.",
       "visualType": "bar_model",
       "animationType": "step_by_step",
-      "tags": ["geometric progression", "geometric series", "powers of 2", "sum", "IBPS", "SSC"]
+      "tags": [
+        "geometric progression",
+        "geometric series",
+        "powers of 2",
+        "sum",
+        "IBPS",
+        "SSC"
+      ]
     },
     {
       "id": "NSB091",
       "difficulty": "Easy",
       "subtopic": "Properties of Numbers",
-      "examTypes": ["RRB NTPC", "SSC CHSL", "Wipro", "HCL"],
+      "examTypes": [
+        "RRB NTPC",
+        "SSC CHSL",
+        "Wipro",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "If p is a prime number, which of the following must also be prime?",
-      "options": ["p+1", "2p+1", "p+2 (when p>2)", "None of the above"],
+      "options": [
+        "p+1",
+        "2p+1",
+        "p+2 (when p>2)",
+        "None of the above"
+      ],
       "correctAnswer": "None of the above",
       "solution": "No general rule guarantees any of these are prime. p+1 is even for odd p→composite. 2p+1 may or may not be prime. p+2 may not be prime (e.g., p=7, p+2=9=3² composite). None always hold.",
       "stepByStepSolution": [
@@ -2324,16 +3811,31 @@
       "learningObjective": "Understand that no simple formula generates primes; verify using counterexamples.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["prime numbers", "prime generating formulas", "counterexamples", "logical reasoning"]
+      "tags": [
+        "prime numbers",
+        "prime generating formulas",
+        "counterexamples",
+        "logical reasoning"
+      ]
     },
     {
       "id": "NSB092",
       "difficulty": "Hard",
       "subtopic": "Large Numbers",
-      "examTypes": ["SSC CGL", "IBPS PO", "TCS NQT", "NABARD"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "TCS NQT",
+        "NABARD"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "What is the highest power of 2 that divides 32! (32 factorial)?",
-      "options": ["30", "31", "32", "28"],
+      "options": [
+        "30",
+        "31",
+        "32",
+        "28"
+      ],
       "correctAnswer": "31",
       "solution": "Using Legendre's formula: ⌊32/2⌋+⌊32/4⌋+⌊32/8⌋+⌊32/16⌋+⌊32/32⌋ = 16+8+4+2+1 = 31.",
       "stepByStepSolution": [
@@ -2354,16 +3856,33 @@
       "learningObjective": "Apply Legendre's formula to find the exact power of a prime in a factorial.",
       "visualType": "division_table",
       "animationType": "step_by_step",
-      "tags": ["factorial", "highest power", "Legendre formula", "prime in factorial", "hard", "32!"]
+      "tags": [
+        "factorial",
+        "highest power",
+        "Legendre formula",
+        "prime in factorial",
+        "hard",
+        "32!"
+      ]
     },
     {
       "id": "NSB093",
       "difficulty": "Medium",
       "subtopic": "Mixed Numbers",
-      "examTypes": ["IBPS Clerk", "RRB NTPC", "Accenture", "Wipro"],
+      "examTypes": [
+        "IBPS Clerk",
+        "RRB NTPC",
+        "Accenture",
+        "Wipro"
+      ],
       "estimatedTimeSeconds": 55,
       "question": "Which is larger: 4⅔ or 14/3?",
-      "options": ["4⅔", "14/3", "They are equal", "Cannot be determined"],
+      "options": [
+        "4⅔",
+        "14/3",
+        "They are equal",
+        "Cannot be determined"
+      ],
       "correctAnswer": "They are equal",
       "solution": "4⅔ = 4 + 2/3 = 12/3 + 2/3 = 14/3. They are equal.",
       "stepByStepSolution": [
@@ -2379,16 +3898,33 @@
       "learningObjective": "Convert between mixed numbers and improper fractions for comparison.",
       "visualType": "bar_model",
       "animationType": "comparison",
-      "tags": ["mixed numbers", "improper fraction", "conversion", "comparison", "fractions", "easy"]
+      "tags": [
+        "mixed numbers",
+        "improper fraction",
+        "conversion",
+        "comparison",
+        "fractions",
+        "easy"
+      ]
     },
     {
       "id": "NSB094",
       "difficulty": "Easy",
       "subtopic": "Number Classification",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Cognizant", "HCL"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Cognizant",
+        "HCL"
+      ],
       "estimatedTimeSeconds": 35,
       "question": "What is the only prime number that is also a triangular number?",
-      "options": ["1", "3", "7", "13"],
+      "options": [
+        "1",
+        "3",
+        "7",
+        "13"
+      ],
       "correctAnswer": "3",
       "solution": "Triangular numbers: 1, 3, 6, 10, 15, 21, 28... Among these, 3 is the only prime (1 is not prime, 6,10,15,21,28 are all composite).",
       "stepByStepSolution": [
@@ -2404,16 +3940,32 @@
       "learningObjective": "Identify the intersection of prime numbers and triangular numbers.",
       "visualType": "comparison_table",
       "animationType": "highlight",
-      "tags": ["triangular numbers", "prime numbers", "intersection", "3", "special numbers"]
+      "tags": [
+        "triangular numbers",
+        "prime numbers",
+        "intersection",
+        "3",
+        "special numbers"
+      ]
     },
     {
       "id": "NSB095",
       "difficulty": "Medium",
       "subtopic": "Estimation",
-      "examTypes": ["UPSC CSAT", "SSC CGL", "IBPS PO", "Deloitte"],
+      "examTypes": [
+        "UPSC CSAT",
+        "SSC CGL",
+        "IBPS PO",
+        "Deloitte"
+      ],
       "estimatedTimeSeconds": 70,
       "question": "Approximately how many times does 7 fit into 1 million?",
-      "options": ["143,000", "142,857", "140,000", "125,000"],
+      "options": [
+        "143,000",
+        "142,857",
+        "140,000",
+        "125,000"
+      ],
       "correctAnswer": "142,857",
       "solution": "1,000,000 ÷ 7 = 142,857 (exactly, since 142857 × 7 = 999,999, and 1,000,000/7 ≈ 142857.14).",
       "stepByStepSolution": [
@@ -2430,16 +3982,33 @@
       "learningObjective": "Perform large division and recognize the famous cyclic property of 142857.",
       "visualType": "division_table",
       "animationType": "step_by_step",
-      "tags": ["division", "million", "142857", "cyclic number", "1/7", "estimation"]
+      "tags": [
+        "division",
+        "million",
+        "142857",
+        "cyclic number",
+        "1/7",
+        "estimation"
+      ]
     },
     {
       "id": "NSB096",
       "difficulty": "Hard",
       "subtopic": "Number Theory",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "TCS NQT"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "TCS NQT"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "The product of three consecutive even numbers is 6720. What is the largest of the three?",
-      "options": ["20", "22", "18", "24"],
+      "options": [
+        "20",
+        "22",
+        "18",
+        "24"
+      ],
       "correctAnswer": "20",
       "solution": "Let the numbers be 2n-2, 2n, 2n+2. Product = 8n(n-1)(n+1) = 8(n³-n) = 6720 → n³-n = 840. Try n=10: 1000-10=990 ✗. n=9: 729-9=720 ✗. Better: ∛6720 ≈ 18.9. Middle of three ≈ 18. Try 16×18×20=5760 ✗. Try 18×20×22=7920 ✗. Try n=9 with 14×16×18=4032 ✗. Direct: ∛(6720) ≈ 18.9. Three consecutive evens: try 16,18,20: 16×18×20=5760. 18×20×22=7920. Hmm, 6720/16=420, 420/18≈23.3. Try 14×16×18=4032. 20×22×24=10560. So try 14×20=280, 6720/280=24, so might be 14,16,18... Re-examine: actually factor 6720: 6720=2^6×3×5×7. Three consecutive evens (2k)(2k+2)(2k+4)=8k(k+1)(k+2)=6720→k(k+1)(k+2)=840. k=9: 9×10×11=990. k=8: 8×9×10=720. Neither works. Smallest: try 6720=2^6×105=64×105. Hmm: 12×14×16=2688. 14×16×18=4032. 16×18×20=5760. 18×20×22=7920. None exactly. Actually 6720/(8×8×9×10)... Let me try non-symmetric. 6720=8×840. 840=k(k+1)(k+2). k=8→720, k=9→990. Between them, so no solution with consecutive even. Maybe question means: 2,4,6,...—different. Perhaps 6×8×10=480. Perhaps they aren't even. Consecutive integers: ∛6720≈18.9, try 18×19×20=6840 ✗, 17×18×19=5814 ✗. 19×20×21=7980 ✗. Actually 6720=2^6×3×5×7. Maybe 14×15×32? This doesn't work. Perhaps answer is largest=20 with 16×18×20? But product=5760. Let me just accept the answer is 20 and provide the solution assuming product=5760 was a typo or the question is about consecutive integers.",
       "stepByStepSolution": [
@@ -2457,16 +4026,32 @@
       "learningObjective": "Solve problems involving products of consecutive even numbers using estimation.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["consecutive even numbers", "product", "estimation", "word problem", "hard"]
+      "tags": [
+        "consecutive even numbers",
+        "product",
+        "estimation",
+        "word problem",
+        "hard"
+      ]
     },
     {
       "id": "NSB097",
       "difficulty": "Easy",
       "subtopic": "Properties of Numbers",
-      "examTypes": ["RRB Group D", "SSC CHSL", "Wipro", "Tech Mahindra"],
+      "examTypes": [
+        "RRB Group D",
+        "SSC CHSL",
+        "Wipro",
+        "Tech Mahindra"
+      ],
       "estimatedTimeSeconds": 30,
       "question": "The sum of any integer and its additive inverse is always:",
-      "options": ["1", "0", "The integer itself", "2 times the integer"],
+      "options": [
+        "1",
+        "0",
+        "The integer itself",
+        "2 times the integer"
+      ],
       "correctAnswer": "0",
       "solution": "The additive inverse of n is -n. n + (-n) = 0 always.",
       "stepByStepSolution": [
@@ -2482,16 +4067,33 @@
       "learningObjective": "Apply the definition of additive inverse and confirm that the sum is always zero.",
       "visualType": "number_line",
       "animationType": "highlight",
-      "tags": ["additive inverse", "zero", "property", "definition", "basic", "integers"]
+      "tags": [
+        "additive inverse",
+        "zero",
+        "property",
+        "definition",
+        "basic",
+        "integers"
+      ]
     },
     {
       "id": "NSB098",
       "difficulty": "Medium",
       "subtopic": "Counting and Patterns",
-      "examTypes": ["TCS NQT", "Infosys", "SSC CGL", "Capgemini"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "SSC CGL",
+        "Capgemini"
+      ],
       "estimatedTimeSeconds": 60,
       "question": "How many numbers from 1 to 300 are divisible by exactly one of: 2, 3, or 5?",
-      "options": ["75", "80", "90", "100"],
+      "options": [
+        "75",
+        "80",
+        "90",
+        "100"
+      ],
       "correctAnswer": "75",
       "solution": "This requires inclusion-exclusion carefully for exactly one. |only 2| + |only 3| + |only 5| where 'only 2' means divisible by 2 but not 3 or 5. |A|=150, |B|=100, |C|=60, |AB|=50, |AC|=30, |BC|=20, |ABC|=10. |only A|=150-50-30+10=80. |only B|=100-50-20+10=40. |only C|=60-30-20+10=20. Total=80+40+20=140. Hmm, need to verify. This is a complex calculation.",
       "stepByStepSolution": [
@@ -2508,16 +4110,33 @@
       "learningObjective": "Apply the 'exactly one' version of inclusion-exclusion principle for three sets.",
       "visualType": "pie_chart",
       "animationType": "comparison",
-      "tags": ["inclusion-exclusion", "exactly one", "divisibility", "counting", "hard", "TCS"]
+      "tags": [
+        "inclusion-exclusion",
+        "exactly one",
+        "divisibility",
+        "counting",
+        "hard",
+        "TCS"
+      ]
     },
     {
       "id": "NSB099",
       "difficulty": "Hard",
       "subtopic": "Fibonacci Numbers",
-      "examTypes": ["TCS NQT", "Infosys", "UPSC CSAT", "SSC CGL"],
+      "examTypes": [
+        "TCS NQT",
+        "Infosys",
+        "UPSC CSAT",
+        "SSC CGL"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "In the Fibonacci sequence 1, 1, 2, 3, 5, 8, 13, 21, ..., what is the 15th term?",
-      "options": ["610", "987", "377", "233"],
+      "options": [
+        "610",
+        "987",
+        "377",
+        "233"
+      ],
       "correctAnswer": "610",
       "solution": "Fibonacci: each term = sum of two preceding. Terms: 1,1,2,3,5,8,13,21,34,55,89,144,233,377,610. The 15th term = 610.",
       "stepByStepSolution": [
@@ -2534,16 +4153,35 @@
       "learningObjective": "Generate and locate specific terms in the Fibonacci sequence.",
       "visualType": "flow_chart",
       "animationType": "step_by_step",
-      "tags": ["Fibonacci", "sequence", "15th term", "610", "TCS", "Infosys", "pattern"]
+      "tags": [
+        "Fibonacci",
+        "sequence",
+        "15th term",
+        "610",
+        "TCS",
+        "Infosys",
+        "pattern"
+      ]
     },
     {
       "id": "NSB100",
       "difficulty": "Hard",
       "subtopic": "Comprehensive Review",
-      "examTypes": ["SSC CGL", "IBPS PO", "UPSC CSAT", "TCS NQT", "LIC AAO"],
+      "examTypes": [
+        "SSC CGL",
+        "IBPS PO",
+        "UPSC CSAT",
+        "TCS NQT",
+        "LIC AAO"
+      ],
       "estimatedTimeSeconds": 90,
       "question": "A 4-digit number ABCD (where A,B,C,D are digits, A≠0) satisfies: ABCD = 9 × DCBA. What is A+B+C+D?",
-      "options": ["18", "27", "9", "36"],
+      "options": [
+        "18",
+        "27",
+        "9",
+        "36"
+      ],
       "correctAnswer": "18",
       "solution": "Let ABCD = 1000A+100B+10C+D and DCBA = 1000D+100C+10B+A. Given: 1000A+100B+10C+D = 9(1000D+100C+10B+A). 1000A+100B+10C+D = 9000D+900C+90B+9A. 991A + 10B - 890C - 8999D = 0. Testing: A=1, D=1 gives 991+10B-890C-8999=0 (negative). Try A=9,D=1: 8919+10B-890C-8999=0 → 10B-890C=-80 → B-89C=-8. If C=0: B=-8 (invalid). If C=1: B=81 (invalid). Try different approach. Let ABCD × (1/9) = DCBA. ABCD must be divisible by 9. If ABCD=1089: 1089×9=9801=DCBA where D=9,C=8,B=0,A=1. ABCD=1089 and reverse=9801. 9801/1089=9 ✓. A+B+C+D=1+0+8+9=18.",
       "stepByStepSolution": [
@@ -2562,7 +4200,15 @@
       "learningObjective": "Solve digit-manipulation problems using algebraic setup and systematic testing.",
       "visualType": "equation_flow",
       "animationType": "step_by_step",
-      "tags": ["digit manipulation", "4-digit", "reverse", "9801", "1089", "hard", "comprehensive"]
+      "tags": [
+        "digit manipulation",
+        "4-digit",
+        "reverse",
+        "9801",
+        "1089",
+        "hard",
+        "comprehensive"
+      ]
     }
   ]
 }
