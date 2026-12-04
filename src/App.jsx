@@ -35,7 +35,7 @@ const HexawareMockLanding = lazy(() => import('./pages/HexawareMockLanding'));
 const HexawareAptitudeTest = lazy(() => import('./pages/HexawareAptitudeTest'));
 const HexawareAptitudeResults = lazy(() => import('./pages/HexawareAptitudeResults'));
 const StreakLeaderboardPage = lazy(() => import('./pages/StreakLeaderboardPage'));
-const ResumeInterviewPage = lazy(() => import('./pages/ResumeInterviewPage'));
+const ResumeInterviewPage = lazy(() => import('./pages/InterviewMeeting'));
 
 import { signInWithGoogle } from './services/authService';
 import { getSystemSettings } from './repositories/adminRepository';

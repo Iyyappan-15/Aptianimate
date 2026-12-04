@@ -1,6 +1,5 @@
 // src/services/aiInterviewService.js
 
-const GROQ_API_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const MODEL_CONVERSATION = 'llama-3.1-8b-instant';
 const MODEL_EVALUATION = 'llama-3.3-70b-versatile';
 
@@ -56,53 +55,9 @@ export function saveGroqKey(key, target = 'both') {
   }
 }
 
-const PROXY_API_URL = '/api/interview';
-
-/**
- * Executes a Groq completion request.
- * Tries the secure serverless proxy (/api/interview) first so the secret key stays hidden on the server.
- * If the proxy is unavailable (e.g. running in standard local Vite dev), falls back to direct client call if clientApiKey is provided.
- */
-async function executeGroqRequest({ model, messages, temperature = 0.7, max_tokens = 150, clientApiKey }) {
-  // 1. Try secure serverless proxy (Zero key exposure in browser + server rate limiting)
-  try {
-    const proxyRes = await fetch(PROXY_API_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model, messages, temperature, max_tokens })
-    });
-    if (proxyRes.ok) {
-      const data = await proxyRes.json();
-      return data;
-    }
-    // Enforce server-side rate-limit / validation rejections instead of bypassing them
-    if (proxyRes.status === 429 || proxyRes.status === 400 || proxyRes.status === 403) {
-      const errJson = await proxyRes.json().catch(() => ({}));
-      throw new Error(errJson.error || `Request rejected (${proxyRes.status}).`);
-    }
-  } catch (err) {
-    if (err?.message && /Too many requests|Forbidden|Invalid|too large/i.test(err.message)) {
-      throw err;
-    }
-    // Serverless proxy not accessible in current environment (e.g. local Vite dev)
-  }
-
-  // 2. Direct fallback ONLY in local dev or if the user explicitly supplied a custom key
-  if (clientApiKey && (import.meta.env.DEV || localStorage.getItem('aptianimate_groq_interview_key') || localStorage.getItem('aptianimate_groq_key'))) {
-    const directRes = await fetch(GROQ_API_URL, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Authorization': `Bearer ${clientApiKey}`
-      },
-      body: JSON.stringify({ model, messages, temperature, max_tokens })
-    });
-    if (directRes.ok) {
-      return await directRes.json();
-    }
-  }
-
-  throw new Error('Groq execution failed.');
+// Offline compatibility for legacy components. Active meetings use the Gemini backend.
+async function executeGroqRequest() {
+  throw new Error('The legacy interview provider is retired.');
 }
 
 /**

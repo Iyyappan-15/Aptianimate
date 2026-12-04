@@ -3,54 +3,7 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { analyzeUserResume } from '../api/groqApi';
 
-// ── Dynamic Script Loaders for CDN Parsing ──────────────────────────────────────
-async function loadPdfJS() {
-  if (window.pdfjsLib) return window.pdfjsLib;
-  return new Promise((resolve, reject) => {
-    const script = document.createElement('script');
-    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js';
-    script.onload = () => {
-      window.pdfjsLib = window['pdfjs-dist/build/pdf'];
-      window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.worker.min.js';
-      resolve(window.pdfjsLib);
-    };
-    script.onerror = () => reject(new Error('Failed to load PDF parsing library.'));
-    document.head.appendChild(script);
-  });
-}
-
-async function loadMammoth() {
-  if (window.mammoth) return window.mammoth;
-  return new Promise((resolve, reject) => {
-    const script = document.createElement('script');
-    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js';
-    script.onload = () => { resolve(window.mammoth); };
-    script.onerror = () => reject(new Error('Failed to load DOCX parsing library.'));
-    document.head.appendChild(script);
-  });
-}
-
-// ── Text Extraction Helpers ─────────────────────────────────────────────────────
-async function extractTextFromPDF(file) {
-  const pdfjsLib = await loadPdfJS();
-  const arrayBuffer = await file.arrayBuffer();
-  const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
-  let text = '';
-  for (let i = 1; i <= pdf.numPages; i++) {
-    const page = await pdf.getPage(i);
-    const textContent = await page.getTextContent();
-    const pageText = textContent.items.map(item => item.str).join(' ');
-    text += pageText + '\n';
-  }
-  return text;
-}
-
-async function extractTextFromDOCX(file) {
-  const mammoth = await loadMammoth();
-  const arrayBuffer = await file.arrayBuffer();
-  const result = await mammoth.extractRawText({ arrayBuffer });
-  return result.value;
-}
+import {extractTextFromPDF,extractTextFromDOCX} from '../utils/resumeParser';
 
 // SHA-256 calculation for file contents (local only)
 async function getFileHash(file) {
@@ -438,6 +391,7 @@ ${analysisResult.detectedProjects.map(p => `• ${p.name} (${p.technologies.join
                 </motion.p>
               </motion.div>
 
+              <a href="/resume-interview">Create a résumé interview meeting →</a>
               {/* Error Banner */}
               <AnimatePresence>
                 {errorMsg && (
@@ -718,6 +672,7 @@ ${analysisResult.detectedProjects.map(p => `• ${p.name} (${p.technologies.join
                   >
                     🎯 Practice Questions ({analysisResult.questions.length})
                   </motion.button>
+                  <a href="/resume-interview?report=1">Start interview with this résumé →</a>
                 </div>
               </motion.div>
 

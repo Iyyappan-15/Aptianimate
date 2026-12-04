@@ -1,0 +1,62 @@
+.interview-meeting{width:min(100%,780px);margin:0 auto;padding:clamp(16px,4vw,36px);color:var(--text-main)}
+.interview-meeting section{padding:clamp(18px,4vw,32px);margin:16px 0;border:1px solid var(--border);border-radius:20px;background:var(--surface)}
+.interview-meeting h1,.interview-meeting h2{letter-spacing:-.035em;margin-bottom:.5em}
+.interview-meeting label{display:block;margin:16px 0;font-weight:650}
+.interview-meeting textarea,.interview-meeting input:not([type=checkbox]){display:block;width:100%;box-sizing:border-box;padding:12px;margin-top:6px;border:1px solid var(--border);border-radius:9px;background:var(--surface2);color:var(--text-main);font:inherit}
+.interview-meeting button{padding:9px 15px;margin:4px 5px 4px 0;background:var(--surface2);color:var(--text-main);border:1px solid var(--border);border-radius:9px;cursor:pointer;font-weight:700}
+.interview-meeting button:disabled{opacity:.55;cursor:default}
+.interview-meeting section>button:first-of-type,.interview-meeting button:focus-visible{border-color:var(--violet)}
+.interview-meeting p,.interview-meeting blockquote{line-height:1.55}
+.interview-meeting [role=alert]{padding:12px;border-left:3px solid var(--amber);background:var(--surface2)}
+.meeting-robot{margin:0;text-align:center;padding:12px;border-radius:16px;background:radial-gradient(ellipse at center,#203d52,#101d30);color:#caeef8}
+.meeting-robot>div{height:clamp(124px,23vh,215px)}
+.meeting-robot figcaption,.meeting-time{font-weight:650;font-size:.9rem}
+.meeting-time{padding:12px 0;color:var(--text-sec)}
+.interview-meeting article{padding:12px 0;border-bottom:1px solid var(--border)}
+.interview-meeting blockquote{margin:8px 0;padding-left:12px;border-left:3px solid var(--teal)}
+@media print{body:has(.interview-meeting) :is(nav,header,footer,button){display:none!important}.interview-meeting section{border:0}.interview-meeting article{break-inside:avoid}}
+.interview-meeting select{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--surface2);color:var(--text-main);font:inherit}
+.interview-meeting :is(select,textarea,input,button):focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+.meeting-turn{display:grid;gap:12px}
+.meeting-turn header,.turn-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.meeting-turn header{font-size:.87rem;color:var(--text-sec)}
+.meeting-turn header strong{font-variant-numeric:tabular-nums}
+.meeting-turn progress{accent-color:var(--teal);height:6px;width:100%}
+.meeting-turn h3{font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.45;margin:.3em 0}
+.meeting-turn .turn-status{margin:0;padding:9px 14px;border-inline-start:3px solid var(--teal);background:var(--surface2);border-radius:4px 10px 10px 4px;font-weight:650;font-variant-numeric:tabular-nums}
+.turn-tools{justify-content:flex-start}
+.interview-meeting .turn-primary{background:#5040ad;color:white;border-color:#5040ad}
+.meeting-turn textarea:disabled{opacity:.65}
+.meeting-turn label{margin:3px 0}
+.interview-meeting:has(.studio-room,.report-sheet){width:min(100%,1120px)}
+.studio-room{display:grid;grid-template-columns:minmax(200px,.65fr) minmax(0,1.4fr);gap:24px;align-items:start}
+.studio-room .studio-host{position:sticky;top:80px}.studio-host h2{margin:.65em 0}
+.studio-room .meeting-robot{padding:24px 10px}.studio-room .meeting-robot>div{height:195px}
+.studio-room>label,.studio-room>p{grid-column:2;margin:0}
+.response-choice{display:flex;flex-wrap:wrap;gap:12px;border:0;margin:24px 0;padding:0}
+.response-choice legend{font-size:1.3rem;font-weight:750;margin-bottom:10px}
+.interview-meeting .response-choice label{display:flex;align-items:center;gap:12px;flex:1 1 200px;margin:0;padding:16px;border:1px solid var(--border);border-radius:12px;cursor:pointer}
+.interview-meeting .response-choice input[type=radio]{width:auto;margin:0;accent-color:var(--violet)}
+.response-choice label:has(:checked){background:var(--surface2);outline:2px solid var(--violet)}
+.response-choice small,.report-sheet small{display:block;color:var(--text-sec);line-height:1.5}
+.report-overview{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:15px;border-bottom:2px solid var(--teal);padding-bottom:20px}
+.report-grade{font-size:clamp(1.5rem,4vw,2.7rem);letter-spacing:-.05em}
+.report-sheet h2{margin:1em 0 .3em}.report-overview h2{margin:.15em 0}
+.skill-reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.interview-meeting .skill-reviews article{padding:16px;background:var(--surface2);border:1px solid var(--border);border-radius:12px}
+.skill-reviews meter{display:block;width:100%;margin:4px 0}
+.report-sheet :is(p,blockquote,h3){overflow-wrap:anywhere}.report-sheet :is(blockquote,.report-transcript p){white-space:pre-wrap}
+.report-transcript article small{font-weight:700}.report-transcript h3{margin:.4em 0 .85em}
+@media(max-width:720px){.studio-room,.skill-reviews{grid-template-columns:minmax(0,1fr)}.studio-room .studio-host{position:static}.studio-room .meeting-robot>div{height:100px}.studio-room>label,.studio-room>p{grid-column:1}}
+.interview-meeting .report-overview{padding:clamp(16px,3vw,32px);background:linear-gradient(108deg,#173f4d,#263359 82%);border:0;border-radius:16px;color:#fff}
+.report-overview h2,.report-overview p,.interview-meeting .report-overview small{color:inherit}
+.interview-meeting .report-overview small{color:#aee8df;font-weight:750}
+.report-overview .report-grade{color:#e2fff6;line-height:1.25}
+.practice-focus{margin:20px 0 28px;padding:14px 18px;border-inline-start:4px solid #d59631;background:color-mix(in srgb,#d59631 12%,var(--surface));border-radius:0 12px 12px 0}
+.practice-focus h3,.practice-focus p{margin:.3em 0}
+.interview-meeting .skill-reviews article{--skill-accent:#8c7acf;border-top:3px solid var(--skill-accent);background:color-mix(in srgb,var(--skill-accent) 8%,var(--surface));padding:18px}
+.interview-meeting .skill-reviews article:nth-child(3n+2){--skill-accent:#29a69b}
+.interview-meeting .skill-reviews article:nth-child(3n){--skill-accent:#548ed3}
+.skill-track{height:6px;border-radius:3px;background:var(--border);overflow:hidden;margin:8px 0 14px}
+.skill-track span{height:100%;display:block;background:var(--skill-accent)}
+.report-transcript article{padding-inline-start:14px;border-inline-start:2px solid var(--teal);margin:16px 0}
