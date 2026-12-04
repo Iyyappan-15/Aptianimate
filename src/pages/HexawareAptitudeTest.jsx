@@ -1,3 +1,4 @@
+import {beginCoding,checkCodingAccess,codingEnabled,hostedCoding,resultsKey} from '../services/hexawareCoding';
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { mockTestService } from '../services/mockTestService';
@@ -53,7 +54,7 @@ function PreTestScreen({ onStart }) {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '32px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
             <span style={{ color: '#8b5cf6', fontSize: '1.2rem' }}>⏱️</span>
-            <span style={{ color: 'var(--text)' }}><strong>Part 1:</strong> Aptitude (50 mins, 50 Qs)</span>
+            <span style={{ color: 'var(--text)' }}><strong>Part 1:</strong> Aptitude (60 mins, up to 60 questions)</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
             <span style={{ color: '#ec4899', fontSize: '1.2rem' }}>💻</span>
@@ -65,6 +66,7 @@ function PreTestScreen({ onStart }) {
           </div>
         </div>
 
+        {codingEnabled&&<p><strong>Part 3:</strong> Coding (45 minutes, 3 problems). Up to 70 MCQ marks plus 30 coding marks.</p>}
         <label style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '32px', cursor: 'pointer' }}>
           <input 
             type="checkbox" 
@@ -233,13 +235,21 @@ function SectionView({
 // ──────────────────────────────────────────────────────────
 export default function HexawareAptitudeTest({ navigate }) {
   const [phase, setPhase] = useState('instructions'); // instructions | loading | test | results
+  const [startError,setStartError]=useState('');
   const [sectionsConfig, setSectionsConfig] = useState([]);
   const [sessionId] = useState(generateSessionId);
+  const [canCode, setCanCode] = useState(!hostedCoding && codingEnabled);
 
   // ── Start test: fetch questions ───────────────────────
   const handleStart = useCallback(async () => {
     setPhase('loading');
     try {
+      let allowCoding = !hostedCoding && codingEnabled;
+      if (hostedCoding) {
+        const access = await checkCodingAccess();
+        allowCoding = access.status === 'invited';
+      }
+      setCanCode(allowCoding);
       const config = mockTestService.getConfig('Hexaware');
       
       // Load both sections
@@ -259,15 +269,18 @@ export default function HexawareAptitudeTest({ navigate }) {
       setPhase('test');
     } catch (err) {
       console.error('Failed to load questions:', err);
+      setStartError(err.message);
       setPhase('error');
     }
   }, []);
 
   // ── Final Submit ──────────────────────────────────────
-  const handleOverallSubmit = useCallback(({ state }) => {
-    sessionStorage.setItem('mock_test_results', JSON.stringify(state));
-    navigate('Hexaware-ninja-mock/results');
-  }, [navigate]);
+  const handleOverallSubmit = useCallback(({ state, forced=false }) => {
+    if(canCode&&forced){sessionStorage.setItem(resultsKey,JSON.stringify({...state,coding:{score:0,total:30,timeUsed:0,problems:[],reason:'Mock automatically submitted before coding.'}}));navigate('hexaware-mock/results');return;}
+    if(canCode){beginCoding(state);navigate('hexaware-mock/coding');return;}
+    sessionStorage.setItem(resultsKey, JSON.stringify(state));
+    navigate('hexaware-mock/results');
+  }, [canCode, navigate]);
 
   if (phase === 'instructions') {
     return <PreTestScreen onStart={handleStart} />;
@@ -297,7 +310,7 @@ export default function HexawareAptitudeTest({ navigate }) {
         justifyContent: 'center', textAlign: 'center', gap: '12px', padding: '40px 20px',
       }}>
         <div style={{ fontSize: '3rem' }}>❌</div>
-        <h2 style={{ color: 'var(--text)' }}>Failed to Load Questions</h2>
+        <h2 style={{ color: 'var(--text)' }}>Unable to start the mock</h2><p>{startError}</p>
         <button
           onClick={handleStart}
           style={{
@@ -350,7 +363,7 @@ function TestRunner({ sectionsConfig, sessionId, onOverallSubmit }) {
         setCheatStrikes(prev => {
           const newStrikes = prev + 1;
           if (newStrikes >= 4) {
-             onOverallSubmit({ state: stateRef.current });
+             onOverallSubmit({ state: stateRef.current, forced:true });
           } else {
              setShowCheatWarning(true);
           }
@@ -447,3 +460,4 @@ function TestRunner({ sectionsConfig, sessionId, onOverallSubmit }) {
     </>
   );
 }
+

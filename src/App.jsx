@@ -9,6 +9,8 @@ import SplashScreen from './components/SplashScreen';
 import DoodleOverlay from './components/DoodleOverlay';
 import UsernameModal from './components/UsernameModal';
 
+import {codingEnabled} from './services/hexawareCoding';
+
 // Lazy-loaded pages
 const CategoryPage = lazy(() => import('./pages/CategoryPage'));
 const PracticePage = lazy(() => import('./pages/PracticePage'));
@@ -32,6 +34,7 @@ const TcsNinjaAptitudeTest = lazy(() => import('./pages/TcsNinjaAptitudeTest'));
 const TcsNinjaAptitudeResults = lazy(() => import('./pages/TcsNinjaAptitudeResults'));
 
 const HexawareMockLanding = lazy(() => import('./pages/HexawareMockLanding'));
+const HexawareCoding = lazy(() => import('./pages/HexawareCoding'));
 const HexawareAptitudeTest = lazy(() => import('./pages/HexawareAptitudeTest'));
 const HexawareAptitudeResults = lazy(() => import('./pages/HexawareAptitudeResults'));
 const StreakLeaderboardPage = lazy(() => import('./pages/StreakLeaderboardPage'));
@@ -213,6 +216,8 @@ function App() {
     pageComponent = <TcsNinjaAptitudeTest navigate={navigate} />;
   } else if (route === 'tcs-ninja-mock') {
     pageComponent = <TcsNinjaMockLanding navigate={navigate} />;
+  } else if (codingEnabled && route === 'hexaware-mock/coding') {
+    pageComponent = <HexawareCoding navigate={navigate} />;
   } else if (route === 'hexaware-mock/results') {
     pageComponent = <HexawareAptitudeResults navigate={navigate} />;
   } else if (route === 'hexaware-mock/aptitude') {
