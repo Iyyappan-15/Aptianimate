@@ -1,5 +1,6 @@
+import {resultsKey} from '../services/hexawareCoding';
 import { useState, useEffect, useMemo } from 'react';
-import { motion } from 'framer-motion';
+import './HexawareCoding.css';
 
 function pad(n) { return String(n).padStart(2, '0'); }
 
@@ -70,7 +71,7 @@ export default function HexawareAptitudeResults({ navigate }) {
 
   useEffect(() => {
     try {
-      const saved = sessionStorage.getItem('mock_test_results');
+      const saved = sessionStorage.getItem(resultsKey) || sessionStorage.getItem('mock_test_results');
       if (saved) {
         setResultsState(JSON.parse(saved));
       }
@@ -94,6 +95,13 @@ export default function HexawareAptitudeResults({ navigate }) {
       totalTime += sec.totalSeconds;
     });
 
+    if(resultsState.coding){
+      totalCorrect+=resultsState.coding.score;
+      totalQs+=resultsState.coding.total;
+      totalTimeUsed+=resultsState.coding.timeUsed;
+      totalTime+=45*60;
+    }
+    if(resultsState.combined){totalCorrect=resultsState.combined.score;totalQs=resultsState.combined.total;}
     const overallPct = totalQs > 0 ? Math.round((totalCorrect / totalQs) * 100) : 0;
 
     return {
@@ -108,216 +116,22 @@ export default function HexawareAptitudeResults({ navigate }) {
     };
   }, [resultsState]);
 
-  if (!resultsState) {
-    return (
-      <div style={{
-        minHeight: '60vh', display: 'flex', flexDirection: 'column', alignItems: 'center',
-        justifyContent: 'center', gap: '20px', color: 'var(--text)', textAlign: 'center',
-      }}>
-        <div style={{
-          fontSize: '4rem', padding: '32px', background: 'var(--bg)', borderRadius: '50%',
-          boxShadow: '0 20px 40px rgba(0,0,0,0.2)', border: '1px solid rgba(255,255,255,0.05)'
-        }}>📋</div>
-        <h2 style={{ color: 'var(--text)', fontSize: '2rem', fontWeight: 800 }}>No Results Found</h2>
-        <p style={{ maxWidth: '400px', lineHeight: 1.6, marginBottom: '16px' }}>
-          It looks like you haven't taken a test recently, or your results have expired.
-        </p>
-        <button
-          onClick={() => navigate('Hexaware-ninja-mock')}
-          style={{
-            padding: '14px 32px', borderRadius: '12px', border: 'none',
-            background: 'linear-gradient(135deg, var(--accent), #6d28d9)',
-            color: '#fff', fontWeight: 800, cursor: 'pointer', fontSize: '1.1rem',
-            boxShadow: '0 8px 24px rgba(139,92,246,0.3)', transition: 'transform 0.2s'
-          }}
-          onMouseEnter={e => e.currentTarget.style.transform = 'translateY(-2px)'}
-          onMouseLeave={e => e.currentTarget.style.transform = 'translateY(0)'}
-        >
-          Start a Mock Test
-        </button>
-      </div>
-    );
-  }
-
-  const renderSummaryCard = (title, stats, icon, accentColor = 'var(--accent)') => (
-    <div style={{
-      background: 'var(--bg)', backdropFilter: 'blur(10px)',
-      borderRadius: '24px', border: '1px solid var(--border)',
-      padding: '32px', flex: '1 1 300px', position: 'relative', overflow: 'hidden',
-      boxShadow: '0 12px 40px rgba(0,0,0,0.2)'
-    }}>
-      {/* Accent glow */}
-      <div style={{
-        position: 'absolute', top: -50, right: -50, width: 150, height: 150,
-        background: accentColor, filter: 'blur(80px)', opacity: 0.15, borderRadius: '50%', pointerEvents: 'none'
-      }} />
-
-      <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '32px' }}>
-        <div style={{
-          width: '56px', height: '56px', borderRadius: '16px', background: 'rgba(255,255,255,0.05)',
-          display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem',
-          border: '1px solid rgba(255,255,255,0.1)'
-        }}>
-          {icon}
-        </div>
-        <h3 style={{ margin: 0, color: 'var(--text)', fontSize: '1.4rem', fontWeight: 800 }}>{title}</h3>
-      </div>
-      
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '24px' }}>
-        <div style={{ background: 'var(--bg)', padding: '20px', borderRadius: '16px', border: '1px solid var(--border)' }}>
-          <div style={{ color: 'var(--text-h)', fontSize: '0.9rem', marginBottom: '8px', textTransform: 'uppercase', letterSpacing: '0.5px', fontWeight: 700 }}>Score</div>
-          <div style={{ color: 'var(--text-h)', fontSize: '2rem', fontWeight: 900 }}>
-            {stats.correct || stats.score} <span style={{ color: 'var(--text-h)', fontSize: '1.2rem', opacity: 0.6 }}>/ {stats.total}</span>
-          </div>
-        </div>
-        <div style={{ background: 'var(--bg)', padding: '20px', borderRadius: '16px', border: '1px solid var(--border)' }}>
-          <div style={{ color: 'var(--text-h)', fontSize: '0.9rem', marginBottom: '8px', textTransform: 'uppercase', letterSpacing: '0.5px', fontWeight: 700 }}>Accuracy</div>
-          <div style={{ color: accentColor, fontSize: '2rem', fontWeight: 900 }}>
-            {stats.percentage}%
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-
-  const renderDetailedStats = (stats) => (
-    <div style={{
-      background: 'var(--bg)', backdropFilter: 'blur(10px)',
-      borderRadius: '24px', border: '1px solid var(--border)',
-      padding: '32px', marginTop: '24px', boxShadow: '0 12px 40px rgba(0,0,0,0.05)'
-    }}>
-      <h3 style={{ margin: '0 0 24px 0', color: 'var(--text)', fontSize: '1.4rem', fontWeight: 800 }}>Detailed Analytics</h3>
-      <div style={{
-        display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: '16px'
-      }}>
-        {[
-          { label: 'Attempted', val: stats.attempted, icon: '📝' },
-          { label: 'Correct', val: stats.correct, color: '#10b981', icon: '✅' },
-          { label: 'Incorrect', val: stats.incorrect, color: '#ef4444', icon: '❌' },
-          { label: 'Skipped', val: stats.skipped, color: '#f59e0b', icon: '⏭️' },
-          { label: 'Accuracy', val: `${stats.accuracy}%`, icon: '🎯' },
-          { label: 'Time Used', val: formatTime(stats.timeUsed), icon: '⏱️' },
-          { label: 'Time Remaining', val: formatTime(stats.timeRemaining), icon: '⏳' },
-        ].map((item, i) => (
-          <div key={i} style={{
-            background: 'var(--bg)', padding: '20px', borderRadius: '16px',
-            border: '1px solid var(--border)', display: 'flex', flexDirection: 'column', gap: '8px'
-          }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ fontSize: '1.1rem' }}>{item.icon}</span>
-              <div style={{ color: 'var(--text-h)', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.5px' }}>{item.label}</div>
-            </div>
-            <div style={{ color: item.color || 'var(--text-h)', fontSize: '1.6rem', fontWeight: 900 }}>{item.val}</div>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-
-  const renderTopicAnalysis = (topics) => {
-    if (!topics || Object.keys(topics).length === 0) return null;
-    return (
-      <div style={{
-        background: 'var(--bg)', backdropFilter: 'blur(10px)',
-        borderRadius: '24px', border: '1px solid var(--border)',
-        padding: '32px', marginTop: '24px', boxShadow: '0 12px 40px rgba(0,0,0,0.05)'
-      }}>
-        <h3 style={{ margin: '0 0 24px 0', color: 'var(--text)', fontSize: '1.4rem', fontWeight: 800 }}>Topic Analysis (Recommendation Engine)</h3>
-        <div style={{ display: 'grid', gap: '16px' }}>
-          {Object.entries(topics).map(([topic, data]) => {
-            const pct = Math.round((data.correct / data.total) * 100);
-            return (
-              <div key={topic} style={{
-                display: 'flex', alignItems: 'center', gap: '20px',
-                background: 'var(--bg)', padding: '16px 20px', borderRadius: '16px',
-                border: '1px solid var(--border)'
-              }}>
-                <div style={{ width: '180px', fontSize: '1rem', color: 'var(--text-h)', fontWeight: 700, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                  {topic}
-                </div>
-                <div style={{ flex: 1, height: '10px', background: 'var(--border)', borderRadius: '99px', overflow: 'hidden' }}>
-                  <div style={{
-                    height: '100%', width: `${pct}%`,
-                    background: pct >= 75 ? 'linear-gradient(90deg, #10b981, #059669)' : pct >= 40 ? 'linear-gradient(90deg, #f59e0b, #d97706)' : 'linear-gradient(90deg, #ef4444, #dc2626)',
-                    borderRadius: '99px', transition: 'width 1s ease'
-                  }} />
-                </div>
-                <div style={{ width: '70px', textAlign: 'right', fontSize: '1rem', color: 'var(--text)', fontWeight: 600 }}>
-                  {data.correct} / {data.total}
-                </div>
-                <div style={{
-                  width: '60px', textAlign: 'right', fontSize: '1.1rem', fontWeight: 800,
-                  color: pct >= 75 ? '#10b981' : pct >= 40 ? '#f59e0b' : '#ef4444'
-                }}>
-                  {pct}%
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </div>
-    );
-  };
-
-  const activeStats = activeTab === 'overall' ? overall : sections[activeTab];
-
-  return (
-    <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} style={{ padding: '60px 24px', maxWidth: '1100px', margin: '0 auto' }}>
-      
-      {/* Header */}
-      <div style={{ textAlign: 'center', marginBottom: '40px' }}>
-        <h1 style={{ fontSize: '2.5rem', fontWeight: 900, marginBottom: '12px', background: 'linear-gradient(135deg, var(--text-h), var(--accent))', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-          Test Results
-        </h1>
-        <p style={{ color: 'var(--text-h)', fontSize: '1.1rem', opacity: 0.8 }}>Review your performance and identify areas for improvement.</p>
-      </div>
-
-      <div style={{
-        display: 'flex', gap: '12px', marginBottom: '40px', background: 'var(--border)',
-        padding: '8px', borderRadius: '100px', width: 'max-content', margin: '0 auto 40px auto', border: '1px solid var(--border)'
-      }}>
-        {['overall', 'aptitude', 'technical'].map(tab => (
-          <button
-            key={tab}
-            onClick={() => setActiveTab(tab)}
-            style={{
-              padding: '12px 32px', borderRadius: '100px',
-              background: activeTab === tab ? 'linear-gradient(135deg, #8b5cf6, #6d28d9)' : 'transparent',
-              color: activeTab === tab ? '#fff' : 'var(--text-h)',
-              fontWeight: 800, cursor: 'pointer', textTransform: 'capitalize', fontSize: '1rem',
-              border: 'none', transition: 'all 0.2s', boxShadow: activeTab === tab ? '0 4px 12px rgba(139,92,246,0.4)' : 'none'
-            }}
-            onMouseEnter={e => { if (activeTab !== tab) e.currentTarget.style.color = 'var(--accent)'; }}
-            onMouseLeave={e => { if (activeTab !== tab) e.currentTarget.style.color = 'var(--text-h)'; }}
-          >
-            {tab}
-          </button>
-        ))}
-      </div>
-
-      {activeTab === 'overall' && (
-        <motion.div initial={{ opacity: 0, scale: 0.98 }} animate={{ opacity: 1, scale: 1 }} style={{ display: 'flex', gap: '24px', flexWrap: 'wrap' }}>
-          {renderSummaryCard('Overall Performance', overall, '🏆', '#8b5cf6')}
-          {sections.aptitude && renderSummaryCard('Aptitude', sections.aptitude, '⏱️', '#3b82f6')}
-          {sections.technical && renderSummaryCard('Technical', sections.technical, '💻', '#10b981')}
-        </motion.div>
-      )}
-
-      {activeTab !== 'overall' && activeStats && (
-        <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }}>
-          <div style={{ display: 'flex', gap: '24px' }}>
-            {renderSummaryCard(
-              activeTab === 'aptitude' ? 'Aptitude Section' : 'Technical Section', 
-              activeStats, 
-              activeTab === 'aptitude' ? '⏱️' : '💻',
-              activeTab === 'aptitude' ? '#3b82f6' : '#10b981'
-            )}
-          </div>
-          {renderDetailedStats(activeStats)}
-          {renderTopicAnalysis(activeStats.topics)}
-        </motion.div>
-      )}
-
-    </motion.div>
-  );
+  if (!resultsState) return <div className="hx-room"><section className="hx-panel"><h1>No results yet</h1><p>Complete a Hexaware assessment to see your score here.</p><button onClick={()=>navigate('hexaware-mock')}>Choose a test</button></section></div>;
+  const coding=resultsState.coding;
+  const section=sections[activeTab];
+  const sectionIds=Object.keys(sections);
+  return <div className="hx-room hx-report">
+    <button className="hx-link" onClick={()=>navigate('hexaware-mock')}>← All Hexaware tests</button>
+    <h1>{sectionIds.length?'Mock test results':'Coding practice results'}</h1>
+    <section className="hx-score"><div><small>Overall Performance</small><strong>{overall.score} / {overall.total}</strong><p>Marks earned</p></div><div><strong>{overall.percentage}%</strong><p>{formatTime(overall.timeUsed)} used</p></div></section>
+    {sectionIds.length>0&&<nav className="hx-tabs" aria-label="Report sections">{['overall',...sectionIds].map(id=><button key={id} aria-pressed={id===activeTab} onClick={()=>setActiveTab(id)}>{id[0].toUpperCase()+id.slice(1)}</button>)}</nav>}
+    {activeTab==='overall'&&<>
+      {coding&&<section className="hx-panel"><h2>Coding · {coding.score} / {coding.total}</h2>{coding.reason&&<p>{coding.reason}</p>}
+      {coding.problems.map(p=><div className="hx-row" key={p.title}><strong>{p.title}</strong><strong>{p.points} / 10</strong><small>{p.passed} of {p.cases} private cases passed</small><progress aria-label={p.title+' cases passed'} value={p.passed} max={p.cases}/></div>)}</section>}
+      {sectionIds.map(id=><section className="hx-panel" key={id}><h2>{id[0].toUpperCase()+id.slice(1)} · {sections[id].correct} / {sections[id].total}</h2><p>{sections[id].attempted} attempted · {sections[id].skipped} skipped</p><button onClick={()=>setActiveTab(id)}>Review section</button></section>)}
+    </>}
+    {section&&<section className="hx-panel"><h2>Section performance</h2><dl>{Object.entries({Correct:section.correct,Incorrect:section.incorrect,Skipped:section.skipped,Attempted:section.attempted,Accuracy:section.accuracy+'%','Time used':formatTime(section.timeUsed),'Time remaining':formatTime(section.timeRemaining)}).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+    <h3>Topic breakdown</h3>{Object.entries(section.topics).map(([topic,data])=><div className="hx-row" key={topic}><strong>{topic}</strong><span>{data.correct} / {data.total}</span></div>)}</section>}
+    <button className="hx-primary" onClick={()=>navigate('hexaware-mock')}>Choose another test →</button>
+  </div>;
 }
