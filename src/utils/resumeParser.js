@@ -1,43 +1,12 @@
-// src/utils/resumeParser.js
-
-/**
- * Dynamically loads PDF.js from CDN with worker pre-configured.
- * Works seamlessly in client browsers without bundler worker issues.
- */
-export async function loadPdfJS() {
-  if (window.pdfjsLib) return window.pdfjsLib;
-  return new Promise((resolve, reject) => {
-    const script = document.createElement('script');
-    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js';
-    script.onload = () => {
-      const lib = window['pdfjs-dist/build/pdf'] || window.pdfjsLib;
-      if (lib) {
-        lib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.worker.min.js';
-        window.pdfjsLib = lib;
-        resolve(lib);
-      } else {
-        reject(new Error('PDF.js library object not found.'));
-      }
-    };
-    script.onerror = () => reject(new Error('Failed to load PDF parsing engine from CDN.'));
-    document.head.appendChild(script);
-  });
+export async function loadPdfJS(){
+  const [lib,worker]=await Promise.all([import('pdfjs-dist'),import('pdfjs-dist/build/pdf.worker.min.mjs?url')]);
+  lib.GlobalWorkerOptions.workerSrc=worker.default;
+  return lib;
 }
-
-/**
- * Dynamically loads Mammoth for DOCX support.
- */
-export async function loadMammoth() {
-  if (window.mammoth) return window.mammoth;
-  return new Promise((resolve, reject) => {
-    const script = document.createElement('script');
-    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js';
-    script.onload = () => resolve(window.mammoth);
-    script.onerror = () => reject(new Error('Failed to load DOCX parser.'));
-    document.head.appendChild(script);
-  });
+export async function loadMammoth(){
+  const module=await import('mammoth/mammoth.browser');
+  return module.default || module;
 }
-
 /**
  * Extracts raw text from an uploaded PDF file.
  */
@@ -51,10 +20,11 @@ export async function extractTextFromPDF(file) {
   for (let i = 1; i <= pdf.numPages; i++) {
     const page = await pdf.getPage(i);
     const content = await page.getTextContent();
-    const pageStrings = content.items.map(item => item.str);
+    const pageStrings = content.items.map(item => (item.str || '') + (item.hasEOL ? '\n' : ''));
     fullText += pageStrings.join(' ') + '\n';
   }
 
+  await loadingTask.destroy();
   return fullText.trim();
 }
 
