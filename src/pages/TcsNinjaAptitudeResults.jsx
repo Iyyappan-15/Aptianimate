@@ -1,3 +1,5 @@
+import { reportKey } from '../services/hexawareCoding';
+import { useAuth } from '../contexts/AuthContext';
 import { useState, useEffect, useMemo } from 'react';
 import { motion } from 'framer-motion';
 
@@ -65,12 +67,14 @@ function calculateSectionStats(sectionState) {
 }
 
 export default function TcsNinjaAptitudeResults({ navigate }) {
+  const { user } = useAuth();
+  const userId = user?.id;
   const [resultsState, setResultsState] = useState(null);
   const [activeTab, setActiveTab] = useState('overall'); // overall | aptitude | technical
 
   useEffect(() => {
     try {
-      const saved = sessionStorage.getItem('mock_test_results');
+      const saved = sessionStorage.getItem(reportKey('tcs-ninja', userId));
       if (saved) {
         setResultsState(JSON.parse(saved));
       }

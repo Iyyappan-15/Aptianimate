@@ -4,9 +4,10 @@ export const hostedCoding = import.meta.env.VITE_CODING_PROVIDER === 'onlinecomp
 export const codingEnabled = import.meta.env.DEV || hostedCoding;
 export const codingApi = (import.meta.env.VITE_API_URL || 'http://localhost:3001').replace(/\/$/, '') + '/api/coding/';
 
-export async function codingHeaders() {
+export async function codingHeaders(ownerId) {
   if (!hostedCoding) return {};
   const session = (await supabase?.auth.getSession())?.data?.session;
+  if (ownerId && session?.user?.id !== ownerId) throw Error('Account changed. Reopen your round.');
   if (!session) throw Error('Sign in with your invited account to start coding.');
   return { Authorization: 'Bearer ' + session.access_token };
 }
@@ -56,10 +57,10 @@ export async function checkCodingAccess(signal) {
   }
 }
 
-export async function fetchActiveCodingRound(signal) {
+export async function fetchActiveCodingRound(signal,track="hexaware") {
   if (!hostedCoding) return null;
   try {
-    const res = await fetch(codingApi + 'active', { headers: await codingHeaders(), signal });
+    const res = await fetch(codingApi + 'active?track='+encodeURIComponent(track), { headers: await codingHeaders(), signal });
     if (!res.ok) return null;
     const data = await res.json();
     return data?.active ? data : null;
@@ -68,36 +69,52 @@ export async function fetchActiveCodingRound(signal) {
   }
 }
 
-export const attemptKey = 'hexaware-coding-attempt-v1';
-export const resultsKey = 'hexaware-mock-results-v1';
-const localAttemptKey = (userId) => (userId ? `${attemptKey}:${userId}` : attemptKey);
+export function assessmentKey(track, kind, userId) {
+  return 'assessment-v2:' + track + ':' + kind + ':' + (userId || 'guest');
+}
+export const reportKey = (track, userId) => assessmentKey(track, 'results', userId);
 
-export function saveAttemptStorage(attempt, userId = null) {
+// Only legacy drafts explicitly owned by this account are safe to restore online.
+function attemptStorageKey(userId, track) {
+  const base = track === 'hexaware' ? 'hexaware-coding-attempt-v1' : track + '-attempt-v1';
+  if (userId) return base + ':' + userId;
+  return hostedCoding ? assessmentKey(track, 'attempt', null) : base;
+}
+
+export function saveAttemptStorage(attempt, userId, track = 'hexaware') {
+  const key = attemptStorageKey(userId, track);
   const raw = JSON.stringify(attempt);
-  sessionStorage.setItem(attemptKey, raw);
-  try {
-    localStorage.setItem(localAttemptKey(userId), raw);
-  } catch { /* ignore quota */ }
+  sessionStorage.setItem(key, raw);
+  try { localStorage.setItem(key, raw); } catch { /* session copy remains */ }
 }
 
-export function clearAttemptStorage(userId = null) {
-  sessionStorage.removeItem(attemptKey);
-  try {
-    localStorage.removeItem(localAttemptKey(userId));
-    if (userId) localStorage.removeItem(attemptKey);
-  } catch { /* ignore */ }
+export function clearAttemptStorage(userId, track = 'hexaware') {
+  const key = attemptStorageKey(userId, track);
+  sessionStorage.removeItem(key);
+  try { localStorage.removeItem(key); } catch { /* storage unavailable */ }
 }
 
-export function beginCoding(mcqState = null, userId = null) {
+export function beginCoding(mcqState = null, userId = null, track='hexaware') {
+  const current = hostedCoding && mcqState && readAttempt(userId, track);
+  if (current) {
+    // Keep the existing practice round intact until it has been finished.
+    const resumed = { ...current, nextAssessment: mcqState };
+    saveAttemptStorage(resumed, userId, track);
+    return resumed;
+  }
   const attempt = { token: crypto.randomUUID(), mcqState, drafts: {}, index: 0 };
-  saveAttemptStorage(attempt, userId);
+  saveAttemptStorage(attempt, userId, track);
   return attempt;
 }
 
-export function readAttempt(userId = null) {
+export function readAttempt(userId = null, track='hexaware') {
   try {
-    const raw = sessionStorage.getItem(attemptKey) || localStorage.getItem(localAttemptKey(userId));
-    return raw ? JSON.parse(raw) : null;
+    if (hostedCoding && !userId) return null;
+    const key = attemptStorageKey(userId, track);
+    let raw = sessionStorage.getItem(key);
+    try { raw = localStorage.getItem(key) || raw; } catch { /* session copy remains */ }
+    const saved = raw ? JSON.parse(raw) : null;
+    return saved?.token && saved.drafts && Number.isInteger(saved.index) ? saved : null;
   } catch {
     return null;
   }

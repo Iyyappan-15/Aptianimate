@@ -33,6 +33,7 @@ const TcsNinjaMockLanding = lazy(() => import('./pages/TcsNinjaMockLanding'));
 const TcsNinjaAptitudeTest = lazy(() => import('./pages/TcsNinjaAptitudeTest'));
 const TcsNinjaAptitudeResults = lazy(() => import('./pages/TcsNinjaAptitudeResults'));
 
+const InfosysCoding = lazy(() => import('./pages/InfosysCoding'));
 const HexawareMockLanding = lazy(() => import('./pages/HexawareMockLanding'));
 const HexawareCoding = lazy(() => import('./pages/HexawareCoding'));
 const HexawareAptitudeTest = lazy(() => import('./pages/HexawareAptitudeTest'));
@@ -183,6 +184,8 @@ function App() {
   };
 
   // Simple Hash Router
+  const companyAssessment = /^(tcs-ninja-mock|tcs-nqt|hexaware-mock|infosys-(mock|coding|advanced|foundations))(\/|$)/.test(route);
+  const assessmentOwner = companyAssessment ? user?.id || 'guest' : undefined;
   let pageComponent;
   let isRouteAdmin = route === 'admin' || route.startsWith('admin/');
 
@@ -210,12 +213,21 @@ function App() {
     pageComponent = <SavedPage navigate={navigate} />;
   } else if (route === 'progress') {
     pageComponent = <ProgressPage navigate={navigate} />;
+  } else if (codingEnabled && route==='tcs-nqt/coding') {
+    pageComponent=<HexawareCoding key="tcs-nqt" navigate={navigate} track="tcs-nqt"/>;
+  } else if (codingEnabled && route==='tcs-nqt/results') {
+    pageComponent=<HexawareAptitudeResults key="tcs-nqt" navigate={navigate} track="tcs-nqt"/>;
   } else if (route === 'tcs-ninja-mock/results') {
     pageComponent = <TcsNinjaAptitudeResults navigate={navigate} />;
   } else if (route === 'tcs-ninja-mock/aptitude') {
     pageComponent = <TcsNinjaAptitudeTest navigate={navigate} />;
   } else if (route === 'tcs-ninja-mock') {
     pageComponent = <TcsNinjaMockLanding navigate={navigate} />;
+  } else if (['infosys-coding','infosys-mock','infosys-mock/aptitude'].includes(route)) {
+    pageComponent=<InfosysCoding navigate={navigate} assessment={route.endsWith('/aptitude')}/>;
+  } else if ((codingEnabled || route==='infosys-mock/results') && /^infosys-(mock|foundations|advanced)\/(coding|results)$/.test(route)) {
+    const [track,screen]=route.split('/');
+    pageComponent=screen==='coding'?<HexawareCoding key={track} navigate={navigate} track={track}/>:<HexawareAptitudeResults key={track} navigate={navigate} track={track}/>;
   } else if (codingEnabled && route === 'hexaware-mock/coding') {
     pageComponent = <HexawareCoding navigate={navigate} />;
   } else if (route === 'hexaware-mock/results') {
@@ -459,8 +471,8 @@ function App() {
               </AdminRoute>
             ) : (
               <main style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
-                <Suspense fallback={<div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', height: '100%', color: 'var(--text)' }}>Loading Page...</div>}>
-                  {pageComponent}
+                <Suspense key={assessmentOwner} fallback={<div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', height: '100%', color: 'var(--text)' }}>Loading Page...</div>}>
+                  {companyAssessment && authLoading ? 'Loading account…' : pageComponent}
                 </Suspense>
               </main>
             )}

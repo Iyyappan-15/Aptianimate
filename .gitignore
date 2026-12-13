@@ -33,3 +33,9 @@ coverage
 .agents/
 skills-lock.json
 
+
+scratch/
+scripts/send_resend.js
+scripts/send_personalized_emails.mjs
+*.pem
+*.key

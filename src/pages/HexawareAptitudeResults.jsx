@@ -1,4 +1,5 @@
-import {resultsKey} from '../services/hexawareCoding';
+import { useAuth } from '../contexts/AuthContext';
+import {reportKey} from '../services/hexawareCoding';
 import { useState, useEffect, useMemo } from 'react';
 import './HexawareCoding.css';
 
@@ -25,7 +26,9 @@ function calculateSectionStats(sectionState) {
   const breakdown = questions.map((q) => {
     const userAnswer = answers[q.id];
     const isAttempted = !!userAnswer;
-    const isCorrect = isAttempted && userAnswer === q.correctAnswer;
+    const isCorrect = isAttempted && (sectionState.gradedIds
+      ? sectionState.gradedIds.includes(q.id)
+      : userAnswer === q.correctAnswer);
 
     if (!isAttempted) skipped++;
     else if (isCorrect) correct++;
@@ -65,13 +68,15 @@ function calculateSectionStats(sectionState) {
   };
 }
 
-export default function HexawareAptitudeResults({ navigate }) {
+export default function HexawareAptitudeResults({ navigate,track='hexaware' }) {
+  const { user } = useAuth();
+  const userId = user?.id;
   const [resultsState, setResultsState] = useState(null);
   const [activeTab, setActiveTab] = useState('overall'); // overall | aptitude | technical
 
   useEffect(() => {
     try {
-      const saved = sessionStorage.getItem(resultsKey) || sessionStorage.getItem('mock_test_results');
+      const saved = sessionStorage.getItem(reportKey(track, userId));
       if (saved) {
         setResultsState(JSON.parse(saved));
       }
@@ -116,22 +121,23 @@ export default function HexawareAptitudeResults({ navigate }) {
     };
   }, [resultsState]);
 
-  if (!resultsState) return <div className="hx-room"><section className="hx-panel"><h1>No results yet</h1><p>Complete a Hexaware assessment to see your score here.</p><button onClick={()=>navigate('hexaware-mock')}>Choose a test</button></section></div>;
+  if (!resultsState) return <div className="hx-room"><section className="hx-panel"><h1>No results yet</h1><p>Complete an assessment to see your score here.</p><button onClick={()=>navigate(track==='tcs-nqt'?'tcs-ninja-mock':track==='hexaware'?'hexaware-mock':'infosys-coding')}>Choose a test</button></section></div>;
   const coding=resultsState.coding;
   const section=sections[activeTab];
   const sectionIds=Object.keys(sections);
   return <div className="hx-room hx-report">
-    <button className="hx-link" onClick={()=>navigate('hexaware-mock')}>← All Hexaware tests</button>
-    <h1>{sectionIds.length?'Mock test results':'Coding practice results'}</h1>
+    <button className="hx-link" onClick={()=>navigate(track==='tcs-nqt'?'tcs-ninja-mock':track==='hexaware'?'hexaware-mock':'infosys-coding')}>← {track==='tcs-nqt'?'TCS mock tests':track==='hexaware'?'All Hexaware tests':'Infosys practice sets'}</button>
+    <h1>{sectionIds.length?'Mock test results':(track==='hexaware'?'Coding practice results':track==='tcs-nqt'?'TCS NQT coding results':'Infosys coding results')}</h1>
     <section className="hx-score"><div><small>Overall Performance</small><strong>{overall.score} / {overall.total}</strong><p>Marks earned</p></div><div><strong>{overall.percentage}%</strong><p>{formatTime(overall.timeUsed)} used</p></div></section>
     {sectionIds.length>0&&<nav className="hx-tabs" aria-label="Report sections">{['overall',...sectionIds].map(id=><button key={id} aria-pressed={id===activeTab} onClick={()=>setActiveTab(id)}>{id[0].toUpperCase()+id.slice(1)}</button>)}</nav>}
     {activeTab==='overall'&&<>
+      {resultsState.codingSkipped && <p>Coding not started. Only aptitude is included in your score.</p>}
       {coding&&<section className="hx-panel"><h2>Coding · {coding.score} / {coding.total}</h2>{coding.reason&&<p>{coding.reason}</p>}
       {coding.problems.map(p=><div className="hx-row" key={p.title}><strong>{p.title}</strong><strong>{p.points} / 10</strong><small>{p.passed} of {p.cases} private cases passed</small><progress aria-label={p.title+' cases passed'} value={p.passed} max={p.cases}/></div>)}</section>}
       {sectionIds.map(id=><section className="hx-panel" key={id}><h2>{id[0].toUpperCase()+id.slice(1)} · {sections[id].correct} / {sections[id].total}</h2><p>{sections[id].attempted} attempted · {sections[id].skipped} skipped</p><button onClick={()=>setActiveTab(id)}>Review section</button></section>)}
     </>}
     {section&&<section className="hx-panel"><h2>Section performance</h2><dl>{Object.entries({Correct:section.correct,Incorrect:section.incorrect,Skipped:section.skipped,Attempted:section.attempted,Accuracy:section.accuracy+'%','Time used':formatTime(section.timeUsed),'Time remaining':formatTime(section.timeRemaining)}).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
     <h3>Topic breakdown</h3>{Object.entries(section.topics).map(([topic,data])=><div className="hx-row" key={topic}><strong>{topic}</strong><span>{data.correct} / {data.total}</span></div>)}</section>}
-    <button className="hx-primary" onClick={()=>navigate('hexaware-mock')}>Choose another test →</button>
+    <button className="hx-primary" onClick={()=>navigate(track==='tcs-nqt'?'tcs-ninja-mock':track==='hexaware'?'hexaware-mock':'infosys-coding')}>Choose another test →</button>
   </div>;
 }
