@@ -1,4 +1,10 @@
+import '../pages/AssessmentEntry.css';
 import { motion } from 'framer-motion';
+
+function CompanyLogo({name}) {
+  return <img src={'/company-logos/'+name+'.svg'} alt="" width="144" height="56"
+    style={{display:'block',objectFit:'contain',margin:'0 auto 16px',padding:'8px 12px',borderRadius:6,background:'#fff'}}/>;
+}
 
 export default function MockTestsView({ navigate }) {
   return (
@@ -39,7 +45,7 @@ export default function MockTestsView({ navigate }) {
           className="category-card"
           style={{ '--accent-color': '#10b981', padding: '32px 20px', textAlign: 'center', border: '1px solid var(--border)', cursor: 'pointer' }}
         >
-          <div style={{ fontSize: '3rem', marginBottom: '16px' }}>🏢</div>
+          <CompanyLogo name="tcs"/>
           <h3 style={{ margin: '0 0 12px 0', color: 'var(--text)' }}>TCS Mock Test</h3>
           <p style={{ fontSize: '0.88rem', color: 'var(--muted)', margin: 0, lineHeight: 1.5 }}>
             Company Specific<br />
@@ -53,7 +59,7 @@ export default function MockTestsView({ navigate }) {
           className="category-card"
           style={{ '--accent-color': '#f59e0b', padding: '32px 20px', textAlign: 'center', border: '1px solid var(--border)', cursor: 'pointer' }}
         >
-          <div style={{ fontSize: '3rem', marginBottom: '16px' }}>🏬</div>
+          <CompanyLogo name="hexaware"/>
           <h3 style={{ margin: '0 0 12px 0', color: 'var(--text)' }}>Hexaware Mock Test</h3>
           <p style={{ fontSize: '0.88rem', color: 'var(--muted)', margin: 0, lineHeight: 1.5 }}>
             Company Specific<br />
@@ -61,42 +67,17 @@ export default function MockTestsView({ navigate }) {
           </p>
         </motion.div>
 
-        <motion.div 
-          whileHover={{ translateY: -4 }}
-          onClick={() => navigate('resume-interview')}
-          className="category-card"
-          style={{
-            '--accent-color': '#ec4899',
-            padding: '32px 20px',
-            textAlign: 'center',
-            border: '2px solid #ec4899',
-            position: 'relative',
-            cursor: 'pointer',
-            background: 'var(--surface)'
-          }}
-        >
-          <div style={{
-            position: 'absolute',
-            top: '12px',
-            right: '12px',
-            background: 'linear-gradient(135deg, #ec4899, #8b5cf6)',
-            color: '#ffffff',
-            fontSize: '0.68rem',
-            fontWeight: 800,
-            padding: '3px 8px',
-            borderRadius: '12px',
-            letterSpacing: '0.5px'
-          }}>
-            🔥 AI VOICE
-          </div>
-          <div style={{ fontSize: '3rem', marginBottom: '16px' }}>🎙️</div>
-          <h3 style={{ margin: '0 0 12px 0', color: 'var(--text)' }}>AI Resume Interview</h3>
-          <p style={{ fontSize: '0.88rem', color: 'var(--muted)', margin: 0, lineHeight: 1.5 }}>
-            8 Mins • 6 Voice Turns
-            <br />
-            Resume Tailored • Voice AI
-          </p>
-        </motion.div>
+        {<button className="category-card" style={{padding:24,color:'var(--text)',textAlign:'center'}} onClick={()=>navigate('infosys-mock')}>
+          <CompanyLogo name="infosys"/><h3>Infosys Mock Test</h3><p>Aptitude and coding practice</p>
+        </button>}
+        <button className="resume-entry" onClick={() => navigate('resume-interview')}>
+          <img src="/animations/interview-robot-preview.png" alt="" width="76" height="76" />
+          <span>
+            <strong>AI Resume Interview</strong>
+            <small>Practice questions about your resume and target role. Answer by voice or text.</small>
+          </span>
+          <span className="resume-entry-action">Set up interview →</span>
+        </button>
       </div>
     </div>
   );

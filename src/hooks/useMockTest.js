@@ -108,11 +108,11 @@ function reducer(state, action) {
 // ──────────────────────────────────────────────────────────
 // Hook
 // ──────────────────────────────────────────────────────────
-export function useMockTest({ sectionsConfig, onSubmitOverall, sessionId }) {
+export function useMockTest({ sectionsConfig, onSubmitOverall, sessionId, storageKey=SESSION_KEY }) {
   // Try to restore session from sessionStorage
   const [state, dispatch] = useReducer(reducer, null, () => {
     try {
-      const saved = sessionStorage.getItem(SESSION_KEY);
+      const saved = sessionStorage.getItem(storageKey);
       if (saved) {
         const parsed = JSON.parse(saved);
         // Only restore if same session and not completely submitted
@@ -130,11 +130,11 @@ export function useMockTest({ sectionsConfig, onSubmitOverall, sessionId }) {
   // ── Autosave on every state change ──────────────────────
   useEffect(() => {
     if (!state.overallSubmitted) {
-      sessionStorage.setItem(SESSION_KEY, JSON.stringify(state));
+      sessionStorage.setItem(storageKey, JSON.stringify(state));
     } else {
-      sessionStorage.removeItem(SESSION_KEY);
+      sessionStorage.removeItem(storageKey);
     }
-  }, [state]);
+  }, [state, storageKey]);
 
   const activeSection = state.sections[state.currentSectionIndex];
 

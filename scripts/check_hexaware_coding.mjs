@@ -13,7 +13,7 @@ try{
  await click('🚀 Start Test');
  for(let i=0;i<2;i++){
    await page.waitForSelector('.option-btn');
-   await page.evaluate(()=>{const state=JSON.parse(sessionStorage.getItem('mock_test_unified_session'));const sec=state.sections[state.currentSectionIndex];const q=sec.questions[sec.currentIndex];const b=[...document.querySelectorAll('.option-btn')].find(b=>b.querySelector('.option-label').textContent.trim()===q.correctAnswer);if(!b)throw Error('Missing MCQ key');b.click();});
+   await page.evaluate(()=>{const state=JSON.parse(sessionStorage.getItem('assessment-v2:hexaware:progress:guest'));const sec=state.sections[state.currentSectionIndex];const q=sec.questions[sec.currentIndex];const b=[...document.querySelectorAll('.option-btn')].find(b=>b.querySelector('.option-label').textContent.trim()===q.correctAnswer);if(!b)throw Error('Missing MCQ key');b.click();});
    await click('📤 Submit Section');await click('Yes, Submit →');}
  await page.waitForSelector('#solution');
  const total=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('hexaware-coding-attempt-v1')).mcqState.sections.reduce((n,s)=>n+s.questions.length,0));
@@ -28,11 +28,11 @@ try{
  await click('Problem 3 · 0/10');await edit('n=int(input())\na=sorted(tuple(map(int,input().split())) for _ in range(n))\nend=-1\nk=0\nfor l,r in a:\n    if l>end: k+=1\n    end=max(end,r)\nprint(k)');
  await click('Submit solution');await status('5 / 5');await click('Finish round');await click('Finish and view score');
  await page.waitForFunction(()=>document.body.innerText.includes('Coding · 30 / 30'));
- const report=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('hexaware-mock-results-v1')));
+ const report=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('assessment-v2:hexaware:results:guest')));
  assert.equal(report.coding.score,30);assert.equal(report.sections.length,2);
  assert.ok(await page.evaluate(total=>document.body.innerText.replace(/\s/g,'').includes('32/'+(total+30)),total));
  // Simulate a saved pre-coding result in this isolated browser session.
- await page.evaluate(report=>{delete report.coding;sessionStorage.removeItem('hexaware-mock-results-v1');sessionStorage.setItem('mock_test_results',JSON.stringify(report));},report);
+ await page.evaluate(report=>{delete report.coding;sessionStorage.removeItem('assessment-v2:hexaware:results:guest');sessionStorage.setItem('assessment-v2:hexaware:results:guest',JSON.stringify(report));},report);
  await page.reload();await page.waitForFunction(()=>document.body.innerText.includes('Overall Performance'));assert.doesNotMatch(await page.$eval('body',e=>e.innerText),/private cases/);
  console.log('Sample execution, draft recovery, partial credit, retained best, all three solutions, combined denominator and legacy report passed.');
 } catch(e){console.error('Page:',page.url(),(await page.$eval('body',e=>e.innerText)).slice(-1100));throw e;}

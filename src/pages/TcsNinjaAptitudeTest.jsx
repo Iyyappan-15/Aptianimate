@@ -1,3 +1,5 @@
+import { reportKey, assessmentKey } from '../services/hexawareCoding';
+import { useAuth } from '../contexts/AuthContext';
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { mockTestService } from '../services/mockTestService';
@@ -96,7 +98,7 @@ function PreTestScreen({ onStart }) {
 // Section View (Reused for both Aptitude and Technical)
 // ──────────────────────────────────────────────────────────
 function SectionView({ 
-  sectionConfig, 
+  sectionConfig,
   activeSection, 
   currentQuestion, 
   unansweredCount, 
@@ -232,6 +234,8 @@ function SectionView({
 // Main Test Component (Coordinator)
 // ──────────────────────────────────────────────────────────
 export default function TcsNinjaAptitudeTest({ navigate }) {
+  const { user } = useAuth();
+  const userId = user?.id;
   const [phase, setPhase] = useState('instructions'); // instructions | loading | test | results
   const [sectionsConfig, setSectionsConfig] = useState([]);
   const [sessionId] = useState(generateSessionId);
@@ -265,9 +269,9 @@ export default function TcsNinjaAptitudeTest({ navigate }) {
 
   // ── Final Submit ──────────────────────────────────────
   const handleOverallSubmit = useCallback(({ state }) => {
-    sessionStorage.setItem('mock_test_results', JSON.stringify(state));
+    sessionStorage.setItem(reportKey('tcs-ninja', userId), JSON.stringify(state));
     navigate('tcs-ninja-mock/results');
-  }, [navigate]);
+  }, [navigate, userId]);
 
   if (phase === 'instructions') {
     return <PreTestScreen onStart={handleStart} />;
@@ -312,7 +316,7 @@ export default function TcsNinjaAptitudeTest({ navigate }) {
   }
 
   if (phase === 'test' && sectionsConfig.length > 0) {
-    return <TestRunner sectionsConfig={sectionsConfig} sessionId={sessionId} onOverallSubmit={handleOverallSubmit} />;
+    return <TestRunner storageKey={assessmentKey('tcs-ninja', 'progress', userId)} sectionsConfig={sectionsConfig} sessionId={sessionId} onOverallSubmit={handleOverallSubmit} />;
   }
 
   return null;
@@ -321,7 +325,7 @@ export default function TcsNinjaAptitudeTest({ navigate }) {
 // ──────────────────────────────────────────────────────────
 // Helper Runner Wrapper
 // ──────────────────────────────────────────────────────────
-function TestRunner({ sectionsConfig, sessionId, onOverallSubmit }) {
+function TestRunner({ sectionsConfig, sessionId, onOverallSubmit, storageKey }) {
   const {
     state,
     activeSection,
@@ -332,7 +336,7 @@ function TestRunner({ sectionsConfig, sessionId, onOverallSubmit }) {
     clearAnswer,
     toggleMark,
     submitSection
-  } = useMockTest({ sectionsConfig, onSubmitOverall: onOverallSubmit, sessionId });
+  } = useMockTest({ sectionsConfig, onSubmitOverall: onOverallSubmit, sessionId, storageKey });
 
   const [cheatStrikes, setCheatStrikes] = useState(0);
   const [showCheatWarning, setShowCheatWarning] = useState(false);

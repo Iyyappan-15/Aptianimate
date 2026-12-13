@@ -1,4 +1,5 @@
-import {beginCoding,checkCodingAccess,codingEnabled,hostedCoding,resultsKey} from '../services/hexawareCoding';
+import { useAuth } from '../contexts/AuthContext';
+import {beginCoding,checkCodingAccess,codingEnabled,hostedCoding,reportKey,assessmentKey} from '../services/hexawareCoding';
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { mockTestService } from '../services/mockTestService';
@@ -98,7 +99,7 @@ function PreTestScreen({ onStart }) {
 // Section View (Reused for both Aptitude and Technical)
 // ──────────────────────────────────────────────────────────
 function SectionView({ 
-  sectionConfig, 
+  company='Hexaware', sectionConfig,
   activeSection, 
   currentQuestion, 
   unansweredCount, 
@@ -155,7 +156,7 @@ function SectionView({
             }}>🧠</div>
             <div>
               <div style={{ fontWeight: 800, fontSize: '0.95rem', color: 'var(--text)', lineHeight: 1.2 }}>
-                Hexaware · {sectionTitle}
+                {company} · {sectionTitle}
               </div>
               <div style={{ fontSize: '0.72rem', color: 'var(--muted)', lineHeight: 1.2 }}>
                 {answeredCount} / {questions.length} answered ({progressPct}%)
@@ -234,6 +235,8 @@ function SectionView({
 // Main Test Component (Coordinator)
 // ──────────────────────────────────────────────────────────
 export default function HexawareAptitudeTest({ navigate }) {
+  const { user } = useAuth();
+  const userId = user?.id;
   const [phase, setPhase] = useState('instructions'); // instructions | loading | test | results
   const [startError,setStartError]=useState('');
   const [sectionsConfig, setSectionsConfig] = useState([]);
@@ -276,11 +279,11 @@ export default function HexawareAptitudeTest({ navigate }) {
 
   // ── Final Submit ──────────────────────────────────────
   const handleOverallSubmit = useCallback(({ state, forced=false }) => {
-    if(canCode&&forced){sessionStorage.setItem(resultsKey,JSON.stringify({...state,coding:{score:0,total:30,timeUsed:0,problems:[],reason:'Mock automatically submitted before coding.'}}));navigate('hexaware-mock/results');return;}
-    if(canCode){beginCoding(state);navigate('hexaware-mock/coding');return;}
-    sessionStorage.setItem(resultsKey, JSON.stringify(state));
+    if(canCode&&forced){sessionStorage.setItem(reportKey('hexaware', userId),JSON.stringify({...state,coding:{score:0,total:30,timeUsed:0,problems:[],reason:'Mock automatically submitted before coding.'}}));navigate('hexaware-mock/results');return;}
+    if(canCode){beginCoding(state, userId);navigate('hexaware-mock/coding');return;}
+    sessionStorage.setItem(reportKey('hexaware', userId), JSON.stringify(state));
     navigate('hexaware-mock/results');
-  }, [canCode, navigate]);
+  }, [canCode, navigate, userId]);
 
   if (phase === 'instructions') {
     return <PreTestScreen onStart={handleStart} />;
@@ -325,7 +328,7 @@ export default function HexawareAptitudeTest({ navigate }) {
   }
 
   if (phase === 'test' && sectionsConfig.length > 0) {
-    return <TestRunner sectionsConfig={sectionsConfig} sessionId={sessionId} onOverallSubmit={handleOverallSubmit} />;
+    return <TestRunner storageKey={assessmentKey('hexaware', 'progress', userId)} sectionsConfig={sectionsConfig} sessionId={sessionId} onOverallSubmit={handleOverallSubmit} />;
   }
 
   return null;
@@ -334,7 +337,7 @@ export default function HexawareAptitudeTest({ navigate }) {
 // ──────────────────────────────────────────────────────────
 // Helper Runner Wrapper
 // ──────────────────────────────────────────────────────────
-function TestRunner({ sectionsConfig, sessionId, onOverallSubmit }) {
+export function TestRunner({ sectionsConfig, sessionId, onOverallSubmit, company='Hexaware', storageKey }) {
   const {
     state,
     activeSection,
@@ -345,7 +348,7 @@ function TestRunner({ sectionsConfig, sessionId, onOverallSubmit }) {
     clearAnswer,
     toggleMark,
     submitSection
-  } = useMockTest({ sectionsConfig, onSubmitOverall: onOverallSubmit, sessionId });
+  } = useMockTest({ sectionsConfig, onSubmitOverall: onOverallSubmit, sessionId, storageKey });
 
   const [cheatStrikes, setCheatStrikes] = useState(0);
   const [showCheatWarning, setShowCheatWarning] = useState(false);
@@ -393,7 +396,7 @@ function TestRunner({ sectionsConfig, sessionId, onOverallSubmit }) {
   return (
     <>
       <SectionView
-        sectionConfig={sectionConfig}
+        company={company} sectionConfig={sectionConfig}
         activeSection={activeSection}
         currentQuestion={currentQuestion}
         unansweredCount={unansweredCount}

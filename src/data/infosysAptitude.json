@@ -1,0 +1,134 @@
+[
+  {
+    "id": "infosys-apt-1",
+    "topic": "Percentages",
+    "question": "A laptop priced at 40,000 is discounted by 15%, then taxed at 10% on its discounted price. What is the final price?",
+    "options": [
+      "34,000",
+      "36,600",
+      "37,400",
+      "39,600"
+    ]
+  },
+  {
+    "id": "infosys-apt-2",
+    "topic": "Ratios",
+    "question": "A team divides 84 tickets between support and engineering in the ratio 3:4. How many tickets go to engineering?",
+    "options": [
+      "36",
+      "42",
+      "48",
+      "56"
+    ]
+  },
+  {
+    "id": "infosys-apt-3",
+    "topic": "Work rates",
+    "question": "A can finish a task in 12 days and B in 6 days. At constant rates, how many days do they need together?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "9"
+    ]
+  },
+  {
+    "id": "infosys-apt-4",
+    "topic": "Averages",
+    "question": "The average of five response times is 18 ms. Adding one more response changes the average to 20 ms. What was the sixth time?",
+    "options": [
+      "20 ms",
+      "24 ms",
+      "28 ms",
+      "30 ms"
+    ]
+  },
+  {
+    "id": "infosys-apt-5",
+    "topic": "Number series",
+    "question": "Find the next term: 4, 7, 13, 22, 34, ...",
+    "options": [
+      "46",
+      "48",
+      "49",
+      "52"
+    ]
+  },
+  {
+    "id": "infosys-apt-6",
+    "topic": "Ordering",
+    "question": "Mira presents before Ravi. Ravi presents before Tan. Among these three, who must present last?",
+    "options": [
+      "Mira",
+      "Ravi",
+      "Tan",
+      "Cannot determine"
+    ]
+  },
+  {
+    "id": "infosys-apt-7",
+    "topic": "Direction",
+    "question": "Facing north, a courier turns right, walks 5 km, turns right again and walks 12 km. How far is the courier from the starting point?",
+    "options": [
+      "7 km",
+      "13 km",
+      "15 km",
+      "17 km"
+    ]
+  },
+  {
+    "id": "infosys-apt-8",
+    "topic": "Probability",
+    "question": "A box has three blue tokens and two red tokens. Two tokens are drawn without replacement. What is the probability both are red?",
+    "options": [
+      "1/10",
+      "1/5",
+      "2/5",
+      "4/25"
+    ]
+  },
+  {
+    "id": "infosys-apt-9",
+    "topic": "Data interpretation",
+    "question": "Orders rose from 240 in May to 300 in June. By what percentage did orders increase?",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "60%"
+    ]
+  },
+  {
+    "id": "infosys-apt-10",
+    "topic": "Grammar",
+    "question": "Choose the verb that completes the sentence: Each of the applicants ___ a portfolio.",
+    "options": [
+      "have",
+      "having",
+      "has",
+      "are having"
+    ]
+  },
+  {
+    "id": "infosys-apt-11",
+    "topic": "Reading comprehension",
+    "question": "A team released a patch only after all tests passed. Which statement follows?",
+    "options": [
+      "Every passing test led to a patch.",
+      "The team wrote the tests after release.",
+      "Passing the tests was required for release.",
+      "The patch fixed every defect."
+    ]
+  },
+  {
+    "id": "infosys-apt-12",
+    "topic": "Vocabulary",
+    "question": "Choose the closest meaning of concise in the sentence: The reviewer requested a concise summary.",
+    "options": [
+      "Brief",
+      "Unverified",
+      "Detailed",
+      "Delayed"
+    ]
+  }
+]
