@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { checkCodingAccess, codingEnabled, hostedCoding, readAttempt } from '../services/hexawareCoding';
+import { setGoal } from '../utils/localStorage';
 import './HexawareCoding.css';
 
 export default function HexawareMockLanding({ navigate }) {
@@ -23,7 +24,7 @@ export default function HexawareMockLanding({ navigate }) {
   const existingAttempt = readAttempt(user?.id);
 
   return <div className="hx-room">
-    <button className="hx-link" onClick={() => navigate(-1)}>← Back to assessments</button>
+    <button className="hx-link" onClick={() => { setGoal('Mock Tests'); navigate(''); }}>← Back to assessments</button>
     <header className="hx-hero"><small>Company practice</small><h1>Hexaware mock test</h1>
       <p>Choose a timed assessment. The full mock combines aptitude and technical reasoning{canAttendCoding && ' with hands-on coding'}.</p></header>
     <div className="hx-options"><article className="hx-panel"><small>Complete assessment</small><h2>Full mock test</h2>

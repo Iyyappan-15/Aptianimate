@@ -59,7 +59,7 @@ export default function ProgressPage({ navigate }) {
           </p>
         </div>
         <button 
-          onClick={() => navigate('home')} 
+          onClick={() => navigate('')} 
           style={{ 
             display: 'inline-flex', alignItems: 'center', gap: '8px', 
             background: 'var(--surface2)', color: 'var(--text)', fontSize: '0.9rem', 

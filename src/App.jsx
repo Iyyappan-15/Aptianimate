@@ -60,10 +60,10 @@ const AdminSettings = lazy(() => import('./pages/admin/AdminSettings'));
 const AdminProfile = lazy(() => import('./pages/admin/AdminProfile'));
 
 function getActiveRoute() {
-  const hash = window.location.hash.replace(/^#\/?/, '');
-  if (hash) return hash;
-  const path = window.location.pathname.replace(/^\/+/, '');
-  return path || '';
+  const hash = window.location.hash.replace(/^#\/?/, '').replace(/\/+$/, '');
+  if (hash) return hash === 'home' ? '' : hash;
+  const path = window.location.pathname.replace(/^\/+/, '').replace(/\/+$/, '');
+  return !path || path === 'home' ? '' : path;
 }
 
 
@@ -155,7 +155,10 @@ function App() {
     if (path === -1) {
       window.history.back();
     } else {
-      const clean = String(path).replace(/^\/+/, '');
+      const raw = String(path).replace(/^\/+/, '');
+      const [pathname, search] = raw.split('?');
+      const cleanPath = pathname.replace(/\/+$/, '');
+      const clean = (cleanPath === 'home' ? '' : cleanPath) + (search !== undefined ? '?' + search : '');
       window.history.pushState(null, '', '/' + clean);
       setRoute(clean);
       window.scrollTo(0, 0);

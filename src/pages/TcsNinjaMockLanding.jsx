@@ -1,4 +1,5 @@
 import { codingEnabled } from '../services/hexawareCoding';
+import { setGoal } from '../utils/localStorage';
 import { MOCK_TEST_CONFIG } from '../config/mockTestConfig';
 import './HexawareCoding.css';
 import './AssessmentEntry.css';
@@ -7,7 +8,7 @@ export default function TcsNinjaMockLanding({ navigate }) {
   const { aptitude, technical } = MOCK_TEST_CONFIG.TCS;
   return (
     <main className="hx-room tcs-entry">
-      <button className="hx-link" onClick={() => navigate(-1)}>← Back</button>
+      <button className="hx-link" onClick={() => { setGoal('Mock Tests'); navigate(''); }}>← Back to Mock Tests</button>
       <header className="hx-hero">
         <img className="tcs-brand" src="/company-logos/tcs.svg" alt="Tata Consultancy Services" />
         <h1>TCS mock test</h1>

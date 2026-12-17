@@ -3,6 +3,7 @@ import { useState } from 'react';
 import ResumeUploadStep from '../components/interview/ResumeUploadStep';
 import VoiceCallRoom from '../components/interview/VoiceCallRoom';
 import InterviewScorecard from '../components/interview/InterviewScorecard';
+import { setGoal } from '../utils/localStorage';
 
 export default function ResumeInterviewPage({ navigate }) {
   // Steps: 'upload' | 'call' | 'scorecard'
@@ -34,10 +35,12 @@ export default function ResumeInterviewPage({ navigate }) {
           onClick={() => {
             if (currentStep === 'call') {
               if (window.confirm('Leave interview call? Your current progress will be lost.')) {
-                navigate(-1);
+                setGoal('Mock Tests');
+                navigate('');
               }
             } else {
-              navigate(-1);
+              setGoal('Mock Tests');
+              navigate('');
             }
           }}
           style={{
