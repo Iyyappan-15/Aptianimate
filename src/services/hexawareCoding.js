@@ -134,3 +134,9 @@ export function codingSummary(round) {
     timeUsed: round.seconds - Math.ceil((round.deadline - round.ended) / 1000),
   };
 }
+
+export async function enterExam(){
+  if(document.fullscreenElement===document.documentElement)return;
+  if(!document.fullscreenEnabled)throw Error('Fullscreen is unavailable. Use a supported desktop browser.');
+  await document.documentElement.requestFullscreen();
+}

@@ -3607,3 +3607,36 @@ img, svg { display: block; }
     margin: 4px 0 !important;
   }
 }
+@supports (overflow:clip){body,.app-shell{overflow-x:clip}}
+/* Floating navigation keeps the menu anchored to its trigger. */
+.navbar.app-island {
+  position: sticky; top: 10px; z-index: 100;
+  width: min(1140px, calc(100% - 28px)); margin: 14px auto 20px;
+  border-radius: 36px; padding: 4px 18px !important;
+  background: var(--surface); border: 1px solid var(--border);
+  box-shadow: 0 6px 26px #14295312, 0 2px 5px #14295308;
+}
+.app-island .navbar-inner { position: relative; height: auto; min-height: 56px; }
+.app-island .nav-logo {height: 38px}
+.app-island .nav-link.active {background:var(--violet);color:white}
+.app-island .nav-link {transition:background .2s,color .2s}
+.app-island > div:first-child:not(.navbar-inner) {border-radius:24px}
+@media (max-width:1100px) {
+  .app-island .mobile-menu-toggle {display:inline-flex!important}
+  .app-island .nav-links {display:none!important}
+  .app-island .nav-links.open {
+    display:flex!important; position:absolute; top:calc(100% + 12px); left:auto; right:-8px;
+    width:min(320px,calc(100vw - 36px)); flex-direction:column; padding:16px;
+    background:var(--surface);border:1px solid var(--border);border-radius:20px;
+    box-shadow:0 12px 40px #14295325;max-height:70dvh;overflow:auto;
+  }
+  .app-island .nav-links.open .nav-link {display:flex!important;width:100%;min-height:42px;align-items:center}
+}
+@media (max-width:540px) {
+  .navbar.app-island{width:calc(100% - 12px);padding:2px 9px!important}
+  .app-island .nav-brand{font-size:15px;gap:4px}
+  .app-island .nav-logo{height:29px}
+  .app-island .nav-actions{gap:3px!important}
+}
+@media (prefers-reduced-motion: reduce){.app-island *{transition:none!important}}
+@media print{.navbar.app-island{display:none}}
