@@ -282,7 +282,7 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
   /* ── OVERVIEW ── */
   if (screen === "overview") return (
     <div className="topic-page page" style={{ animation:"fadeIn .4s ease",maxWidth:860,margin:"0 auto",padding:"24px 16px 80px" }}>
-      <button className="topic-back-btn" onClick={() => history.back()}>← Back</button>
+      <button className="topic-back-btn" onClick={() => navigate("")}>← Back</button>
       <div style={{ background:"linear-gradient(135deg,"+color+"22,"+color+"08)",border:"1px solid "+color+"44",borderRadius:24,padding:40,marginBottom:32,position:"relative",overflow:"hidden" }}>
         <div style={{ position:"absolute",top:0,left:0,right:0,height:4,background:"linear-gradient(90deg,"+color+","+color+"55)" }}/>
         <div style={{ display:"flex",alignItems:"center",gap:20,marginBottom:24,flexWrap:"wrap" }}>

@@ -1,7 +1,8 @@
 // src/pages/GovtRoadmapPage.jsx
 import { useState } from 'react';
+import { setGoal } from '../utils/localStorage';
 
-export default function GovtRoadmapPage({ navigate: _navigate }) {
+export default function GovtRoadmapPage({ navigate }) {
   const [activePlan, setActivePlan] = useState('ssc');
 
   const plans = {
@@ -12,7 +13,7 @@ export default function GovtRoadmapPage({ navigate: _navigate }) {
 
   return (
     <div className="page" style={{ animation: 'fadeIn 0.4s ease', padding: '32px 24px', maxWidth: '1000px', margin: '0 auto' }}>
-      <button className="topic-back-btn" onClick={() => history.back()}>
+      <button className="topic-back-btn" onClick={() => { setGoal('Government Exams'); navigate(''); }}>
         ← Back to Roadmap
       </button>
 

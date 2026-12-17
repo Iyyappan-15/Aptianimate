@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { assessmentKey, codingApi, beginCoding, checkCodingAccess, codingEnabled, readAttempt, reportKey } from '../services/hexawareCoding';
+import { setGoal } from '../utils/localStorage';
 import { TestRunner } from './HexawareAptitudeTest';
 import questions from '../data/infosysAptitude.json';
 import './HexawareCoding.css';
@@ -42,7 +43,7 @@ export default function InfosysCoding({navigate, assessment=false}){
     return <TestRunner company="Infosys" sectionsConfig={config} sessionId={session.id} storageKey={progressKey} onOverallSubmit={finish}/>;
   }
   return <div className="hx-room">
-    <button className="hx-link" onClick={()=>navigate(-1)}>← Back to assessments</button>
+    <button className="hx-link" onClick={()=>{ setGoal('Mock Tests'); navigate(''); }}>← Back to assessments</button>
     <header className="hx-hero"><small>Company practice</small><h1>Infosys mock test</h1>
     <p>Practice quantitative aptitude, logical reasoning and verbal ability. The coding round draws three or four distinct problems from 36 community-inspired topics.</p></header>
     <div className="hx-options"><article className="hx-panel"><small>Complete assessment</small><h2>Full mock test</h2>

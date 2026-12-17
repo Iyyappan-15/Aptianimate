@@ -3,6 +3,7 @@
 import { useState, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { GOVT_PYQ_REGISTRY } from '../data/governmentRegistry';
+import { setGoal } from '../utils/localStorage';
 
 const _DIFF_COLORS = {
   easy:   '#10b981',
@@ -50,7 +51,7 @@ export default function GovtPYQPage({ navigate }) {
           whileHover={{ x: -3 }}
           onClick={() => {
             if (view === 'sets') { setView('exams'); setExam(null); }
-            else history.back();
+            else { setGoal('Government Exams'); navigate(''); }
           }}
           style={{
             display: 'inline-flex', alignItems: 'center', gap: '6px',

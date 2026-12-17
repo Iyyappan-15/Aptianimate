@@ -121,12 +121,12 @@ export default function HexawareAptitudeResults({ navigate,track='hexaware' }) {
     };
   }, [resultsState]);
 
-  if (!resultsState) return <div className="hx-room"><section className="hx-panel"><h1>No results yet</h1><p>Complete an assessment to see your score here.</p><button onClick={()=>navigate(track==='tcs-nqt'?'tcs-ninja-mock':track==='hexaware'?'hexaware-mock':'infosys-coding')}>Choose a test</button></section></div>;
+  if (!resultsState) return <div className="hx-room"><section className="hx-panel"><h1>No results yet</h1><p>Complete an assessment to see your score here.</p><button onClick={()=>navigate(track==='tcs-nqt'?'tcs-ninja-mock':track==='hexaware'?'hexaware-mock':'infosys-mock')}>Choose a test</button></section></div>;
   const coding=resultsState.coding;
   const section=sections[activeTab];
   const sectionIds=Object.keys(sections);
   return <div className="hx-room hx-report">
-    <button className="hx-link" onClick={()=>navigate(track==='tcs-nqt'?'tcs-ninja-mock':track==='hexaware'?'hexaware-mock':'infosys-coding')}>← {track==='tcs-nqt'?'TCS mock tests':track==='hexaware'?'All Hexaware tests':'Infosys practice sets'}</button>
+    <button className="hx-link" onClick={()=>navigate(track==='tcs-nqt'?'tcs-ninja-mock':track==='hexaware'?'hexaware-mock':'infosys-mock')}>← {track==='tcs-nqt'?'TCS mock tests':track==='hexaware'?'All Hexaware tests':'Infosys practice sets'}</button>
     <h1>{sectionIds.length?'Mock test results':(track==='hexaware'?'Coding practice results':track==='tcs-nqt'?'TCS NQT coding results':'Infosys coding results')}</h1>
     <section className="hx-score"><div><small>Overall Performance</small><strong>{overall.score} / {overall.total}</strong><p>Marks earned</p></div><div><strong>{overall.percentage}%</strong><p>{formatTime(overall.timeUsed)} used</p></div></section>
     {sectionIds.length>0&&<nav className="hx-tabs" aria-label="Report sections">{['overall',...sectionIds].map(id=><button key={id} aria-pressed={id===activeTab} onClick={()=>setActiveTab(id)}>{id[0].toUpperCase()+id.slice(1)}</button>)}</nav>}
@@ -138,6 +138,6 @@ export default function HexawareAptitudeResults({ navigate,track='hexaware' }) {
     </>}
     {section&&<section className="hx-panel"><h2>Section performance</h2><dl>{Object.entries({Correct:section.correct,Incorrect:section.incorrect,Skipped:section.skipped,Attempted:section.attempted,Accuracy:section.accuracy+'%','Time used':formatTime(section.timeUsed),'Time remaining':formatTime(section.timeRemaining)}).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
     <h3>Topic breakdown</h3>{Object.entries(section.topics).map(([topic,data])=><div className="hx-row" key={topic}><strong>{topic}</strong><span>{data.correct} / {data.total}</span></div>)}</section>}
-    <button className="hx-primary" onClick={()=>navigate(track==='tcs-nqt'?'tcs-ninja-mock':track==='hexaware'?'hexaware-mock':'infosys-coding')}>Choose another test →</button>
+    <button className="hx-primary" onClick={()=>navigate(track==='tcs-nqt'?'tcs-ninja-mock':track==='hexaware'?'hexaware-mock':'infosys-mock')}>Choose another test →</button>
   </div>;
 }
