@@ -162,17 +162,23 @@ function App() {
     }
   };
 
+  const [examMode,setExamMode]=useState(false);
+  useEffect(()=>{
+    const change=e=>{setExamMode(e.detail);setIsMobileMenuOpen(false);};
+    window.addEventListener('exam-mode',change);
+    return ()=>window.removeEventListener('exam-mode',change);
+  },[]);
   // Ctrl+K global shortcut → navigate to Ask AI page
   useEffect(() => {
     const handler = (e) => {
-      if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+      if (!examMode && (e.ctrlKey || e.metaKey) && e.key === 'k') {
         e.preventDefault();
         navigate('ask');
       }
     };
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
-  }, [navigate]);
+  }, [navigate,examMode]);
 
   const handleSplashComplete = useCallback(() => {
     sessionStorage.setItem('splash_seen', 'true');
@@ -320,7 +326,7 @@ function App() {
             transition={{ duration: 0.8 }}
             className="app-shell"
           >
-            {!isRouteAdmin && (
+            {!isRouteAdmin && !examMode && (
               <>
                 <StreakDangerBanner
                   streak={streak}
@@ -328,7 +334,7 @@ function App() {
                   streakFreezes={profile?.streak_freeze_count || guestProgress.streakFreezes || 0}
                   onPracticeClick={() => navigate('govt-daily')}
                 />
-                <nav className="navbar">
+                <nav className="navbar app-island">
                   {systemSettings?.announcement_text && (
                     <div style={{ background: 'var(--violet)', color: '#fff', textAlign: 'center', padding: '8px 16px', fontSize: '0.9rem', fontWeight: 'bold' }}>
                       {systemSettings.announcement_text}
@@ -449,12 +455,12 @@ function App() {
 
                     <button 
                       onClick={toggleTheme} 
-                      className="btn-theme-toggle"
+                      className="btn-theme-toggle" aria-label="Switch theme"
                     >
                       {theme === 'light' ? '🌙' : '☀️'}
                     </button>
 
-                    <button className="mobile-menu-toggle" onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
+                    <button className="mobile-menu-toggle" aria-label="Toggle navigation" aria-expanded={isMobileMenuOpen} onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
                       {isMobileMenuOpen ? '✖' : '☰'}
                     </button>
                   </div>
@@ -480,12 +486,12 @@ function App() {
         )}
       </AnimatePresence>
       {/* Global Scratchpad — floats over every page */}
-      {!isRouteAdmin && <DoodleOverlay />}
-      <UsernameModal />
+      {!isRouteAdmin && !examMode && <DoodleOverlay />}
+      {!examMode && <UsernameModal />}
       <Analytics />
 
       {/* ── Streak Milestone Celebration Modal ── */}
-      {unlockedMilestone && (
+      {!examMode && unlockedMilestone && (
         <MilestoneModal
           milestone={unlockedMilestone}
           streak={streak}
