@@ -1,6 +1,12 @@
 import technicalQuestionsData from '../data/tcs_technical_questions.json';
 
+const technicalBank = new Map(technicalQuestionsData.map(q => [q.id, q]));
+
 export const technicalService = {
+  assigned(ids) {
+    return ids.map(id => technicalBank.get(id));
+  },
+
   /**
    * Fetch a random set of technical questions for a specific company and assessment.
    * Loads from local JSON bundled with the app to avoid database dependency.
@@ -21,10 +27,9 @@ export const technicalService = {
 
     // Format for frontend
     return selected.map(q => {
-      const { correctAnswer, questionType, ...rest } = q;
+      const { questionType, ...rest } = q;
       return { 
         ...rest, 
-        correctAnswer: correctAnswer,
         questionType: questionType || 'MCQ',
         // ensure options is an array
         options: Array.isArray(q.options) ? q.options : Object.values(q.options || {})

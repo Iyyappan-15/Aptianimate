@@ -13,8 +13,7 @@
       "3",
       "4",
       "3.0"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_002",
@@ -30,8 +29,7 @@
       "Stack",
       "Array",
       "Linked List"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_003",
@@ -47,8 +45,7 @@
       "O(log n)",
       "O(n²)",
       "O(1)"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_004",
@@ -64,8 +61,7 @@
       "Simple Query Language",
       "Standard Query Language",
       "Sequential Query Language"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_005",
@@ -81,8 +77,7 @@
       "Java",
       "HTML",
       "C++"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_006",
@@ -98,8 +93,7 @@
       "4 bytes",
       "8 bytes",
       "Depends on compiler"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_007",
@@ -115,8 +109,7 @@
       "Selection Sort",
       "Quick Sort",
       "Insertion Sort"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_008",
@@ -132,8 +125,7 @@
       "Objective Oriented Programming",
       "Order Of Programming",
       "Object Order Programming"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_009",
@@ -149,8 +141,7 @@
       "while",
       "do-while",
       "repeat-until"
-    ],
-    "correctAnswer": "D"
+    ]
   },
   {
     "id": "tcs_tech_010",
@@ -166,8 +157,7 @@
       "Creating multiple objects",
       "Inheriting properties",
       "Overloading functions"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_011",
@@ -183,8 +173,7 @@
       "FETCH",
       "SELECT",
       "RETRIEVE"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_012",
@@ -200,8 +189,7 @@
       "The first key in table",
       "A foreign key",
       "An index"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_013",
@@ -217,8 +205,7 @@
       "ALTER",
       "DROP",
       "INSERT"
-    ],
-    "correctAnswer": "D"
+    ]
   },
   {
     "id": "tcs_tech_014",
@@ -234,8 +221,7 @@
       "Relative Database Management System",
       "Record Database Management System",
       "Remote Database Management System"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_015",
@@ -251,8 +237,7 @@
       "WHERE",
       "HAVING",
       "SELECT"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_016",
@@ -268,8 +253,7 @@
       "Creating backups",
       "Indexing tables",
       "Encrypting data"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_017",
@@ -285,8 +269,7 @@
       "LEFT JOIN",
       "RIGHT JOIN",
       "FULL OUTER JOIN"
-    ],
-    "correctAnswer": "D"
+    ]
   },
   {
     "id": "tcs_tech_018",
@@ -302,8 +285,7 @@
       "To store data",
       "To create relationships",
       "To delete data"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_019",
@@ -319,8 +301,7 @@
       "FOREIGN KEY",
       "UNIQUE",
       "CHECK"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_020",
@@ -336,8 +317,7 @@
       "A sequence of operations performed as a single unit",
       "A table",
       "A query"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_021",
@@ -353,8 +333,7 @@
       "Internal Protocol",
       "Internet Process",
       "International Protocol"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_022",
@@ -370,8 +349,7 @@
       "Data Link Layer",
       "Network Layer",
       "Transport Layer"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_023",
@@ -387,8 +365,7 @@
       "172.16.0.0 to 172.31.255.255",
       "192.168.0.0 to 192.168.255.255",
       "127.0.0.0 to 127.255.255.255"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_024",
@@ -404,8 +381,7 @@
       "22",
       "80",
       "443"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_025",
@@ -421,8 +397,7 @@
       "FTP",
       "HTTPS",
       "SMTP"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_026",
@@ -438,8 +413,7 @@
       "Domain Network System",
       "Digital Name System",
       "Data Name System"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_027",
@@ -455,8 +429,7 @@
       "Switch",
       "Hub",
       "Repeater"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_028",
@@ -472,8 +445,7 @@
       "To encrypt data",
       "To route packets",
       "To store IP addresses"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_029",
@@ -489,8 +461,7 @@
       "FTP",
       "SMTP",
       "TCP"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_030",
@@ -506,8 +477,7 @@
       "The amount of data transmitted per unit time",
       "The speed of processor",
       "The size of memory"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_031",
@@ -523,8 +493,7 @@
       "Process Management",
       "Virus Protection",
       "File Management"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_032",
@@ -540,8 +509,7 @@
       "When processes wait indefinitely for resources",
       "When CPU is idle",
       "When memory is full"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_033",
@@ -557,8 +525,7 @@
       "FCFS",
       "Priority Scheduling",
       "Multilevel Queue"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_034",
@@ -574,8 +541,7 @@
       "Using disk space as extended RAM",
       "ROM",
       "Cache memory"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_035",
@@ -591,8 +557,7 @@
       "Excessive paging activity",
       "Virus attack",
       "Memory overflow"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_036",
@@ -608,8 +573,7 @@
       "ps",
       "cd",
       "pwd"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_037",
@@ -625,8 +589,7 @@
       "A memory allocation technique",
       "A file system",
       "A network protocol"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_038",
@@ -642,8 +605,7 @@
       "Speed up data access",
       "Backup data",
       "Virtual memory"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_039",
@@ -659,8 +621,7 @@
       "Linux",
       "Windows 95",
       "Android"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_040",
@@ -676,8 +637,7 @@
       "Storing and restoring process state",
       "Changing user",
       "Shutting down system"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_041",
@@ -693,8 +653,7 @@
       "Preorder",
       "Postorder",
       "Level order"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_042",
@@ -710,8 +669,7 @@
       "O(log n)",
       "O(n)",
       "O(n²)"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_043",
@@ -727,8 +685,7 @@
       "Queue",
       "Tree",
       "Graph"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_044",
@@ -744,8 +701,7 @@
       "Only left subtree exists",
       "Only right subtree exists",
       "Has no children"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_045",
@@ -761,8 +717,7 @@
       "Linked List",
       "Stack",
       "Queue"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_046",
@@ -778,8 +733,7 @@
       "Hash function fails",
       "Memory overflow",
       "Invalid key"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_047",
@@ -795,8 +749,7 @@
       "Heap Sort",
       "Merge Sort",
       "Selection Sort"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_048",
@@ -812,8 +765,7 @@
       "n",
       "n²",
       "1"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_049",
@@ -829,8 +781,7 @@
       "Doubly Linked List",
       "Circular Linked List",
       "Binary Linked List"
-    ],
-    "correctAnswer": "D"
+    ]
   },
   {
     "id": "tcs_tech_050",
@@ -846,8 +797,7 @@
       "O(n)",
       "O(log n)",
       "O(n²)"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_051",
@@ -863,8 +813,7 @@
       "Merge Sort",
       "Selection Sort",
       "Insertion Sort"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_052",
@@ -880,8 +829,7 @@
       "Solving problems by breaking into overlapping subproblems",
       "Allocating memory dynamically",
       "Running programs dynamically"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_053",
@@ -897,8 +845,7 @@
       "Merge Sort",
       "Binary Search",
       "DFS"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_054",
@@ -914,8 +861,7 @@
       "FIFO",
       "Random",
       "Priority"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_055",
@@ -931,8 +877,7 @@
       "Tower of Hanoi",
       "Bubble Sort",
       "All of the above"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_056",
@@ -948,8 +893,7 @@
       "Trying all possibilities and undoing wrong choices",
       "Backward traversal",
       "Reverse engineering"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_057",
@@ -965,8 +909,7 @@
       "Kruskal's",
       "Binary Search",
       "Quick Sort"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_058",
@@ -982,8 +925,7 @@
       "O(log n)",
       "O(n)",
       "O(n²)"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_059",
@@ -999,8 +941,7 @@
       "Binary Search",
       "DFS",
       "BFS"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_060",
@@ -1016,8 +957,7 @@
       "Storing results of expensive function calls",
       "Memory allocation",
       "Creating notes"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_061",
@@ -1033,8 +973,7 @@
       "Design",
       "Marketing",
       "Testing"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_062",
@@ -1050,8 +989,7 @@
       "Iterative model",
       "Agile model",
       "Spiral model"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_063",
@@ -1067,8 +1005,7 @@
       "Testing individual components",
       "Testing user interface",
       "Testing database"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_064",
@@ -1084,8 +1021,7 @@
       "Universal Modeling Language",
       "Unified Management Language",
       "Universal Management Language"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_065",
@@ -1101,8 +1037,7 @@
       "Scrum",
       "V-Model",
       "Spiral"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_066",
@@ -1118,8 +1053,7 @@
       "Testing versions",
       "Creating versions",
       "Deleting versions"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_067",
@@ -1135,8 +1069,7 @@
       "Re-testing after changes to ensure existing functionality works",
       "Testing performance",
       "Testing security"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_068",
@@ -1152,8 +1085,7 @@
       "A testing phase",
       "A design phase",
       "A deployment phase"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_069",
@@ -1169,8 +1101,7 @@
       "Testing with code access",
       "Testing in dark room",
       "Testing hardware"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_070",
@@ -1186,8 +1117,7 @@
       "Writing code",
       "Deleting code",
       "Compiling code"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_071",
@@ -1203,8 +1133,7 @@
       "Hypertext Machine Language",
       "Hightext Markup Language",
       "Hyperlink Markup Language"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_072",
@@ -1220,8 +1149,7 @@
       "<h6>",
       "<heading>",
       "<head>"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_073",
@@ -1237,8 +1165,7 @@
       "Creative Style Sheets",
       "Computer Style Sheets",
       "Colorful Style Sheets"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_074",
@@ -1254,8 +1181,7 @@
       "React",
       "Laravel",
       "Spring"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_075",
@@ -1271,8 +1197,7 @@
       "Create divisions in math",
       "Divide page",
       "Delete content"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_076",
@@ -1288,8 +1213,7 @@
       "POST",
       "PUT",
       "DELETE"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_077",
@@ -1305,8 +1229,7 @@
       "Advanced Java and XML",
       "Asynchronous Java and XML",
       "Advanced JavaScript and XHTML"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_078",
@@ -1322,8 +1245,7 @@
       "CSS",
       "Python",
       "JavaScript (frontend)"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_079",
@@ -1339,8 +1261,7 @@
       "A JavaScript library",
       "A database",
       "An operating system"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_080",
@@ -1356,8 +1277,7 @@
       "Advanced Programming Interface",
       "Application Process Interface",
       "Advanced Process Interface"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_081",
@@ -1373,8 +1293,7 @@
       "Delivery of computing services over internet",
       "Weather prediction",
       "Wireless computing"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_082",
@@ -1390,8 +1309,7 @@
       "AWS",
       "Intel",
       "Cisco"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_083",
@@ -1407,8 +1325,7 @@
       "Internet as a Service",
       "Information as a Service",
       "Integration as a Service"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_084",
@@ -1424,8 +1341,7 @@
       "Private Cloud",
       "Hybrid Cloud",
       "Local Cloud"
-    ],
-    "correctAnswer": "D"
+    ]
   },
   {
     "id": "tcs_tech_085",
@@ -1441,8 +1357,7 @@
       "Security as a Service",
       "Storage as a Service",
       "System as a Service"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_086",
@@ -1458,8 +1373,7 @@
       "PaaS",
       "IaaS",
       "DaaS"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_087",
@@ -1475,8 +1389,7 @@
       "Making things invisible",
       "Virtual reality",
       "Online gaming"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_088",
@@ -1492,8 +1405,7 @@
       "Google",
       "Microsoft",
       "IBM"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_089",
@@ -1509,8 +1421,7 @@
       "Measuring cloud size",
       "Cloud security",
       "Cloud speed"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_090",
@@ -1526,8 +1437,7 @@
       "Storing data in sky",
       "Local storage",
       "USB storage"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_091",
@@ -1543,8 +1453,7 @@
       "Deleting data",
       "Copying data",
       "Moving data"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_092",
@@ -1560,8 +1469,7 @@
       "A security system that monitors network traffic",
       "A virus",
       "A browser"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_093",
@@ -1577,8 +1485,7 @@
       "Fraudulent attempt to obtain sensitive information",
       "Network error",
       "Virus type"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_094",
@@ -1594,8 +1501,7 @@
       "Very Private Network",
       "Virtual Public Network",
       "Verified Private Network"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_095",
@@ -1611,8 +1517,7 @@
       "Mail software",
       "Male software",
       "Main software"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_096",
@@ -1628,8 +1533,7 @@
       "Using two different verification methods",
       "Logging in twice",
       "Using two devices"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_097",
@@ -1645,8 +1549,7 @@
       "Free software",
       "Antivirus",
       "Operating system"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_098",
@@ -1662,8 +1565,7 @@
       "Simple Security Layer",
       "System Security Layer",
       "Safe Sockets Layer"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_099",
@@ -1679,8 +1581,7 @@
       "Direct Denial of Service",
       "Distributed Data of Service",
       "Direct Data of Service"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_100",
@@ -1696,8 +1597,7 @@
       "Easy to remember name",
       "Birth date",
       "Simple word"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_101",
@@ -1713,8 +1613,7 @@
       "Automated Intelligence",
       "Advanced Intelligence",
       "Applied Intelligence"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_102",
@@ -1730,8 +1629,7 @@
       "Algorithms that improve through experience",
       "Building machines",
       "Operating machines"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_103",
@@ -1747,8 +1645,7 @@
       "Linear Regression",
       "Apriori",
       "PCA"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_104",
@@ -1764,8 +1661,7 @@
       "Human brain",
       "Internet",
       "Cloud"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_105",
@@ -1781,8 +1677,7 @@
       "ML using multiple layers neural networks",
       "Underwater learning",
       "Complex learning"
-    ],
-    "correctAnswer": "B"
+    ]
   },
   {
     "id": "tcs_tech_106",
@@ -1798,8 +1693,7 @@
       "New Language Processing",
       "Network Language Processing",
       "Native Language Processing"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_107",
@@ -1815,8 +1709,7 @@
       "Regression",
       "Clustering",
       "All of above"
-    ],
-    "correctAnswer": "C"
+    ]
   },
   {
     "id": "tcs_tech_108",
@@ -1832,8 +1725,7 @@
       "Model is too simple",
       "Too much data",
       "Too many features"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_109",
@@ -1849,8 +1741,7 @@
       "Set of trainers",
       "Exercise set",
       "Test data"
-    ],
-    "correctAnswer": "A"
+    ]
   },
   {
     "id": "tcs_tech_110",
@@ -1866,7 +1757,6 @@
       "Enabling computers to interpret visual information",
       "Computer monitors",
       "Video games"
-    ],
-    "correctAnswer": "B"
+    ]
   }
 ]

@@ -1,0 +1,43 @@
+.cm-banner,.cm-line,.cm-info,.cm-toolbar,.cm-strip,.cm-legend,.cm-check{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cm-banner.hx-panel{flex-direction:row;flex-wrap:wrap}
+.cm-banner .cm-brand{width:126px;height:68px;background:white;border-radius:12px;padding:12px;object-fit:contain}
+.cm-line,.cm-toolbar{border-top:1px solid var(--border);padding-top:16px;flex-wrap:wrap}
+.cm-line span{color:var(--muted)}
+.cm-check{justify-content:flex-start;padding:14px;background:var(--surface2);border-radius:10px;cursor:pointer}
+.cm-check input{width:19px;height:19px;accent-color:#2559c7}
+.cm-work .cm-strip{position:relative;background:linear-gradient(110deg,#112947,#175066);color:white;padding:18px 24px;border-radius:15px;overflow:hidden}
+.cm-strip small{color:#a1e5e4}.cm-strip h3{margin-top:4px}
+.cm-strip progress{position:absolute;inset:auto 0 0;width:100%;height:5px;accent-color:#38d9c1;border:none}
+.cm-strip progress::-webkit-progress-bar{background:#ffffff24}
+.cm-strip progress::-webkit-progress-value{background:#38d9c1;transition:width .25s}
+.cm-strip button{color:#163454;background:#fff}
+.cm-time{font:600 24px 'IBM Plex Mono',monospace}.cm-time.urgent{color:#ffae90}
+.cm-body{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:20px;margin-top:20px;align-items:start}
+.cm-work .cm-paper h2,.nb-room .cm-paper h2{font-size:clamp(19px,2vw,23px);line-height:1.5;letter-spacing:-.02em;white-space:pre-wrap;overflow-wrap:anywhere}
+.cm-info{flex-wrap:wrap;color:var(--muted)}.cm-info strong{color:var(--violet)}
+.cm-options{display:grid;gap:10px;margin-block:6px}
+.cm-options button.option-btn{display:flex;align-items:center;gap:14px;text-align:left;background:var(--surface);color:var(--text);font-size:16px;font-weight:400;line-height:1.5;padding:12px 14px;overflow-wrap:anywhere;min-width:0;white-space:pre-wrap}
+.cm-options .option-btn b{display:grid;place-items:center;border:1px solid var(--border);border-radius:8px;background:var(--surface2);font-size:14px;flex:none;width:32px;height:32px}
+.cm-options .option-btn[aria-pressed=true],.cm-toolbar button[aria-pressed=true]{background:color-mix(in srgb,#447afa 10%,var(--surface));border-color:#447afa}
+.cm-options .option-btn[aria-pressed=true] b{color:white;background:#2559c7}
+.cm-toolbar button:nth-child(3){margin-left:auto}
+.cm-body .cm-map{padding:19px}
+.cm-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.cm-grid button{min-height:36px;font:600 14px Inter,sans-serif;padding:0;position:relative}
+.cm-grid button[data-answered=true]{background:#11765f;border-color:#11765f;color:white}
+.cm-grid button[data-flag=true]::after{content:'';position:absolute;top:-3px;right:-2px;border-radius:50%;width:9px;height:9px;background:#ed9518;border:1px solid white}
+.cm-grid button[aria-current]{outline:2px solid #477cff;outline-offset:1px}
+.cm-legend span::before{content:'';display:inline-block;border-radius:3px;width:9px;height:9px;margin-right:4px;background:#11765f}
+.cm-legend span:nth-child(2)::before{background:#ed9518}.cm-legend span:last-child::before{background:#477cff}
+@media(max-width:920px){.cm-body{grid-template-columns:minmax(0,1fr)}.cm-grid{grid-template-columns:repeat(auto-fit,minmax(38px,1fr))}.cm-grid button{min-height:40px}}
+@media(max-width:620px){.cm-banner{flex-wrap:wrap}.cm-banner .cm-brand{width:95px;height:47px;padding:8px}.cm-work .cm-strip{padding:14px;flex-wrap:wrap;gap:9px}.cm-strip button{width:100%}.cm-time{font-size:20px}.cm-toolbar{display:grid;grid-template-columns:1fr 1fr}.cm-toolbar button:nth-child(3){margin:0}.cm-toolbar button{padding-inline:4px;font-size:14px}.cm-work .cm-paper{gap:11px}.cm-legend{flex-wrap:wrap}}
+
+.cm-intro.hx-room,.cm-work.hx-room,.hx-room.hx-report{padding-top:10px}
+.cm-intro .cm-banner{padding-block:clamp(20px,2.3vw,32px)}
+.cm-work .cm-strip{position:sticky;top:84px;z-index:9}
+@media(max-width:620px){
+  body:has(.cm-work,.nb-room,.hx-report,.cm-intro) .doodle-fab:not(.is-open){top:22px!important;bottom:auto!important;right:10px!important;width:44px!important;height:44px!important}
+  body:has(.cm-work,.nb-room,.hx-report,.cm-intro) .navbar.app-island{width:calc(100% - 66px);margin-left:6px}
+  .cm-work .cm-strip{top:78px}
+}
+@media(max-height:540px){.cm-work .cm-strip{position:relative;top:auto}}

@@ -4,6 +4,7 @@ import MeetingRobot from '../components/interview/MeetingRobot';
 import useMeetingAudio from '../components/interview/useMeetingAudio';
 import {extractTextFromPDF,extractTextFromDOCX} from '../utils/resumeParser';
 import './InterviewMeeting.css';
+import {sessionHeaders} from '../services/privateSession';
 
 const api=(import.meta.env.VITE_API_URL||'https://aptianimate-api.onrender.com')+'/api/meetings/';
 
@@ -13,23 +14,23 @@ const roleGroups={
   'Cloud and operations':['Cloud Engineer','DevOps Engineer','Site Reliability Engineer','Platform Engineer','Database Administrator'],
   'Security and IT':['Cybersecurity Analyst','Security Engineer','Network Engineer','IT Support Engineer','Systems Analyst','IT Project Manager']
 };
-const secretKey=id=>'apt-meeting-key-'+id;
-function fromReport(){
+const secretKey=(owner,id)=>'apt-meeting-key-'+owner+':'+id;
+function fromReport(owner){
   if(!new URLSearchParams(location.search).has('report'))return '';
   try{
-    const report=JSON.parse(localStorage.getItem('resume_prep_data')||'{}');
+    const report=JSON.parse(localStorage.getItem('resume_prep_data:'+owner)||'{}');
     return [...(report.detectedSkills||[]),...(report.detectedProjects||[]).map(p=>typeof p==='string'?p:[p.name,p.description].filter(Boolean).join(' — '))].join('\n');
   }catch{return '';}
 }
 function draftKey(s){return 'apt-meeting-draft-'+s.id+'-'+s.turns.length;}
-export default function InterviewMeeting(){
+export default function InterviewMeeting({owner}){
   const [meetingId]=useState(()=>new URLSearchParams(location.search).get('meeting'));
-  const [session,setSession]=useState(null),[resume,setResume]=useState(fromReport),[role,setRole]=useState(''),[jd,setJD]=useState('');
+  const [session,setSession]=useState(null),[resume,setResume]=useState(()=>fromReport(owner)),[role,setRole]=useState(''),[jd,setJD]=useState('');
   const [busy,setBusy]=useState(false),[error,setError]=useState(''),[joined,setJoined]=useState(false);
   const [mode,setMode]=useState(()=>meetingId?(sessionStorage.getItem('apt-meeting-typed-'+meetingId)==='true'?'type':'voice'):'');
   function changeMode(value){audio.stop();setLastActivity(null);setMode(value);setPhrase('');if(currentId)sessionStorage.setItem('apt-meeting-typed-'+currentId,String(value==='type'));}
   const [phrase,setPhrase]=useState(''),[answer,setAnswer]=useState(''),[now,setNow]=useState(Date.now),[copied,setCopied]=useState(false);
-  const lock=useRef(false),token=useRef(meetingId?localStorage.getItem(secretKey(meetingId)):null);
+  const lock=useRef(false),token=useRef(meetingId?localStorage.getItem(secretKey(owner,meetingId)):null);
   const audio=useMeetingAudio(), latestAnswer=useRef(''), expirySent=useRef(false), reportRequested=useRef('');
   const currentId=session?.id;
   const [roleChoice,setRoleChoice]=useState('');
@@ -66,17 +67,17 @@ export default function InterviewMeeting(){
     lock.current=true;setBusy(true);setError('');
     try{
       if(!token.current)throw Error('Open this private meeting in the browser where you created it.');
-      const res=await fetch(api+action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({secret:token.current,...fields}),signal:AbortSignal.timeout(45000)});
+      const res=await fetch(api+action,{method:'POST',headers:await sessionHeaders(owner),body:JSON.stringify({secret:token.current,...fields}),signal:AbortSignal.timeout(45000)});
       const data=await res.json();
       if(!res.ok){if(data.state)setSession(data.state);throw Error(data.error||'Meeting request failed.');}
       if(action==='delete'){
-        localStorage.removeItem(secretKey(currentId));
+        localStorage.removeItem(secretKey(owner,currentId));
         sessionStorage.removeItem('apt-meeting-typed-'+currentId);
         for(const key of Object.keys(sessionStorage))if(key.startsWith('apt-meeting-draft-'+currentId+'-'))sessionStorage.removeItem(key);
         location.replace('/resume-interview');return;
       }
       if(action==='create'){
-        localStorage.setItem(secretKey(data.id),token.current);
+        localStorage.setItem(secretKey(owner,data.id),token.current);
         history.replaceState(null,'','/resume-interview?meeting='+data.id);
       }
       if(session?.status==='active'&&data.turns.length!==session.turns.length)sessionStorage.removeItem(draftKey(session));
@@ -133,7 +134,7 @@ export default function InterviewMeeting(){
     <h1>{session?.status==='finished'?'Interview report':'Resume Interview'}</h1>
     {error&&<p role="alert">{error}</p>}
     {!session&&!meetingId&&<section>
-      <h2>Prepare your interview</h2>
+      <h2>Prepare your interview</h2><p>Your resume and answers are processed by AI. Meeting access expires after 24 hours. Delete the meeting earlier to remove its saved report.</p>
       <label>Upload resume (PDF or DOCX)<input type="file" accept=".pdf,.docx" disabled={busy} onChange={e=>parse(e.target.files[0])}/></label>
       <label>Confirm your experience, projects and skills<textarea value={resume} maxLength={12000} rows={7} placeholder="Upload above or paste your resume here. Correct any missing details." onChange={e=>setResume(e.target.value)}/></label>
       <label>Target role<select value={roleChoice} onChange={e=>{const v=e.target.value;setRoleChoice(v);setRole(v==='custom'?'':v);}}>

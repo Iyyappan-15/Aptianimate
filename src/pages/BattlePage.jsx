@@ -208,7 +208,8 @@ const BattlePage = ({ navigate }) => {
     setGlobalSearching(true);
     try {
       // 1. Try to join an existing global match
-      const { data: matchId, error } = await supabase.rpc('join_global_match');
+      const { data: joined, error } = await supabase.rpc('join_battle');
+      const matchId=joined?.match_id;
       if (error) throw error;
       
       if (matchId) {
@@ -226,15 +227,11 @@ const BattlePage = ({ navigate }) => {
       const topicParam = selectedTopics ? encodeURIComponent(JSON.stringify(selectedTopics)) : '';
       const matchConfig = { ...baseConfig, selected_ids: selected.map(q => q.id), selectedTopics: selectedTopics || null };
       
-      const { data: createData, error: createError } = await supabase.rpc('create_friendly_match', { p_config: matchConfig });
+      const { data: createData, error: createError } = await supabase.rpc('open_battle', { p_config: matchConfig });
       if (createError) throw createError;
 
       // Update the match status to global
-      const { error: updateError } = await supabase
-        .from('friendly_matches')
-        .update({ status: 'waiting_global' })
-        .eq('id', createData.match_id);
-        
+      const {error:updateError}=await supabase.rpc('queue_global_match',{target:createData.match_id});
       if (updateError) throw updateError;
       
       // Navigate to FriendBattlePage which will wait for opponent

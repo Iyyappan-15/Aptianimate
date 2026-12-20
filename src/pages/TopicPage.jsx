@@ -1,3 +1,4 @@
+import { saveMiss } from '../services/mistakes';
 // src/pages/TopicPage.jsx — Premium Topic Learning Experience
 import { useState, useEffect, useRef } from "react";
 import { topicService } from "../services/topicService";
@@ -552,6 +553,7 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
                       setSubmitted(true);
                       if (hasValidKey) {
                         const isCorrect = idx === correctIdx;
+                        if (!isCorrect) saveMiss(user?.id, { ...activeQuestion, topic: topic?.title || topicName }, 'Topic practice', idx, correctIdx);
                         if (isCorrect) {
                           setCorrectCount(prev => prev + 1);
                         }
@@ -622,6 +624,7 @@ export default function TopicPage({ topicSlug, topicName, navigate }) {
               {/* Action Buttons */}
               <div style={{ display:"flex",gap:"16px",flexWrap:"wrap",marginTop:"8px" }}>
 
+                {hasValidKey && !isAnsweredCorrectly && <button className="topic-back-btn" onClick={()=>navigate('mistakes')}>Review mistakes →</button>}
                 {/* AI Visual Explainer */}
                 <button
                   onClick={() => {

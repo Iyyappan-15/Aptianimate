@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import { supabase } from '../lib/supabase';
 import { useAuth } from '../contexts/AuthContext';
 import AuthPrompt from '../components/AuthPrompt';
-import testConfigs from '../config/testConfigs.json';
+
 
 // Simple loading spinner component
 const LoadingSpinner = ({ text }) => (
@@ -26,6 +26,7 @@ const MockTestPage = ({ navigate }) => {
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const timerRef = useRef(null);
+  const expiredSubmit = useRef(false);
 
   // 1. Initialize Test (Start or Resume)
   useEffect(() => {
@@ -84,9 +85,9 @@ const MockTestPage = ({ navigate }) => {
           // Small visual delay as requested
           await new Promise(r => setTimeout(r, 1500)); 
 
-          const config = testConfigs.defaultMockTest;
 
-          const { data, error } = await supabase.rpc('generate_mock_test', { p_config: config });
+
+          const { data, error } = await supabase.rpc('start_standard_mock');
           if (error) throw error;
           
           if (mounted) {
@@ -131,7 +132,7 @@ const MockTestPage = ({ navigate }) => {
     }));
 
     try {
-      const { error } = await supabase.rpc('submit_mock_test', {
+      const { error } = await supabase.rpc('grade_standard_mock', {
         p_test_id: testSession.test_id,
         p_answers: formattedAnswers
       });
@@ -144,16 +145,13 @@ const MockTestPage = ({ navigate }) => {
       navigate(`mock-test/results/${testSession.test_id}`);
     } catch (err) {
       console.error("Failed to submit test:", err);
+      if(expiredSubmit.current){
+        alert('Time expired. Check your results before starting a new test.');
+        navigate('');
+        return;
+      }
       alert("Failed to submit test. Please check your connection and try again.");
       setIsSubmitting(false);
-      // Restart timer if failed so they don't get locked out
-      const expiresAt = new Date(testSession.expires_at).getTime();
-      if (expiresAt > new Date().getTime()) {
-         timerRef.current = setInterval(() => {
-           const diff = expiresAt - new Date().getTime();
-           setTimeLeft(diff > 0 ? Math.floor(diff / 1000) : 0);
-         }, 1000);
-      }
     }
   }, [answers, isSubmitting, navigate, testSession]);
 
@@ -169,9 +167,9 @@ const MockTestPage = ({ navigate }) => {
       if (diff <= 0) {
         setTimeLeft(0);
         clearInterval(timerRef.current);
-        handleSubmitTest(); // auto submit
+        if(!expiredSubmit.current){expiredSubmit.current=true;handleSubmitTest();}
       } else {
-        setTimeLeft(Math.floor(diff / 1000));
+        setTimeLeft(Math.ceil(diff / 1000));
       }
     };
 
@@ -290,7 +288,7 @@ const MockTestPage = ({ navigate }) => {
                 <button
                   key={idx}
                   onClick={() => handleSelectOption(currentQ.id, opt)}
-                  disabled={isSubmitting}
+                  disabled={isSubmitting || timeLeft === 0}
                   style={{
                     display: 'flex',
                     alignItems: 'center',

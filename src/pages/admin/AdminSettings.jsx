@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react';
 import { getSystemSettings, updateSystemSettings } from '../../repositories/adminRepository';
 
+import { useAuth } from '../../contexts/AuthContext';
 export default function AdminSettings() {
+  const {profile}=useAuth();
   const [settings, setSettings] = useState({
     maintenance_mode: false,
     announcement_text: '',
@@ -54,6 +56,7 @@ export default function AdminSettings() {
     fontFamily: 'inherit'
   };
 
+  if(profile?.role!=='super_admin')return <p>Only a super admin can change system settings.</p>;
   if (loading) return <div style={{ color: 'var(--muted)' }}>Loading settings...</div>;
 
   return (

@@ -1,3 +1,4 @@
+import {sessionHeaders} from '../services/privateSession';
 // src/api/groqApi.js
 // ─────────────────────────────────────────────────────────────────
 //  Frontend API client — UPDATED for secure backend proxy.
@@ -76,7 +77,7 @@ export async function parseUserQuestion(questionText, imageBase64 = null, onRetr
 
   const options = {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: await sessionHeaders(),
     body: JSON.stringify(payload),
   };
 
@@ -149,7 +150,7 @@ export async function analyzeUserResume(resumeText) {
   try {
     response = await fetchWithTimeout(`${API_BASE_URL}/api/analyze-resume`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: await sessionHeaders(),
       body: JSON.stringify(payload),
     }, 50000);
   } catch (err) {

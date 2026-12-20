@@ -3,59 +3,12 @@
 const MODEL_CONVERSATION = 'llama-3.1-8b-instant';
 const MODEL_EVALUATION = 'llama-3.3-70b-versatile';
 
-/**
- * Gets the active Groq API Key for live conversational turns (llama-3.1-8b-instant).
- */
-export function getActiveInterviewKey() {
-  const envKey = import.meta.env.VITE_GROQ_INTERVIEW_KEY || import.meta.env.VITE_GROQ_API_KEY;
-  if (envKey && envKey.trim()) return envKey.trim();
-  const localKey = localStorage.getItem('aptianimate_groq_interview_key') || localStorage.getItem('aptianimate_groq_key');
-  if (localKey && localKey.trim()) return localKey.trim();
-  return null;
-}
+// Retired browser integration. Only the offline fallback remains available.
+export function getActiveInterviewKey(){return null;}
+export const getActiveScorecardKey=getActiveInterviewKey;
+export const getActiveGroqKey=getActiveInterviewKey;
+export function saveGroqKey(){throw Error('Use Resume Interview to start a private meeting.');}
 
-/**
- * Gets the active Groq API Key for comprehensive scorecard evaluation (llama-3.3-70b-versatile).
- */
-export function getActiveScorecardKey() {
-  const envKey = import.meta.env.VITE_GROQ_SCORECARD_KEY || import.meta.env.VITE_GROQ_API_KEY;
-  if (envKey && envKey.trim()) return envKey.trim();
-  const localKey = localStorage.getItem('aptianimate_groq_scorecard_key') || localStorage.getItem('aptianimate_groq_key');
-  if (localKey && localKey.trim()) return localKey.trim();
-  return null;
-}
-
-/**
- * Legacy/general getter that returns the primary active key.
- */
-export function getActiveGroqKey() {
-  return getActiveInterviewKey();
-}
-
-/**
- * Saves a custom Groq API key in localStorage.
- */
-export function saveGroqKey(key, target = 'both') {
-  if (!key) {
-    if (target === 'interview' || target === 'both') {
-      localStorage.removeItem('aptianimate_groq_interview_key');
-      localStorage.removeItem('aptianimate_groq_key');
-    }
-    if (target === 'scorecard' || target === 'both') {
-      localStorage.removeItem('aptianimate_groq_scorecard_key');
-    }
-  } else {
-    if (target === 'interview') {
-      localStorage.setItem('aptianimate_groq_interview_key', key.trim());
-    } else if (target === 'scorecard') {
-      localStorage.setItem('aptianimate_groq_scorecard_key', key.trim());
-    } else {
-      localStorage.setItem('aptianimate_groq_key', key.trim());
-    }
-  }
-}
-
-// Offline compatibility for legacy components. Active meetings use the Gemini backend.
 async function executeGroqRequest() {
   throw new Error('The legacy interview provider is retired.');
 }

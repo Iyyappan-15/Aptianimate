@@ -1,3 +1,4 @@
+import { collectMock } from '../services/mistakes';
 import { useEffect, useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { assessmentKey, codingApi, beginCoding, checkCodingAccess, codingEnabled, readAttempt, reportKey } from '../services/hexawareCoding';
@@ -78,6 +79,7 @@ function GradeAptitude({ session, sessionKey, userId, navigate }) {
       if (!Array.isArray(gradedIds)) throw Error('Incomplete evaluation');
       if (controller.signal.aborted) return;
       const result = { ...state, sections: [{ ...section, gradedIds }] };
+      collectMock(userId, 'Infosys', result);
       const continueCoding = session.withCoding && !forced;
       if (continueCoding) beginCoding(result, userId, track);
       else sessionStorage.setItem(reportKey(track, userId), JSON.stringify({

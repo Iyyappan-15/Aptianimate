@@ -242,18 +242,12 @@ function AccountSettings({ user, profile, signOut }) {
     if (!confirmDelete) { setConfirmDelete(true); return; }
     try {
       setResetting(true);
-      if (supabase) {
-        await Promise.all([
-          supabase.from('daily_activity').delete().eq('user_id', user.id),
-          supabase.from('practice_sessions').delete().eq('user_id', user.id),
-          supabase.from('topic_progress').delete().eq('user_id', user.id),
-          supabase.from('bookmarks').delete().eq('user_id', user.id),
-        ]);
-        await supabase.from('profiles').delete().eq('id', user.id);
-      }
+      const {error}=await supabase.rpc('request_account_deletion');
+      if(error)throw error;
+      window.alert('Your request was recorded for review. Your data has not been deleted.');
       await signOut();
-    } catch (e) {
-      console.error('Delete account error:', e);
+    } catch {
+      showMsg('Unable to record the request. Please contact support.');
       setResetting(false);
       setConfirmDelete(false);
     }
@@ -592,14 +586,14 @@ function AccountSettings({ user, profile, signOut }) {
           <div className="setting-icon" style={{ background: 'rgba(220,38,38,0.1)' }}>🗑️</div>
           <div>
             <p className="setting-title" style={{ color: 'var(--coral)' }}>Delete Account</p>
-            <p className="setting-desc">Permanently delete your account and all data</p>
+            <p className="setting-desc">Request permanent deletion. Support will review your request before removing data.</p>
           </div>
         </div>
         <button
           onClick={handleDeleteAccount}
           style={{ padding: '6px 16px', borderRadius: 20, fontSize: '0.78rem', fontWeight: 700, border: '1px solid rgba(220,38,38,0.4)', background: confirmDelete ? 'var(--coral)' : 'transparent', color: confirmDelete ? '#fff' : 'var(--coral)', cursor: 'pointer', transition: 'all 0.2s' }}
         >
-          {confirmDelete ? '⚠️ Confirm Delete' : 'Delete'}
+          {confirmDelete ? '⚠️ Confirm request' : 'Request deletion'}
         </button>
       </div>
     </div>

@@ -1,3 +1,4 @@
+import {clearPrivateSession} from '../services/privateSession';
 import { createContext, useContext, useEffect, useState } from 'react';
 import { getProfile } from '../repositories/profileRepository';
 import { supabase } from '../lib/supabase';
@@ -13,23 +14,7 @@ const AuthContext = createContext({
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
-  const [profile, setProfile] = useState(() => {
-    try {
-      const cached = localStorage.getItem('apti_profile');
-      return cached ? JSON.parse(cached) : null;
-    } catch {
-      return null;
-    }
-  });
-
-  const updateProfileState = (prof) => {
-    setProfile(prof);
-    if (prof) {
-      localStorage.setItem('apti_profile', JSON.stringify(prof));
-    } else {
-      localStorage.removeItem('apti_profile');
-    }
-  };
+  const [profile, updateProfileState] = useState(null);
   const [loading, setLoading] = useState(true);
   const [profileLoading, setProfileLoading] = useState(true);
   const [error, setError] = useState(null);
@@ -67,6 +52,7 @@ export const AuthProvider = ({ children }) => {
       }
     }, 5000);
 
+    let currentId;
     const checkUserAndFetchProfile = async (sessionUser) => {
       if (!sessionUser) {
         if (mounted) {
@@ -77,13 +63,15 @@ export const AuthProvider = ({ children }) => {
         return;
       }
       if (mounted) {
+        if(currentId!==sessionUser.id)updateProfileState(null);
+        currentId=sessionUser.id;
         setUser(sessionUser);
       }
       // Only fetch profile for real (non-anonymous) users
       if (!sessionUser.is_anonymous) {
         try {
           const prof = await getProfile(sessionUser.id);
-          if (mounted) {
+          if (mounted && currentId===sessionUser.id) {
             updateProfileState(prof);
           }
         } catch (err) {
@@ -151,6 +139,8 @@ export const AuthProvider = ({ children }) => {
         // Just ensure loading states are cleared.
         if (mounted) { setLoading(false); setProfileLoading(false); }
       } else if (event === 'SIGNED_OUT') {
+        currentId=null;
+        clearPrivateSession();
         // After sign out, go back to pure guest mode (no user, no profile)
         if (mounted) {
           setUser(null);

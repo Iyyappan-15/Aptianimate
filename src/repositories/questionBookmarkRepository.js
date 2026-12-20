@@ -90,3 +90,13 @@ export const findQuestionBookmark = async (userId, questionText) => {
     return null;
   }
 };
+
+// Only fetch the count when the signed-in learner opens Progress.
+export async function countQuestionBookmarks(userId) {
+  if (!supabase || !userId) return null;
+  try {
+    const { count, error } = await supabase.from('question_bookmarks')
+      .select('id', { head: true, count: 'exact' }).eq('user_id', userId);
+    return error ? null : count;
+  } catch { return null; }
+}

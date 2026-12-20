@@ -1,3 +1,4 @@
+import { saveMiss } from '../services/mistakes';
 // src/components/DailyChallenge.jsx
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -6,7 +7,7 @@ import { getISTDateStr, getLocalDailyChallenge, completeLocalDailyChallenge } fr
 import { recordDailyChallenge, recordBulkSessions } from '../repositories/analyticsRepository';
 import { useAuth } from '../contexts/AuthContext';
 import Confetti from './Confetti';
-import { isSelectedOptionCorrect } from '../utils/answerResolver';
+import { isSelectedOptionCorrect, resolveQuestionAnswer } from '../utils/answerResolver';
 
 export default function DailyChallenge({ onChallengeCompleted, onStreakUpdate }) {
   const { user, profile } = useAuth();
@@ -46,9 +47,11 @@ export default function DailyChallenge({ onChallengeCompleted, onStreakUpdate })
   const currentQ = questions[currentIndex];
   const isCurrentAnswered = answers[currentIndex] !== undefined;
 
-  const handleSelect = (option) => {
+  const handleSelect = (option, index) => {
     if (isCurrentAnswered) return;
     const isCorrect = isSelectedOptionCorrect(currentQ, option) === true;
+    const resolved = resolveQuestionAnswer(currentQ);
+    if (!isCorrect && resolved.status === 'valid') saveMiss(user?.id,currentQ,'Daily challenge',index,resolved.correctIndex);
     setSelectedOption(option);
     setAnswers(prev => ({
       ...prev,
@@ -75,12 +78,12 @@ export default function DailyChallenge({ onChallengeCompleted, onStreakUpdate })
     // 1. Record in DB if logged in
     if (user?.id) {
       try {
-        await recordDailyChallenge(user.id, score);
+
         const results = questions.map((q, idx) => ({
           questionId: q.id,
           solved: answers[idx]?.isCorrect || false
         }));
-        await recordBulkSessions(user.id, 'Daily Challenge', 180, results);
+        if(await recordBulkSessions(user.id, 'Daily Challenge', 180, results))await recordDailyChallenge(user.id, score);
       } catch (err) {
         console.error('Error saving daily challenge:', err);
       }
@@ -406,7 +409,7 @@ export default function DailyChallenge({ onChallengeCompleted, onStreakUpdate })
 
                   {/* Options */}
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 24 }}>
-                    {(currentQ.options || []).map((opt) => {
+                    {(currentQ.options || []).map((opt,index) => {
                       const optText = typeof opt === 'object' ? opt.text : opt;
                       const optLabel = typeof opt === 'object' ? opt.label : null;
                       const isChosen = (selectedOption === optText) || (selectedOption === optLabel);
@@ -432,7 +435,7 @@ export default function DailyChallenge({ onChallengeCompleted, onStreakUpdate })
                         <motion.button
                           key={optText}
                           whileHover={!isCurrentAnswered ? { x: 4 } : {}}
-                          onClick={() => handleSelect(optLabel || optText)}
+                          onClick={() => handleSelect(optLabel || optText,index)}
                           disabled={isCurrentAnswered}
                           style={{
                             padding: '14px 18px',

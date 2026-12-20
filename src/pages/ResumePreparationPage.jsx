@@ -79,7 +79,7 @@ function ScoreRing({ score, color }) {
 }
 
 // ── Main Page Component ──────────────────────────────────────────────────────────
-export default function ResumePreparationPage({ navigate }) {
+export default function ResumePreparationPage({ navigate, owner }) {
   // Application Modes: 'UPLOAD', 'PROCESSING', 'REPORT', 'PRACTICE'
   const [mode, setMode] = useState('UPLOAD');
   const [file, setFile] = useState(null);
@@ -105,16 +105,16 @@ export default function ResumePreparationPage({ navigate }) {
   // Load saved analysis & bookmarks from localStorage on startup
   useEffect(() => {
     try {
-      const savedData = localStorage.getItem('resume_prep_data');
+      const savedData = localStorage.getItem('resume_prep_data:'+owner);
       if (savedData) {
         const parsed = JSON.parse(savedData);
         setAnalysisResult(parsed);
         setResumeHash(parsed.resumeHash || '');
         setMode('REPORT');
       }
-      const savedBookmarks = localStorage.getItem('resume_question_bookmarks');
+      const savedBookmarks = localStorage.getItem('resume_question_bookmarks:'+owner);
       if (savedBookmarks) setBookmarkedIds(JSON.parse(savedBookmarks));
-      const savedCompleted = localStorage.getItem('resume_question_completed');
+      const savedCompleted = localStorage.getItem('resume_question_completed:'+owner);
       if (savedCompleted) setCompletedIds(JSON.parse(savedCompleted));
     } catch (e) {
       console.error('Error loading saved resume data', e);
@@ -128,7 +128,7 @@ export default function ResumePreparationPage({ navigate }) {
       ? bookmarkedIds.filter(x => x !== id)
       : [...bookmarkedIds, id];
     setBookmarkedIds(updated);
-    localStorage.setItem('resume_question_bookmarks', JSON.stringify(updated));
+    localStorage.setItem('resume_question_bookmarks:'+owner, JSON.stringify(updated));
   };
 
   const toggleCompleted = (id, e) => {
@@ -137,7 +137,7 @@ export default function ResumePreparationPage({ navigate }) {
       ? completedIds.filter(x => x !== id)
       : [...completedIds, id];
     setCompletedIds(updated);
-    localStorage.setItem('resume_question_completed', JSON.stringify(updated));
+    localStorage.setItem('resume_question_completed:'+owner, JSON.stringify(updated));
   };
 
   // ── Drag & Drop Event Handlers ────────────────────────────────────────────────
@@ -180,7 +180,7 @@ export default function ResumePreparationPage({ navigate }) {
     setFile(selectedFile);
     try {
       const hash = await getFileHash(selectedFile);
-      const savedData = localStorage.getItem('resume_prep_data');
+      const savedData = localStorage.getItem('resume_prep_data:'+owner);
       if (savedData) {
         const parsed = JSON.parse(savedData);
         if (parsed.resumeHash === hash) {
@@ -233,7 +233,7 @@ export default function ResumePreparationPage({ navigate }) {
         await new Promise(r => setTimeout(r, 300));
       }
 
-      localStorage.setItem('resume_prep_data', JSON.stringify(fullData));
+      localStorage.setItem('resume_prep_data:'+owner, JSON.stringify(fullData));
       setAnalysisResult(fullData);
       setMode('REPORT');
     } catch (err) {
@@ -246,9 +246,9 @@ export default function ResumePreparationPage({ navigate }) {
   // Reset module / Delete Analysis data
   const handleReset = () => {
     if (window.confirm('Are you sure you want to delete your current resume analysis and questions? This action cannot be undone.')) {
-      localStorage.removeItem('resume_prep_data');
-      localStorage.removeItem('resume_question_bookmarks');
-      localStorage.removeItem('resume_question_completed');
+      localStorage.removeItem('resume_prep_data:'+owner);
+      localStorage.removeItem('resume_question_bookmarks:'+owner);
+      localStorage.removeItem('resume_question_completed:'+owner);
       setFile(null);
       setAnalysisResult(null);
       setResumeHash('');
@@ -1104,7 +1104,7 @@ ${analysisResult.detectedProjects.map(p => `• ${p.name} (${p.technologies.join
                 <motion.button
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.97 }}
-                  onClick={() => { setAnalysisResult(pendingAnalysis); localStorage.setItem('resume_prep_data', JSON.stringify(pendingAnalysis)); setShowHashConflictModal(false); setPendingAnalysis(null); setMode('REPORT'); }}
+                  onClick={() => { setAnalysisResult(pendingAnalysis); localStorage.setItem('resume_prep_data:'+owner, JSON.stringify(pendingAnalysis)); setShowHashConflictModal(false); setPendingAnalysis(null); setMode('REPORT'); }}
                   style={{ background: 'var(--violet)', color: '#fff', border: 'none', borderRadius: '10px', padding: '12px', fontWeight: 700, cursor: 'pointer', fontSize: '0.9rem' }}
                 >
                   Use Existing Analysis
