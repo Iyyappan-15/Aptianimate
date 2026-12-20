@@ -79,22 +79,7 @@ export const getDashboardStats = async () => {
   }
 };
 
-/**
- * Delete a user profile (soft delete or direct removal from profiles table).
- * Real deletion from auth.users requires Edge Function, but removing profile restricts access.
- */
-export const deleteUserProfile = async (userId) => {
-  if (!supabase) throw new Error('Supabase client not initialized');
-  try {
-    const { error } = await supabase
-      .from('profiles')
-      .delete()
-      .eq('id', userId);
-      
-    if (error) throw error;
-    return true;
-  } catch (error) {
-    console.error('Error deleting user profile:', error.message);
-    throw error;
-  }
-};
+export async function setSuspended(target,paused){
+  const {error}=await supabase.rpc('set_account_suspended',{target,paused});
+  if(error)throw error;
+}

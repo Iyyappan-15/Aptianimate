@@ -3620,6 +3620,10 @@ img, svg { display: block; }
 .app-island .nav-logo {height: 38px}
 .app-island .nav-link.active {background:var(--violet);color:white}
 .app-island .nav-link {transition:background .2s,color .2s}
+@media(min-width:1101px){
+  .app-island .nav-link{white-space:nowrap;padding-inline:9px}
+  .app-island .nav-links{gap:4px}
+}
 .app-island > div:first-child:not(.navbar-inner) {border-radius:24px}
 @media (max-width:1100px) {
   .app-island .mobile-menu-toggle {display:inline-flex!important}

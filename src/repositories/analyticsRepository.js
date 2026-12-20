@@ -275,14 +275,6 @@ export const getCurrentStreak = async (userId) => {
     }
   }
 
-  // Update denormalized streak in profiles if column exists
-  try {
-    await supabase.from('profiles').update({ current_streak: streak }).eq('id', userId);
-  } catch (err) {
-    // Column might not exist yet
-    console.debug('Streak update skipped:', err?.message);
-  }
-
   return streak;
 };
 
@@ -319,12 +311,6 @@ export const getLongestStreak = async (userId) => {
     } else if (diff > 1) {
       current = 1;
     }
-  }
-
-  try {
-    await supabase.from('profiles').update({ longest_streak_ever: longest }).eq('id', userId);
-  } catch (err) {
-    console.debug('Longest streak update skipped:', err?.message);
   }
 
   return longest;
@@ -371,21 +357,7 @@ export const recordDailyChallenge = async (_userId, _score = 5) => {
     return data || { alreadyCompleted: false, streakFreezeCount: 1 };
   } catch (err) {
     console.warn('recordDailyChallenge error:', err.message);
-    return { alreadyCompleted: false, streakFreezeCount: 1 };
-  }
-};
-
-/**
- * Save updated badges to user's profile.
- */
-export const saveUserBadges = async (userId, badges) => {
-  if (guard('saveUserBadges')) return false;
-  try {
-    await supabase.from('profiles').update({ badges }).eq('id', userId);
-    return true;
-  } catch (err) {
-    console.warn('saveUserBadges error:', err.message);
-    return false;
+    return null;
   }
 };
 
@@ -394,101 +366,9 @@ export const saveUserBadges = async (userId, badges) => {
  */
 export const getStreakLeaderboard = async (tab = 'all') => {
   if (guard('getStreakLeaderboard')) return [];
-  try {
-    if (tab === 'weekly') {
-      const now = new Date(Date.now() + 5.5 * 3600000);
-      const day = now.getDay();
-      const diffToMonday = (day === 0 ? -6 : 1) - day;
-      const monday = new Date(now);
-      monday.setDate(now.getDate() + diffToMonday);
-      const mondayStr = monday.toISOString().slice(0, 10);
-
-      const { data: acts, error: actErr } = await supabase
-        .from('daily_activity')
-        .select('user_id, problems_solved, activity_date')
-        .gte('activity_date', mondayStr);
-
-      if (actErr || !acts || acts.length === 0) return [];
-
-      const userScores = {};
-      acts.forEach(a => {
-        if (!userScores[a.user_id]) userScores[a.user_id] = { user_id: a.user_id, active_days: 0, problems: 0 };
-        if (a.problems_solved > 0) userScores[a.user_id].active_days += 1;
-        userScores[a.user_id].problems += (a.problems_solved || 0);
-      });
-
-      const userIds = Object.keys(userScores);
-      if (!userIds.length) return [];
-
-      const { data: profs } = await supabase
-        .from('profiles')
-        .select('id, username, full_name, avatar_url, current_streak, badges')
-        .in('id', userIds);
-
-      const profileMap = Object.fromEntries((profs || []).map(p => [p.id, p]));
-
-      return Object.values(userScores)
-        .map(u => ({
-          id: u.user_id,
-          username: profileMap[u.user_id]?.username || 'Aptitude Learner',
-          full_name: profileMap[u.user_id]?.full_name || '',
-          avatar_url: profileMap[u.user_id]?.avatar_url || '',
-          streak: u.active_days,
-          badges: profileMap[u.user_id]?.badges || [],
-          problems_this_week: u.problems,
-        }))
-        .sort((a, b) => b.streak !== a.streak ? b.streak - a.streak : b.problems_this_week - a.problems_this_week)
-        .slice(0, 50);
-    }
-
-    // All-time:
-    const { data: profs, error } = await supabase
-      .from('profiles')
-      .select('id, username, full_name, avatar_url, current_streak, badges')
-      .gt('current_streak', 0)
-      .order('current_streak', { ascending: false })
-      .limit(50);
-
-    if (error || !profs || profs.length === 0) {
-      // Fallback if current_streak column is empty or not created yet
-      const { data: topActive } = await supabase
-        .from('daily_activity')
-        .select('user_id, problems_solved')
-        .limit(100);
-
-      if (!topActive?.length) return [];
-      const counts = {};
-      topActive.forEach(a => {
-        counts[a.user_id] = (counts[a.user_id] || 0) + 1;
-      });
-      const ids = Object.keys(counts).slice(0, 20);
-      const { data: fallbackProfs } = await supabase
-        .from('profiles')
-        .select('id, username, full_name, avatar_url, badges')
-        .in('id', ids);
-
-      return (fallbackProfs || []).map(p => ({
-        id: p.id,
-        username: p.username || 'Aptitude Learner',
-        full_name: p.full_name || '',
-        avatar_url: p.avatar_url || '',
-        streak: counts[p.id] || 1,
-        badges: p.badges || [],
-      })).sort((a, b) => b.streak - a.streak);
-    }
-
-    return profs.map(p => ({
-      id: p.id,
-      username: p.username || 'Aptitude Learner',
-      full_name: p.full_name || '',
-      avatar_url: p.avatar_url || '',
-      streak: p.current_streak || 0,
-      badges: p.badges || [],
-    }));
-  } catch (err) {
-    console.error('getStreakLeaderboard error:', err);
-    return [];
-  }
+  const {data,error}=await supabase.rpc('practice_board',{weekly:tab==='weekly'});
+  if(error)console.warn('Leaderboard temporarily unavailable');
+  return data || [];
 };
 
 /**

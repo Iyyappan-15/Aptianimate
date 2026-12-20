@@ -64,7 +64,7 @@ const FriendBattlePage = ({ navigate }) => {
   // Read selected topics from URL (passed by BattlePage via TopicPicker)
   const selectedTopics = (() => {
     try {
-      const rawHash = window.location.hash;
+      const rawHash = window.location.search || window.location.hash;
       if (!rawHash.includes('?')) return null;
       const params = new URLSearchParams(rawHash.split('?')[1]);
       const t = params.get('topics');
@@ -105,7 +105,7 @@ const FriendBattlePage = ({ navigate }) => {
     try {
       let loadedQuestions = [];
       if (ids && ids.length > 0) {
-        const { data, error } = await supabase.from('assessment_questions').select('*').in('id', ids);
+        const { data, error } = await supabase.from('assessment_questions').select('id,question,options,topic,category').in('id', ids);
         if (!error && data && data.length > 0) {
           loadedQuestions = ids.map(id => data.find(q => q.id === id)).filter(Boolean);
         }
@@ -131,7 +131,7 @@ const FriendBattlePage = ({ navigate }) => {
   // ── Global Matchmaking Check ──────────────────────────────────────────────
   useEffect(() => {
     const checkGlobalMatch = async () => {
-      const rawHash = window.location.hash;
+      const rawHash = window.location.search || window.location.hash;
       if (!rawHash.includes('?')) return;
       const params = new URLSearchParams(rawHash.split('?')[1]);
       const mId = params.get('match');
@@ -142,7 +142,7 @@ const FriendBattlePage = ({ navigate }) => {
           const { data: matchData, error } = await supabase.from('friendly_matches').select('*').eq('id', mId).single();
           if (error) throw error;
           
-          setMatchId(mId);
+
           setRoomCode(matchData.join_code);
           
           if (matchData.host_id === user.id) {
@@ -157,6 +157,7 @@ const FriendBattlePage = ({ navigate }) => {
              setMatchStatus('joining');
              await fetchQuestions(matchData.question_ids, mId);
           }
+          setMatchId(mId);
         } catch (err) {
           console.error(err);
           alert('Failed to load global match');
@@ -168,10 +169,27 @@ const FriendBattlePage = ({ navigate }) => {
     }
   }, [user]);
 
+  // The guest may join before the host subscribes. Recover a missed broadcast.
+  useEffect(() => {
+    if (!isHost || !matchId || !['waiting','waiting_global'].includes(matchStatus)) return;
+    let stopped = false, timer;
+    async function checkJoin() {
+      const {data} = await supabase.from('friendly_matches').select('status,opponent_id').eq('id',matchId).maybeSingle();
+      if (stopped) return;
+      if (data?.status === 'playing' && data.opponent_id) {
+        setMatchStatus(s => s === matchStatus ? 'countdown' : s);
+      } else {
+        timer = setTimeout(checkJoin, 4000);
+      }
+    }
+    checkJoin();
+    return () => { stopped = true; clearTimeout(timer); };
+  }, [isHost, matchId, matchStatus]);
+
   // ── Realtime Channel ──────────────────────────────────────────────────────
   useEffect(() => {
     if (!matchId) return;
-    const battleChannel = supabase.channel('battle-events');
+    const battleChannel = supabase.channel('battle:'+matchId,{config:{private:true}});
     battleChannel
       .on('broadcast', { event: 'progress_sync' }, (event) => {
         if (event.payload.matchId === matchId && event.payload.userId !== user?.id) {
@@ -180,7 +198,7 @@ const FriendBattlePage = ({ navigate }) => {
       })
       .on('broadcast', { event: 'status_change' }, (event) => {
         if (event.payload.matchId === matchId) {
-          setMatchStatus(event.payload.newStatus);
+          if(event.payload.newStatus==='countdown')setMatchStatus(s=>['waiting','waiting_global'].includes(s)?'countdown':s);
         }
       })
       .on('broadcast', { event: 'rematch_request' }, (event) => {
@@ -190,8 +208,7 @@ const FriendBattlePage = ({ navigate }) => {
       })
       .on('broadcast', { event: 'rematch_accepted' }, (event) => {
         if (event.payload.matchId === matchId && event.payload.userId !== user?.id) {
-          window.location.hash = `/battle/friend?match=${event.payload.newMatchId}${event.payload.isGlobal ? '&global=true' : ''}`;
-          window.location.reload();
+          window.location.assign('/battle/friend?match='+encodeURIComponent(event.payload.newMatchId));
         }
       })
       .subscribe((status) => {
@@ -221,7 +238,7 @@ const FriendBattlePage = ({ navigate }) => {
         selected_ids: selected.map(q => q.id),
         selectedTopics: selectedTopics || null, // store topics in config for rematch
       };
-      const { data, error } = await supabase.rpc('create_friendly_match', { p_config: matchConfig });
+      const { data, error } = await supabase.rpc('open_battle', { p_config: matchConfig });
       if (error) throw error;
       setRoomCode(data.join_code);
       setMatchId(data.match_id);
@@ -236,13 +253,12 @@ const FriendBattlePage = ({ navigate }) => {
 
   const joinMatch = async () => {
     if (!user) return alert('Please login first');
-    if (!joinInput || joinInput.length !== 5) return alert('Invalid room code');
+    if (!joinInput || joinInput.length !== 8) return alert('Invalid room code');
     setMatchStatus('joining');
     try {
-      const { data, error } = await supabase.rpc('join_friendly_match', { p_join_code: joinInput.toUpperCase() });
+      const { data, error } = await supabase.rpc('join_battle', { p_join_code: joinInput.toUpperCase() });
       if (error) throw error;
       setRoomCode(joinInput.toUpperCase());
-      setMatchId(data.match_id);
       setIsHost(false);
       let qIds = data?.question_ids;
       if (!qIds || qIds.length === 0) {
@@ -250,6 +266,7 @@ const FriendBattlePage = ({ navigate }) => {
         qIds = matchData?.question_ids || [];
       }
       await fetchQuestions(qIds, data.match_id);
+      setMatchId(data.match_id);
     } catch (err) {
       console.error(err);
       alert(err.message || 'Failed to join match');
@@ -260,25 +277,12 @@ const FriendBattlePage = ({ navigate }) => {
   const createRematch = async () => {
     const selected = getRandomQuestions(config);
     const matchConfig = { ...config, selected_ids: selected.map(q => q.id) };
-    const joinCode = Math.random().toString(36).substring(2, 8).toUpperCase();
-    const isGlobal = window.location.hash.includes('global=true');
-    
-    const { data: newMatch, error } = await supabase
-        .from('friendly_matches')
-        .insert([{
-          host_id: user.id,
-          status: isGlobal ? 'lobby' : 'waiting', // Wait, global rematch host directly to lobby since guest will join immediately
-          question_ids: selected.map(q => q.id),
-          join_code: joinCode,
-          paper_config: matchConfig
-        }])
-        .select()
-        .single();
-        
-    if (!error && channel) {
-       channel.send({ type: 'broadcast', event: 'rematch_accepted', payload: { matchId, userId: user.id, newMatchId: newMatch.id, isGlobal } });
-       window.location.hash = `/battle/friend?match=${newMatch.id}${isGlobal ? '&global=true' : ''}`;
-       window.location.reload();
+    const isGlobal = window.location.search.includes('global=true');
+    const {data:newMatch,error}=await supabase.rpc('open_battle',{previous:matchId,p_config:matchConfig});
+    if(error){setRematchRequested(false);return alert('Rematch unavailable. Start a new room.');}
+    if (channel) {
+       await channel.send({ type: 'broadcast', event: 'rematch_accepted', payload: { matchId, userId: user.id, newMatchId: newMatch.id, isGlobal } });
+       window.location.assign('/battle/friend?match='+encodeURIComponent(newMatch.id));
     }
   };
 
@@ -400,47 +404,16 @@ const FriendBattlePage = ({ navigate }) => {
     if (matchStatus === 'submitting' || matchStatus === 'completed') return;
     setMatchStatus('submitting');
     try {
-      const timeTaken = (config.duration * 60) - (timeLeft || 0);
+
       const formattedAnswers = Object.entries(playerAnswers).map(([qId, sel]) => ({
         question_id: qId,
         selected_option: sel,
       }));
 
-      let calculatedScore = 0;
-      let correct = 0;
-      let wrong = 0;
-      let skipped = 0;
-      const correctMarks = parseFloat(config?.correctMarks) || 1.0;
-      const wrongMarks = parseFloat(config?.wrongMarks) || 0.25;
-
-      questions.forEach(question => {
-        const selectedOpt = playerAnswers[question.id];
-        if (!selectedOpt) {
-          skipped++;
-        } else if (selectedOpt === question.answer || selectedOpt === question.correct_answer) {
-          correct++;
-          calculatedScore += correctMarks;
-        } else {
-          wrong++;
-          calculatedScore -= wrongMarks;
-        }
-      });
-
-      const { data: _data, error } = await supabase.rpc('submit_friendly_match', {
-        p_match_id: matchId,
-        p_answers: formattedAnswers,
-        p_completion_time_seconds: timeTaken,
-        p_calculated_score: calculatedScore,
-        p_correct_count: correct,
-        p_incorrect_count: wrong,
-        p_skipped_count: skipped,
-        p_accuracy: questions.length > 0 ? Math.round((correct / questions.length) * 100) : 0,
-      });
-      if (error) throw error;
-
-      // Store local stats in results for immediate rendering
-      const accuracy = questions.length > 0 ? Math.round((correct / questions.length) * 100) : 0;
-      const localMyStats = { score: calculatedScore, correct, wrong, skipped, timeTaken, accuracy };
+      const {data:result,error}=await supabase.rpc('grade_battle',{target:matchId,answers:formattedAnswers});
+      if(error)throw error;
+      const localMyStats={score:result.score,correct:result.correct_count,wrong:result.wrong_count,
+        skipped:result.skipped_count,timeTaken:result.completion_time,accuracy:result.accuracy};
       checkCompletion(localMyStats);
     } catch (err) {
       console.error(err);
@@ -472,14 +445,14 @@ const FriendBattlePage = ({ navigate }) => {
   }
 
   async function fetchFinalResults(localMyStats) {
-    const { data } = await supabase.from('match_results').select('*').eq('match_id', matchId);
+    const { data } = await supabase.from('battle_scores').select('*').eq('match_id', matchId);
     const meRow = data?.find(d => d.player_id === user.id);
     const themRow = data?.find(d => d.player_id !== user.id);
 
     let opponentUsername = 'Opponent';
     let opponentAvatar = null;
     if (themRow?.player_id) {
-      const { data: oppProfile } = await supabase.from('profiles').select('username, avatar_url').eq('id', themRow.player_id).single();
+      const { data: oppProfile } = await supabase.from('learner_directory').select('username, avatar_url').eq('id', themRow.player_id).single();
       if (oppProfile) {
         opponentUsername = oppProfile.username || 'Opponent';
         opponentAvatar = oppProfile.avatar_url;
@@ -600,9 +573,9 @@ const FriendBattlePage = ({ navigate }) => {
               </svg>
             </div>
             <h2 style={{ margin: '0 0 8px' }}>Join Room</h2>
-            <p style={{ color: 'var(--muted)', fontSize: '0.9rem', margin: '0 0 16px' }}>Enter the 5-character code from your friend.</p>
+            <p style={{ color: 'var(--muted)', fontSize: '0.9rem', margin: '0 0 16px' }}>Enter the 8-character code from your friend.</p>
             <input
-              type="text" maxLength={5} placeholder="e.g. 7GQ2K" value={joinInput}
+              type="text" maxLength={8} placeholder="e.g. 37E1F25A" value={joinInput}
               onChange={e => setJoinInput(e.target.value.toUpperCase())}
               style={{ width: '100%', padding: '12px 16px', fontSize: '1.4rem', textAlign: 'center', letterSpacing: '4px', textTransform: 'uppercase', background: 'var(--bg)', color: 'var(--text)', border: '2px solid var(--border)', borderRadius: 10, marginBottom: 12, boxSizing: 'border-box', outline: 'none', fontWeight: 700 }}
             />

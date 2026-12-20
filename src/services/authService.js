@@ -132,7 +132,7 @@ export const signInWithGoogle = async (setLoadingState = () => {}) => {
     // Listen for the postMessage from the popup
     const messageListener = async (event) => {
       // Security check: ensure message comes from our own domain
-      if (event.origin !== window.location.origin) return;
+      if (event.origin !== window.location.origin || event.source !== popup) return;
 
       if (event.data && event.data.type === 'GOOGLE_AUTH_SUCCESS') {
         window.removeEventListener('message', messageListener);

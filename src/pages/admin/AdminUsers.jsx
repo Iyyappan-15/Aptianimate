@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react';
-import { getAllProfiles, deleteUserProfile } from '../../repositories/adminRepository';
+import { getAllProfiles, setSuspended } from '../../repositories/adminRepository';
 import { useAuth } from '../../contexts/AuthContext';
 
 export default function AdminUsers() {
   const { user: currentUser } = useAuth();
   const [users, setUsers] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [deletingId, setDeletingId] = useState(null);
+  const [changingId, setChangingId] = useState(null);
 
   useEffect(() => {
     let mounted = true;
@@ -19,19 +19,16 @@ export default function AdminUsers() {
     return () => { mounted = false; };
   }, []);
 
-  const handleDelete = async (id, name) => {
-    if (!window.confirm(`Are you sure you want to delete the user "${name}"? This action cannot be undone.`)) {
-      return;
-    }
-    
-    setDeletingId(id);
+  const handleAccess = async (id, name, paused) => {
+    if (!window.confirm((paused?'Suspend ':'Restore ')+name+'?'))return;
+    setChangingId(id);
     try {
-      await deleteUserProfile(id);
-      setUsers(users.filter(u => u.id !== id));
+      await setSuspended(id,paused);
+      setUsers(prev=>prev.map(u=>u.id===id?{...u,suspended:paused}:u));
     } catch {
-      alert("Failed to delete user. Please try again.");
+      alert('Could not change access. Check your permissions and try again.');
     } finally {
-      setDeletingId(null);
+      setChangingId(null);
     }
   };
 
@@ -86,21 +83,21 @@ export default function AdminUsers() {
                       {new Date(u.created_at).toLocaleDateString()}
                     </td>
                     <td style={{ padding: '16px 20px', textAlign: 'right' }}>
-                      {u.role !== 'super_admin' && u.id !== currentUser?.id && (
+                      {u.role === 'user' && u.id !== currentUser?.id && (
                         <button
-                          onClick={() => handleDelete(u.id, u.full_name || u.username)}
-                          disabled={deletingId === u.id}
+                          onClick={() => handleAccess(u.id, u.full_name || u.username,!u.suspended)}
+                          disabled={changingId === u.id}
                           style={{
                             padding: '6px 12px', borderRadius: '8px', border: 'none',
                             background: 'rgba(239,68,68,0.1)', color: 'var(--coral)',
-                            fontWeight: 600, fontSize: '0.85rem', cursor: deletingId === u.id ? 'not-allowed' : 'pointer',
-                            opacity: deletingId === u.id ? 0.6 : 1,
+                            fontWeight: 600, fontSize: '0.85rem', cursor: changingId === u.id ? 'not-allowed' : 'pointer',
+                            opacity: changingId === u.id ? 0.6 : 1,
                             transition: 'background 0.2s'
                           }}
                           onMouseOver={(e) => e.currentTarget.style.background = 'rgba(239,68,68,0.2)'}
                           onMouseOut={(e) => e.currentTarget.style.background = 'rgba(239,68,68,0.1)'}
                         >
-                          {deletingId === u.id ? 'Deleting...' : 'Delete'}
+                          {changingId === u.id ? 'Saving...' : u.suspended?'Restore':'Suspend'}
                         </button>
                       )}
                     </td>

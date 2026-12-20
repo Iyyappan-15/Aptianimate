@@ -4,6 +4,11 @@ import { useAuth } from './contexts/AuthContext';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Analytics } from '@vercel/analytics/react';
 import logoImg from './assets/logo.png';
+import AuthPrompt from './components/AuthPrompt';
+import IslandLinks from './components/IslandLinks';
+import CampusPlacementView from './components/CampusPlacementView';
+import MockTestsView from './components/MockTestsView';
+import DailyChallenge from './components/DailyChallenge';
 import HomePage from './pages/HomePage';
 import SplashScreen from './components/SplashScreen';
 import DoodleOverlay from './components/DoodleOverlay';
@@ -14,6 +19,7 @@ import {codingEnabled} from './services/hexawareCoding';
 // Lazy-loaded pages
 const CategoryPage = lazy(() => import('./pages/CategoryPage'));
 const PracticePage = lazy(() => import('./pages/PracticePage'));
+const NotebookPage = lazy(() => import('./pages/NotebookPage'));
 const SavedPage = lazy(() => import('./pages/SavedPage'));
 const ProgressPage = lazy(() => import('./pages/ProgressPage'));
 const TopicPage = lazy(() => import('./pages/TopicPage'));
@@ -46,7 +52,7 @@ import { getSystemSettings } from './repositories/adminRepository';
 import { useStreak } from './hooks/useAnalytics';
 import { getTodayProgress } from './utils/localStorage';
 import { getFlameTier, checkNewBadges } from './utils/badgeEngine';
-import { getTodayActivity, saveUserBadges } from './repositories/analyticsRepository';
+import { getTodayActivity } from './repositories/analyticsRepository';
 import StreakDangerBanner from './components/StreakDangerBanner';
 import MilestoneModal from './components/MilestoneModal';
 
@@ -76,7 +82,7 @@ function App() {
     return localStorage.getItem('theme') || 'light';
   });
 
-  const { user, profile, loading: authLoading } = useAuth();
+  const { user, profile, signOut, loading: authLoading } = useAuth();
   const [systemSettings, setSystemSettings] = useState(null);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [loginMessage, setLoginMessage] = useState(null);
@@ -116,9 +122,7 @@ function App() {
           setUnlockedMilestone(newBadges[0]);
           localStorage.setItem(shownKey, String(Date.now()));
         }
-        if (user?.id) {
-          saveUserBadges(user.id, [...existingBadges, ...newBadges]);
-        }
+
       }
     }
   }, [streak, user?.id, profile?.badges]);
@@ -140,6 +144,7 @@ function App() {
 
   useEffect(() => {
     const handleLocationChange = () => {
+      setIsMobileMenuOpen(false);
       setRoute(getActiveRoute());
       window.scrollTo(0, 0);
     };
@@ -151,7 +156,8 @@ function App() {
     };
   }, []);
 
-  const navigate = (path) => {
+  const navigate = useCallback((path) => {
+    setIsMobileMenuOpen(false);
     if (path === -1) {
       window.history.back();
     } else {
@@ -163,7 +169,7 @@ function App() {
       setRoute(clean);
       window.scrollTo(0, 0);
     }
-  };
+  }, []);
 
   const [examMode,setExamMode]=useState(false);
   useEffect(()=>{
@@ -192,13 +198,24 @@ function App() {
     setTheme(prev => prev === 'light' ? 'dark' : 'light');
   };
 
+  useEffect(() => {
+    const warn = () => alert('Browser storage is full or unavailable. Your latest mistake could not be saved.');
+    window.addEventListener('notebook-full', warn);
+    return () => window.removeEventListener('notebook-full', warn);
+  }, []);
+
   // Simple Hash Router
   const companyAssessment = /^(tcs-ninja-mock|tcs-nqt|hexaware-mock|infosys-(mock|coding|advanced|foundations))(\/|$)/.test(route);
-  const assessmentOwner = companyAssessment ? user?.id || 'guest' : undefined;
+  const assessmentOwner = (companyAssessment || /^(mock-test|battle|profile|admin)/.test(route)) ? user?.id || 'guest' : undefined;
   let pageComponent;
   let isRouteAdmin = route === 'admin' || route.startsWith('admin/');
 
-  if (route === '') {
+  if (['topics','mock-tests','daily-challenge'].includes(route)) {
+    pageComponent = <div className="is-destination">
+      {route === 'topics' ? <CampusPlacementView navigate={navigate}/> :
+        route === 'mock-tests' ? <MockTestsView navigate={navigate}/> : <DailyChallenge/>}
+    </div>;
+  } else if (route === '') {
     pageComponent = <HomePage navigate={navigate} />;
   } else if (route.startsWith('category/')) {
     const id = route.split('/')[1];
@@ -213,11 +230,13 @@ function App() {
     const name = parts.slice(2).join('/');
     pageComponent = <TopicPage topicSlug={slug} topicName={decodeURIComponent(name || '')} navigate={navigate} />;
   } else if (route === 'interview-topic/resume-preparation') {
-    pageComponent = <ResumePreparationPage navigate={navigate} />;
+    pageComponent = <ResumePreparationPage key={user?.id} owner={user?.id} navigate={navigate} />;
   } else if (route.startsWith('interview-topic/')) {
     const parts = route.split('/');
     const slug = parts[1];
     pageComponent = <TechnicalInterviewTopicPage topicSlug={slug} navigate={navigate} />;
+  } else if (route === 'mistakes') {
+    pageComponent = authLoading ? null : <NotebookPage key={user?.id || 'guest'} owner={user?.id} navigate={navigate} />;
   } else if (route === 'saved') {
     pageComponent = <SavedPage navigate={navigate} />;
   } else if (route === 'progress') {
@@ -227,9 +246,9 @@ function App() {
   } else if (codingEnabled && route==='tcs-nqt/results') {
     pageComponent=<HexawareAptitudeResults key="tcs-nqt" navigate={navigate} track="tcs-nqt"/>;
   } else if (route === 'tcs-ninja-mock/results') {
-    pageComponent = <TcsNinjaAptitudeResults navigate={navigate} />;
+    pageComponent = <TcsNinjaAptitudeResults key={user?.id} navigate={navigate} />;
   } else if (route === 'tcs-ninja-mock/aptitude') {
-    pageComponent = <TcsNinjaAptitudeTest navigate={navigate} />;
+    pageComponent = <TcsNinjaAptitudeTest key={user?.id} navigate={navigate} />;
   } else if (route === 'tcs-ninja-mock') {
     pageComponent = <TcsNinjaMockLanding navigate={navigate} />;
   } else if (['infosys-coding','infosys-mock','infosys-mock/aptitude'].includes(route)) {
@@ -240,15 +259,15 @@ function App() {
   } else if (codingEnabled && route === 'hexaware-mock/coding') {
     pageComponent = <HexawareCoding navigate={navigate} />;
   } else if (route === 'hexaware-mock/results') {
-    pageComponent = <HexawareAptitudeResults navigate={navigate} />;
+    pageComponent = <HexawareAptitudeResults key={user?.id} navigate={navigate} />;
   } else if (route === 'hexaware-mock/aptitude') {
-    pageComponent = <HexawareAptitudeTest navigate={navigate} />;
+    pageComponent = <HexawareAptitudeTest key={user?.id} navigate={navigate} />;
   } else if (route === 'hexaware-mock') {
     pageComponent = <HexawareMockLanding navigate={navigate} />;
   } else if (route === 'mock-test') {
     pageComponent = <MockTestPage navigate={navigate} />;
   } else if (route === 'resume-interview') {
-    pageComponent = <ResumeInterviewPage navigate={navigate} />;
+    pageComponent = <ResumeInterviewPage key={user?.id} owner={user?.id} navigate={navigate} />;
   } else if (route.startsWith('mock-test/results/')) {
     const id = route.split('/')[2].split('?')[0]; // Strip query params just in case
     pageComponent = <MockTestResultsPage testId={id} navigate={navigate} />;
@@ -298,6 +317,12 @@ function App() {
     pageComponent = <HomePage navigate={navigate} />;
   }
 
+  if(['resume-interview','interview-topic/resume-preparation'].includes(route) && !user){
+    pageComponent=authLoading?null:<AuthPrompt title="Sign in for private interview preparation" message="Your resume and interview belong to your account. Use Google Sign In to continue." />;
+  }
+  if(profile?.suspended && profile.id===user?.id){
+    return <main role="alert" style={{padding:40}}>Account suspended. Contact support. <button onClick={signOut}>Sign out</button></main>;
+  }
   const role = profile?.role || 'user';
   const isAdmin = role === 'admin' || role === 'super_admin';
 
@@ -337,7 +362,7 @@ function App() {
                   streakFreezes={profile?.streak_freeze_count || guestProgress.streakFreezes || 0}
                   onPracticeClick={() => navigate('govt-daily')}
                 />
-                <nav className="navbar app-island">
+                <nav aria-label="Main" className="navbar app-island">
                   {systemSettings?.announcement_text && (
                     <div style={{ background: 'var(--violet)', color: '#fff', textAlign: 'center', padding: '8px 16px', fontSize: '0.9rem', fontWeight: 'bold' }}>
                       {systemSettings.announcement_text}
@@ -375,27 +400,13 @@ function App() {
                     </div>
 
                     <div className="nav-actions" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                      <div className={`nav-links ${isMobileMenuOpen ? 'open' : ''}`}>
-                        <button className={`nav-link ${route === '' ? 'active' : ''}`} onClick={() => { navigate(''); setIsMobileMenuOpen(false); }}>Home</button>
-                        <button className={`nav-link ${route === 'saved' ? 'active' : ''}`} onClick={() => { navigate('saved'); setIsMobileMenuOpen(false); }}>Saved</button>
-                        {/* Ask AI nav button */}
-                        <button
-                          className={`nav-link ${route.startsWith('ask') ? 'active' : ''}`}
-                          onClick={() => { navigate('ask'); setIsMobileMenuOpen(false); }}
-                        >
-                          Ask AI
-                        </button>
-
-                        {/* AI Battle nav button */}
-                        <button
-                          className={`nav-link ${route.startsWith('battle') ? 'active' : ''}`}
-                          onClick={() => { navigate('battle'); setIsMobileMenuOpen(false); }}
-                        >
-                          AI Battle
-                        </button>
-
-                        <button className={`nav-link ${route === 'leaderboard' ? 'active' : ''}`} onClick={() => { navigate('leaderboard'); setIsMobileMenuOpen(false); }}>Leaderboard</button>
-                        <button className={`nav-link ${route === 'progress' ? 'active' : ''}`} onClick={() => { navigate('progress'); setIsMobileMenuOpen(false); }}>Progress</button>
+                    <button className="mobile-menu-toggle" aria-label="Toggle navigation" aria-controls="main-links" aria-expanded={isMobileMenuOpen} onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
+                      {isMobileMenuOpen ? '✖' : '☰'}
+                    </button>
+                      <div id="main-links" className={`nav-links ${isMobileMenuOpen ? 'open' : ''}`}>
+                        <IslandLinks key={JSON.stringify([route,user?.id,isMobileMenuOpen])}
+                          route={route} navigate={navigate} user={user} streak={streak}
+                          codingEnabled={codingEnabled} mobile={isMobileMenuOpen} setMobile={setIsMobileMenuOpen} />
 
                       {/* 🔐 Google Login / User Profile */}
                       {(!user || user.is_anonymous) ? (
@@ -463,9 +474,7 @@ function App() {
                       {theme === 'light' ? '🌙' : '☀️'}
                     </button>
 
-                    <button className="mobile-menu-toggle" aria-label="Toggle navigation" aria-expanded={isMobileMenuOpen} onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
-                      {isMobileMenuOpen ? '✖' : '☰'}
-                    </button>
+
                   </div>
                 </div>
               </nav>

@@ -38,7 +38,7 @@ export const isUsernameAvailable = async (username) => {
 
     // Check database
     const { data, error } = await supabase
-      .from('profiles')
+      .from('learner_directory')
       .select('username')
       .eq('username', cleanUsername)
       .maybeSingle();

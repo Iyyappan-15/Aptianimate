@@ -1,3 +1,4 @@
+import { collectStandard } from '../services/mistakes';
 import { useState, useEffect } from 'react';
 import { supabase } from '../lib/supabase';
 
@@ -39,6 +40,11 @@ const MockTestResultsPage = ({ testId, navigate }) => {
         const sortedQs = data.question_ids.map(id => qData.find(q => q.id === id)).filter(Boolean);
         
         if (mounted) {
+          const key = 'notebook-import:' + testId;
+          if (!sessionStorage.getItem(key)) {
+            collectStandard(session.user.id, data, sortedQs);
+            sessionStorage.setItem(key, 'done');
+          }
           setResult({ ...data, questions: sortedQs });
         }
       } catch (err) {
@@ -103,6 +109,7 @@ const MockTestResultsPage = ({ testId, navigate }) => {
       </header>
 
       <section>
+        <button className="topic-back-btn" onClick={()=>navigate('mistakes')}>Review mistakes →</button>
         <h2 style={{ borderBottom: '1px solid var(--border)', paddingBottom: '10px', marginBottom: '20px' }}>Question Analysis</h2>
         
         <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
